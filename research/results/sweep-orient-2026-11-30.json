@@ -1,0 +1,1174 @@
+{
+ "schema": "brain-result/1",
+ "experiment": "brain-world/sweep",
+ "commit": "c1d383b",
+ "created": "2026-11-30T17:01:11Z",
+ "command": "node game/world/sweep.mjs 1 2 3 4 5 6 7 8 9 10 --arms rehearse30,orient,sleepActor30,orient+sleepActor30 --jobs 4 --out /tmp/sweep-orient.json",
+ "environment": {
+  "runtime": "node v22.23.5",
+  "world": "brain.js save v5"
+ },
+ "config": {
+  "arms": {
+   "rehearse30": {
+    "replay": 0.3,
+    "sleepEvery": 0
+   },
+   "orient": {
+    "replay": 0.3,
+    "sleepEvery": 0,
+    "orient": 1
+   },
+   "sleepActor30": {
+    "replay": 0.3,
+    "sleepEvery": 20,
+    "sleepActor": true
+   },
+   "orient+sleepActor30": {
+    "replay": 0.3,
+    "sleepEvery": 20,
+    "sleepActor": true,
+    "orient": 1
+   }
+  },
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "gains": {
+   "gamma": 0.96,
+   "lambda": 0.85,
+   "lrV": 0.05,
+   "lrP": 0.05,
+   "stepCost": 0.005,
+   "wrongCost": 0.6,
+   "hidden": 1000,
+   "maxSteps": 150,
+   "replay": 0.3,
+   "gate": 0.5,
+   "memory": 0.9,
+   "memCap": 2048,
+   "sleepEvery": 0,
+   "sleepSize": 200,
+   "sleepActor": false,
+   "sleepSampler": "uniform",
+   "sleepPriorityAlpha": 0.6,
+   "sleepUniformMix": 0.2,
+   "sleepImportanceBeta": 1,
+   "stepNorm": "legacy",
+   "kwta": 0,
+   "timeoutBootstrap": 0,
+   "orient": 0,
+   "performGreedy": [
+    "walk",
+    "write",
+    "copy",
+    "newletters"
+   ],
+   "si": 0,
+   "slots": 8,
+   "vigilance": 0.35,
+   "minUses": 20,
+   "joints": false,
+   "torque": 6,
+   "damping": 3,
+   "cpg": false,
+   "cpgRate": 2.356194490192345,
+   "cpgDecay": 0.5,
+   "surprise": 0,
+   "surpriseMin": 100,
+   "toneNoise": 0,
+   "retina": "rays",
+   "hebb": 0,
+   "hebbShare": 0.5,
+   "hebbDelta": 0.4,
+   "hebbOnline": false
+  },
+  "keep": {
+   "grasp": 0.7,
+   "listen": 0.5,
+   "read": 0.4,
+   "write": 0.5
+  }
+ },
+ "budgets": {
+  "episodes_per_stage": 20000,
+  "scored_episodes": 4000
+ },
+ "metrics": {
+  "total": "lower",
+  "episodes.walk": "lower",
+  "episodes.grasp": "lower",
+  "episodes.listen": "lower",
+  "episodes.read": "lower",
+  "episodes.write": "lower",
+  "kept.grasp": "higher",
+  "kept.listen": "higher",
+  "kept.read": "higher",
+  "kept.write": "higher"
+ },
+ "baseline": "rehearse30",
+ "runs": [
+  {
+   "arm": "rehearse30",
+   "seed": 1,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 75.792,
+   "scores": {
+    "episodes": {
+     "walk": 99,
+     "grasp": 437,
+     "listen": 1561,
+     "read": 1883,
+     "write": 10703
+    },
+    "total": 14683,
+    "kept": {
+     "grasp": 0.872,
+     "listen": 0.635,
+     "read": 0.557,
+     "write": 0.673
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.91,
+     "listen": 0.72,
+     "read": 0.52,
+     "write": 1
+    },
+    "active": 72.8
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "rehearse30",
+   "seed": 2,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 83.888,
+   "scores": {
+    "episodes": {
+     "walk": 125,
+     "grasp": 423,
+     "listen": 2217,
+     "read": 1697,
+     "write": 12300
+    },
+    "total": 16762,
+    "kept": {
+     "grasp": 0.857,
+     "listen": 0.766,
+     "read": 0.787,
+     "write": 0.698
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.87,
+     "listen": 0.71,
+     "read": 0.83,
+     "write": 1
+    },
+    "active": 68.6
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "rehearse30",
+   "seed": 3,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 102.011,
+   "scores": {
+    "episodes": {
+     "walk": 91,
+     "grasp": 533,
+     "listen": 3943,
+     "read": 1746,
+     "write": 7945
+    },
+    "total": 14258,
+    "kept": {
+     "grasp": 0.839,
+     "listen": 0.586,
+     "read": 0.52,
+     "write": 0.691
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.88,
+     "listen": 0.58,
+     "read": 0.51,
+     "write": 1
+    },
+    "active": 80
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "rehearse30",
+   "seed": 4,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 123.717,
+   "scores": {
+    "episodes": {
+     "walk": 103,
+     "grasp": 277,
+     "listen": 1136,
+     "read": 6703,
+     "write": 10373
+    },
+    "total": 18592,
+    "kept": {
+     "grasp": 0.88,
+     "listen": 0.687,
+     "read": 0.404,
+     "write": 0.699
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.91,
+     "listen": 0.75,
+     "read": 0.37,
+     "write": 1
+    },
+    "active": 85.1
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "rehearse30",
+   "seed": 5,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 86.479,
+   "scores": {
+    "episodes": {
+     "walk": 151,
+     "grasp": 398,
+     "listen": 2249,
+     "read": 2012,
+     "write": 12140
+    },
+    "total": 16950,
+    "kept": {
+     "grasp": 0.887,
+     "listen": 0.715,
+     "read": 0.734,
+     "write": 0.608
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.89,
+     "listen": 0.72,
+     "read": 0.75,
+     "write": 0.69
+    },
+    "active": 64.7
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "rehearse30",
+   "seed": 6,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 88.318,
+   "scores": {
+    "episodes": {
+     "walk": 95,
+     "grasp": 1118,
+     "listen": 1642,
+     "read": 3182,
+     "write": 6887
+    },
+    "total": 12924,
+    "kept": {
+     "grasp": 0.867,
+     "listen": 0.712,
+     "read": 0.542,
+     "write": 0.619
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.89,
+     "listen": 0.73,
+     "read": 0.56,
+     "write": 0.72
+    },
+    "active": 82
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "rehearse30",
+   "seed": 7,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 83.119,
+   "scores": {
+    "episodes": {
+     "walk": 106,
+     "grasp": 385,
+     "listen": 2846,
+     "read": 2897,
+     "write": 6258
+    },
+    "total": 12492,
+    "kept": {
+     "grasp": 0.83,
+     "listen": 0.65,
+     "read": 0.592,
+     "write": 0.607
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.91,
+     "listen": 0.67,
+     "read": 0.62,
+     "write": 0.67
+    },
+    "active": 65.6
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "rehearse30",
+   "seed": 10,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 87.163,
+   "scores": {
+    "episodes": {
+     "walk": 127,
+     "grasp": 927,
+     "listen": 2377,
+     "read": 2588,
+     "write": 17482
+    },
+    "total": 23501,
+    "kept": {
+     "grasp": 0.873,
+     "listen": 0.776,
+     "read": 0.748,
+     "write": 0.626
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.94,
+     "listen": 0.8,
+     "read": 0.72,
+     "write": 0.67
+    },
+    "active": 68.3
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "rehearse30",
+   "seed": 9,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 155.071,
+   "scores": {
+    "episodes": {
+     "walk": 103,
+     "grasp": 1063,
+     "listen": 4480,
+     "read": 6109,
+     "write": 6715
+    },
+    "total": 18470,
+    "kept": {
+     "grasp": 0.894,
+     "listen": 0.771,
+     "read": 0.412,
+     "write": 0.661
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.9,
+     "listen": 0.81,
+     "read": 0.48,
+     "write": 1
+    },
+    "active": 68.1
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "rehearse30",
+   "seed": 8,
+   "split": null,
+   "status": "timeout",
+   "reason": "read not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 98,
+     "grasp": 459,
+     "listen": 2596,
+     "read": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "orient",
+   "seed": 1,
+   "split": null,
+   "status": "timeout",
+   "reason": "listen not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 99,
+     "grasp": 50,
+     "listen": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "orient",
+   "seed": 2,
+   "split": null,
+   "status": "timeout",
+   "reason": "listen not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 125,
+     "grasp": 50,
+     "listen": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "orient",
+   "seed": 4,
+   "split": null,
+   "status": "timeout",
+   "reason": "listen not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 103,
+     "grasp": 50,
+     "listen": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "orient",
+   "seed": 3,
+   "split": null,
+   "status": "timeout",
+   "reason": "listen not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 91,
+     "grasp": 50,
+     "listen": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "orient",
+   "seed": 5,
+   "split": null,
+   "status": "timeout",
+   "reason": "listen not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 151,
+     "grasp": 69,
+     "listen": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "orient",
+   "seed": 6,
+   "split": null,
+   "status": "timeout",
+   "reason": "listen not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 95,
+     "grasp": 50,
+     "listen": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "orient",
+   "seed": 7,
+   "split": null,
+   "status": "timeout",
+   "reason": "listen not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 106,
+     "grasp": 50,
+     "listen": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "orient",
+   "seed": 8,
+   "split": null,
+   "status": "timeout",
+   "reason": "listen not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 98,
+     "grasp": 50,
+     "listen": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "orient",
+   "seed": 9,
+   "split": null,
+   "status": "timeout",
+   "reason": "listen not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 103,
+     "grasp": 119,
+     "listen": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "sleepActor30",
+   "seed": 1,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 99.896,
+   "scores": {
+    "episodes": {
+     "walk": 95,
+     "grasp": 478,
+     "listen": 1903,
+     "read": 2418,
+     "write": 10612
+    },
+    "total": 15506,
+    "kept": {
+     "grasp": 0.86,
+     "listen": 0.676,
+     "read": 0.366,
+     "write": 0.716
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.89,
+     "listen": 0.59,
+     "read": 0.4,
+     "write": 1
+    },
+    "active": 80.2
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "sleepActor30",
+   "seed": 2,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 97.717,
+   "scores": {
+    "episodes": {
+     "walk": 94,
+     "grasp": 320,
+     "listen": 2015,
+     "read": 3544,
+     "write": 5033
+    },
+    "total": 11006,
+    "kept": {
+     "grasp": 0.799,
+     "listen": 0.594,
+     "read": 0.488,
+     "write": 0.617
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.85,
+     "listen": 0.62,
+     "read": 0.6,
+     "write": 0.74
+    },
+    "active": 81
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "sleepActor30",
+   "seed": 3,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 120.305,
+   "scores": {
+    "episodes": {
+     "walk": 108,
+     "grasp": 569,
+     "listen": 1918,
+     "read": 3472,
+     "write": 10525
+    },
+    "total": 16592,
+    "kept": {
+     "grasp": 0.909,
+     "listen": 0.641,
+     "read": 0.438,
+     "write": 0.71
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.89,
+     "listen": 0.73,
+     "read": 0.48,
+     "write": 1
+    },
+    "active": 82.7
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "sleepActor30",
+   "seed": 5,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 91.234,
+   "scores": {
+    "episodes": {
+     "walk": 125,
+     "grasp": 310,
+     "listen": 2740,
+     "read": 2245,
+     "write": 7698
+    },
+    "total": 13118,
+    "kept": {
+     "grasp": 0.811,
+     "listen": 0.626,
+     "read": 0.562,
+     "write": 0.7
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.82,
+     "listen": 0.64,
+     "read": 0.67,
+     "write": 1
+    },
+    "active": 70
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "orient",
+   "seed": 10,
+   "split": null,
+   "status": "timeout",
+   "reason": "write not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 127,
+     "grasp": 50,
+     "listen": 19352,
+     "read": 17513,
+     "write": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "sleepActor30",
+   "seed": 4,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 249.45,
+   "scores": {
+    "episodes": {
+     "walk": 138,
+     "grasp": 322,
+     "listen": 1378,
+     "read": 19308,
+     "write": 9335
+    },
+    "total": 30481,
+    "kept": {
+     "grasp": 0.909,
+     "listen": 0.739,
+     "read": 0.52,
+     "write": 0.672
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.89,
+     "listen": 0.78,
+     "read": 0.52,
+     "write": 1
+    },
+    "active": 94.7
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "sleepActor30",
+   "seed": 6,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 200.325,
+   "scores": {
+    "episodes": {
+     "walk": 103,
+     "grasp": 499,
+     "listen": 1786,
+     "read": 13090,
+     "write": 8372
+    },
+    "total": 23850,
+    "kept": {
+     "grasp": 0.898,
+     "listen": 0.79,
+     "read": 0.373,
+     "write": 0.638
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.89,
+     "listen": 0.76,
+     "read": 0.44,
+     "write": 0.68
+    },
+    "active": 87.4
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "sleepActor30",
+   "seed": 7,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 185.253,
+   "scores": {
+    "episodes": {
+     "walk": 97,
+     "grasp": 658,
+     "listen": 4657,
+     "read": 6172,
+     "write": 11354
+    },
+    "total": 22938,
+    "kept": {
+     "grasp": 0.883,
+     "listen": 0.64,
+     "read": 0.429,
+     "write": 0.638
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.92,
+     "listen": 0.59,
+     "read": 0.41,
+     "write": 0.64
+    },
+    "active": 72.8
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "sleepActor30",
+   "seed": 10,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 72.729,
+   "scores": {
+    "episodes": {
+     "walk": 97,
+     "grasp": 772,
+     "listen": 1170,
+     "read": 1324,
+     "write": 7099
+    },
+    "total": 10462,
+    "kept": {
+     "grasp": 0.856,
+     "listen": 0.67,
+     "read": 0.698,
+     "write": 0.708
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.85,
+     "listen": 0.73,
+     "read": 0.65,
+     "write": 1
+    },
+    "active": 68.4
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "sleepActor30",
+   "seed": 8,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 214.273,
+   "scores": {
+    "episodes": {
+     "walk": 97,
+     "grasp": 570,
+     "listen": 2522,
+     "read": 13978,
+     "write": 8069
+    },
+    "total": 25236,
+    "kept": {
+     "grasp": 0.837,
+     "listen": 0.624,
+     "read": 0.417,
+     "write": 0.65
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.92,
+     "listen": 0.64,
+     "read": 0.47,
+     "write": 1
+    },
+    "active": 96.1
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "sleepActor30",
+   "seed": 9,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 189.864,
+   "scores": {
+    "episodes": {
+     "walk": 109,
+     "grasp": 734,
+     "listen": 2909,
+     "read": 10379,
+     "write": 7133
+    },
+    "total": 21264,
+    "kept": {
+     "grasp": 0.879,
+     "listen": 0.749,
+     "read": 0.363,
+     "write": 0.726
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.93,
+     "listen": 0.71,
+     "read": 0.36,
+     "write": 1
+    },
+    "active": 77.1
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "orient+sleepActor30",
+   "seed": 3,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 168.589,
+   "scores": {
+    "episodes": {
+     "walk": 108,
+     "grasp": 93,
+     "listen": 9871,
+     "read": 2876,
+     "write": 10020
+    },
+    "total": 22968,
+    "kept": {
+     "grasp": 0.977,
+     "listen": 0.448,
+     "read": 0.492,
+     "write": 0.693
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.98,
+     "listen": 0.47,
+     "read": 0.48,
+     "write": 1
+    },
+    "active": 87.8
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "orient+sleepActor30",
+   "seed": 1,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 264.76,
+   "scores": {
+    "episodes": {
+     "walk": 95,
+     "grasp": 50,
+     "listen": 13830,
+     "read": 8669,
+     "write": 11496
+    },
+    "total": 34140,
+    "kept": {
+     "grasp": 0.964,
+     "listen": 0.648,
+     "read": 0.492,
+     "write": 0.577
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.95,
+     "listen": 0.65,
+     "read": 0.52,
+     "write": 0.68
+    },
+    "active": 83.1
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "orient+sleepActor30",
+   "seed": 2,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 228.304,
+   "scores": {
+    "episodes": {
+     "walk": 94,
+     "grasp": 50,
+     "listen": 16994,
+     "read": 6181,
+     "write": 3945
+    },
+    "total": 27264,
+    "kept": {
+     "grasp": 0.966,
+     "listen": 0.571,
+     "read": 0.366,
+     "write": 0.689
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.97,
+     "listen": 0.62,
+     "read": 0.43,
+     "write": 1
+    },
+    "active": 78.4
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "orient+sleepActor30",
+   "seed": 4,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 207.513,
+   "scores": {
+    "episodes": {
+     "walk": 138,
+     "grasp": 50,
+     "listen": 11303,
+     "read": 5585,
+     "write": 15726
+    },
+    "total": 32802,
+    "kept": {
+     "grasp": 0.986,
+     "listen": 0.567,
+     "read": 0.532,
+     "write": 0.662
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.98,
+     "listen": 0.66,
+     "read": 0.52,
+     "write": 1
+    },
+    "active": 84.2
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "orient+sleepActor30",
+   "seed": 5,
+   "split": null,
+   "status": "timeout",
+   "reason": "listen not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 125,
+     "grasp": 50,
+     "listen": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "orient+sleepActor30",
+   "seed": 7,
+   "split": null,
+   "status": "timeout",
+   "reason": "listen not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 97,
+     "grasp": 50,
+     "listen": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "orient+sleepActor30",
+   "seed": 8,
+   "split": null,
+   "status": "timeout",
+   "reason": "listen not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 97,
+     "grasp": 50,
+     "listen": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "orient+sleepActor30",
+   "seed": 6,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 254.667,
+   "scores": {
+    "episodes": {
+     "walk": 103,
+     "grasp": 50,
+     "listen": 19192,
+     "read": 5915,
+     "write": 9977
+    },
+    "total": 35237,
+    "kept": {
+     "grasp": 0.968,
+     "listen": 0.517,
+     "read": 0.524,
+     "write": 0.535
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.93,
+     "listen": 0.48,
+     "read": 0.55,
+     "write": 0.71
+    },
+    "active": 89.3
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "orient+sleepActor30",
+   "seed": 9,
+   "split": null,
+   "status": "timeout",
+   "reason": "listen not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 109,
+     "grasp": 102,
+     "listen": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "orient+sleepActor30",
+   "seed": 10,
+   "split": null,
+   "status": "timeout",
+   "reason": "write not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 97,
+     "grasp": 50,
+     "listen": 13135,
+     "read": 2050,
+     "write": 20000
+    }
+   },
+   "checkpoint": null
+  }
+ ]
+}
