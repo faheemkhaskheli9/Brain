@@ -1,4 +1,4 @@
-"""Blueprint v1.2 WP4: pin the archived WP1-WP3 evidence and re-derive every analysis.
+"""Blueprint v1.2/v1.3 WP4: pin the archived WP1-WP3 evidence and re-derive every analysis.
 
 For each pinned artifact: the raw brain-result/1 bytes must match their git blob SHA, the raw
 file must pass result_schema validation, and re-running the preregistered analyzer must
@@ -11,8 +11,11 @@ import hashlib
 import json
 from pathlib import Path
 
+import analyze_m0c_curriculum
 import analyze_m0c_goal_coding
+import analyze_m0c_reward_starvation
 import analyze_m0c_sealed
+import analyze_m0c_sealed_v13
 import analyze_m0c_step_norm
 from result_schema import validate
 
@@ -45,6 +48,14 @@ def reanalyze(kind: str, record: dict) -> dict:
         manifest = json.loads((RESULTS / "m0c-sealed-families-manifest-2026-11-30.json")
                               .read_text(encoding="utf-8"))
         return analyze_m0c_sealed.analyze(record, manifest)
+    if kind == "reward_starvation":
+        return analyze_m0c_reward_starvation.analyze(record)
+    if kind == "curriculum":
+        return analyze_m0c_curriculum.analyze(record)
+    if kind == "sealed_v13":
+        manifest = json.loads((RESULTS / "m0c-sealed-families-v13-manifest-2026-11-30.json")
+                              .read_text(encoding="utf-8"))
+        return analyze_m0c_sealed_v13.analyze(record, manifest)
     raise ValueError("unknown analyzer " + kind)
 
 
