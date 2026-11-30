@@ -60,10 +60,11 @@ def analyze(record, manifest, seeds=SEEDS):
     def held(arm):
         return [(a + b) / 2 for a, b in zip(fam(arm, "rooms"), fam(arm, "maze"))]
 
-    eps = {f: got[cand, seeds[0]]["scores"][f]["episodes"] for f in FAMILIES}
-    if eps["rooms"] != eps["maze"]:
-        raise ValueError("family episode counts differ")
-    den = 2 * eps["rooms"]
+    counts = {r["scores"][f]["episodes"] for r in got.values() if r["status"] == "ok"
+              for f in FAMILIES}
+    if len(counts) != 1:
+        raise ValueError("episode counts differ across rows or families")
+    den = 2 * counts.pop()
     d1 = [a - b for a, b in zip(held(cand), held(ctrl))]
     d2 = [a - 0.5 for a in held(cand)]
     p = [sign_flip_p(d1, den), sign_flip_p(d2, den)]
