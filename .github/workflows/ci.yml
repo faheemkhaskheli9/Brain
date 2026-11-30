@@ -232,6 +232,8 @@ jobs:
           node game/world/test_m0d_audit.mjs
           python research/m0_evidence_guard.py
           python research/test_m0_evidence_guard.py
+      - name: Blueprint v1.3 CI-log evidence extractor fails closed
+        run: python research/test_extract_log_evidence.py
       - name: Backprop-free stateful option pilot, masking and frozen tests (#112)
         run: |
           node game/world/test_stateful_options.mjs

@@ -149,6 +149,8 @@ step wrote each slot. Then 10,000 replay draws must each have their true next st
 
 ## Sleep: can offline replay replace live rehearsal? (#64)
 
+> **Current-code re-run (2026-11-30):** the sleep sweep was re-run on seeds 1–10 as brain-result/1; see [the archived results](../../research/brain-world-sweeps-results-2026-11-30.md). The numbers below were measured on older code and are kept unchanged.
+
 `node game/world/sweep.mjs [seeds] [--arms ...] [--jobs N]` trains every arm × seed in its own
 process and scores the kept skills over 4,000 graduated episodes. Each job needs about 100 MB, so
 pass `--jobs 2` on a busy machine. Seeds 1-10, 2026-10-12. The decision rule, fixed in the issue
@@ -273,6 +275,8 @@ condition where surprise is misleading.
 
 ## Sparsity: k-winners-take-all (#82)
 
+> **Current-code re-run (2026-11-30):** the k-WTA sweep was re-run on seeds 1–10 as brain-result/1; see [the archived results](../../research/brain-world-sweeps-results-2026-11-30.md). The numbers below were measured on older code and are kept unchanged.
+
 `GAINS.kwta = k` keeps only the k strongest hidden units each step (0, the default, keeps
 all). Seeds 1-10, 2026-10-12, 30% rehearsal, no sleep:
 
@@ -289,6 +293,8 @@ active units does not yet mean less work. That would need event-driven updates. 
 working is in `learning/efficient-brain-like-learning.md`. k-WTA stays off.
 
 ## Timeouts: end the task or bootstrap? (#54)
+
+> **Current-code re-run (2026-11-30):** the timeout sweep was re-run on seeds 1–10 as brain-result/1; see [the archived results](../../research/brain-world-sweeps-results-2026-11-30.md). The numbers below were measured on older code and are kept unchanged.
 
 Grasp, listen and read stop after `GAINS.maxSteps` = 150 steps. The critic treats that cut-off
 as the end of the task (`learn(r, null)`): nothing comes after. Pardo et al. (2018) show that
@@ -318,6 +324,8 @@ noise; the theory says bootstrapping is right, and this agent is too noisy to sh
 
 ## Innate prior: an orienting reflex (#83)
 
+> **Current-code re-run (2026-11-30):** the orienting sweep was re-run on seeds 1–10 as brain-result/1; see [the archived results](../../research/brain-world-sweeps-results-2026-11-30.md). The numbers below were measured on older code and are kept unchanged.
+
 `GAINS.orient = g` adds a fixed bias that is never learned to the two leg-push logits:
 `g × (left − right object salience)`, where salience per ray is `max(r, g, b) − 0.2`,
 clipped at 0, so walls do not count. It turns the agent toward the brighter side. 0 (the
@@ -338,6 +346,8 @@ in `learning/efficient-brain-like-learning.md`. Running 16 jobs at once crashed 
 of memory; it was re-run alone with `--jobs 1`.
 
 ## Synaptic intelligence and a sixth skill (#56)
+
+> **Current-code re-run (2026-11-30):** the synaptic intelligence sweep was re-run on seeds 1–10 as brain-result/1; see [the archived results](../../research/brain-world-sweeps-results-2026-11-30.md). The numbers below were measured on older code and are kept unchanged.
 
 Rehearsal protects the five skills only because they keep being practised. Issue #56 asked
 whether a loaded brain forgets them when it learns a sixth, and whether synaptic intelligence
