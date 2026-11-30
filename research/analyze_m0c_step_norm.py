@@ -36,14 +36,15 @@ def summarize(cells, grid):
         return s["diverged"] == 0 and s["dev"] >= best["dev"] / 2 and s["dev"] > 0
 
     if not usable(best):
-        return {"best": best["eta"], "bestDev": best["dev"], "window": None, "width": 0}
+        return {"best": best["eta"], "bestDev": best["dev"], "window": None, "width": 0,
+                "curve": curve}
     lo = hi = at
     while lo > 0 and usable(curve[lo - 1]):
         lo -= 1
     while hi < len(curve) - 1 and usable(curve[hi + 1]):
         hi += 1
     return {"best": best["eta"], "bestDev": best["dev"],
-            "window": [curve[lo]["eta"], curve[hi]["eta"]], "width": hi - lo + 1}
+            "window": [curve[lo]["eta"], curve[hi]["eta"]], "width": hi - lo + 1, "curve": curve}
 
 
 def choose(summ):
