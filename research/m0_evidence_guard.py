@@ -32,6 +32,9 @@ PINS = [
     {"raw": "m0c-sealed-confirmation-20seed-2026-11-30.json",
      "analysis": "m0c-sealed-confirmation-analysis-2026-11-30.json",
      "blob": "0469209011447b721c0020eadce75a652b77e7bc", "analyzer": "sealed"},
+    {"raw": "m0c-reward-starvation-10seed-2026-11-30.json",
+     "analysis": "m0c-reward-starvation-analysis-2026-11-30.json",
+     "blob": "eeb107173d7bac5d2df1066e6a887459e5fe6165", "analyzer": "reward_starvation"},
 ]
 
 
