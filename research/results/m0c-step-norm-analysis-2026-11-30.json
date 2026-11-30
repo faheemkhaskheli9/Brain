@@ -1,0 +1,119 @@
+{
+  "experiment": "brain-world/m0c-step-norm-windows",
+  "commit": "35e1ed1",
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110
+  ],
+  "grid": [
+    0.001,
+    0.002,
+    0.004,
+    0.008,
+    0.016,
+    0.032,
+    0.064,
+    0.128,
+    0.256,
+    0.512
+  ],
+  "budget": 8000,
+  "rows": 600,
+  "diverged": 185,
+  "summaries": {
+    "fixed:native": {
+      "best": 0.004,
+      "bestDev": 0.4416666666666667,
+      "window": [
+        0.004,
+        0.004
+      ],
+      "width": 1
+    },
+    "fixed:trace-one-step": {
+      "best": 0.016,
+      "bestDev": 0.4111111111111111,
+      "window": [
+        0.004,
+        0.016
+      ],
+      "width": 3
+    },
+    "fixed:no-hidden": {
+      "best": 0.064,
+      "bestDev": 0.5611111111111111,
+      "window": [
+        0.032,
+        0.064
+      ],
+      "width": 2
+    },
+    "fanin:native": {
+      "best": 0.008,
+      "bestDev": 0.55,
+      "window": [
+        0.008,
+        0.008
+      ],
+      "width": 1
+    },
+    "fanin:trace-one-step": {
+      "best": 0.016,
+      "bestDev": 0.5111111111111111,
+      "window": [
+        0.008,
+        0.032
+      ],
+      "width": 3
+    },
+    "fanin:no-hidden": {
+      "best": 0.128,
+      "bestDev": 0.5777777777777777,
+      "window": [
+        0.064,
+        0.128
+      ],
+      "width": 2
+    }
+  },
+  "chosen": {
+    "native": {
+      "mode": "fanin",
+      "eta": 0.008,
+      "window": [
+        0.008,
+        0.008
+      ],
+      "windowWidth": 1,
+      "exit": "NEGATIVE"
+    },
+    "trace-one-step": {
+      "mode": "fanin",
+      "eta": 0.016,
+      "window": [
+        0.008,
+        0.032
+      ],
+      "windowWidth": 3,
+      "exit": "PASS"
+    },
+    "no-hidden": {
+      "mode": "fanin",
+      "eta": 0.128,
+      "window": [
+        0.064,
+        0.128
+      ],
+      "windowWidth": 2,
+      "exit": "PASS"
+    }
+  }
+}

@@ -15,7 +15,7 @@ const DIRECTIONS = [[-1, 0], [1, 0], [0, -1], [0, 1]];
 const SPLITS = Object.freeze({ train: "open", dev: "open", scattered: "scattered", barrier: "barrier" });
 const mix = (seed, salt) => (Math.imul(seed, 1664525) + salt + 1013904223) >>> 0;
 const pick = (R, list) => list[Math.floor(R() * list.length)];
-const layoutKey = ({ start, item, walls }) =>
+export const layoutKey = ({ start, item, walls }) =>
   JSON.stringify([cell(start), cell(item), walls.map(cell).sort((a, b) => a - b)]);
 const digest = value => createHash("sha256").update(value).digest("hex");
 
@@ -49,7 +49,7 @@ function shortestFromItem({ item, walls }) {
   return paths;
 }
 
-function pairedTasks(layout, R) {
+export function pairedTasks(layout, R) {
   const paths = shortestFromItem(layout), start = paths.get(cell(layout.start));
   if (!start?.distance) return null;
   const choices = [];
