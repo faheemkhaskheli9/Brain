@@ -61,6 +61,17 @@ def analyze(record: dict) -> dict:
         raise ValueError("invalid brain-result/1 record")
     if not record["runs"]:
         raise ValueError("no rows")
+    budget = record["config"]["budget"]
+    for r in record["runs"]:
+        if r["status"] != "ok":
+            continue
+        s = r["scores"]
+        if s["training"]["decisions"] != budget:
+            raise ValueError("training budget mismatch " + r["arm"])
+        if s.get("policyOracleQueries") != 0:
+            raise ValueError("policy oracle call " + r["arm"])
+        if r["arm"].startswith("random|") and s["frozen"]["maxGoalsPerRepeat"] > 1:
+            raise ValueError("goal-blind ceiling violated")
     agg = aggregate(record)
     variants = record["config"]["variants"]
     cells = record["config"]["cells"]

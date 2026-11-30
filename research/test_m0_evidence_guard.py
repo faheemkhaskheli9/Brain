@@ -70,11 +70,11 @@ class GuardTests(unittest.TestCase):
 def _bump_score(record):
     for row in record["runs"]:
         if row["status"] == "ok":
-            for key in ("dev", "scattered", "rooms"):
+            for key in ("dev", "scattered", "rooms", "frozen", "comb"):
                 if key in row["scores"]:
                     s = row["scores"][key]
                     s["success"] = min(1.0, s["success"] + 0.25) if s["success"] < 0.75 else 0.0
-            if row["arm"].startswith(("fixed:native", "brain", "native")):
+            if row["arm"].startswith(("fixed:native", "brain", "native", "trace-one-step")):
                 return
 
 

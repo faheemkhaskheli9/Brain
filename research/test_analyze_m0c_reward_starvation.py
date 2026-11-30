@@ -14,8 +14,9 @@ def run(label, cell, s, seed, rate, frozen, deliveries=None, status="ok"):
     return {"arm": f"{label}|{cell}|x{s}", "seed": seed, "split": "dev-reward-starvation",
             "status": status, "reason": None, "seconds": 0.1, "checkpoint": None,
             "scores": {"deliveryRate": rate, "afterFirstReward": 0.5,
-                       "frozen": {"success": frozen},
-                       "training": {"deliveries": 5 if deliveries is None else deliveries},
+                       "frozen": {"success": frozen, "maxGoalsPerRepeat": 1}, "policyOracleQueries": 0,
+                       "training": {"deliveries": 5 if deliveries is None else deliveries,
+                                    "decisions": 10},
                        "primary": {"success": frozen}}}
 
 
@@ -32,7 +33,8 @@ def record(values, rand=(0.01, 5)):
                         runs.append(run(f"{v}@{e}", c, s, seed, rate, fz))
     return {"schema": "brain-result/1", "experiment": "brain-world/m0c-reward-starvation",
             "command": "x", "commit": "abc", "created": "2026-11-30T00:00:00Z", "environment": {},
-            "config": {"variants": VARIANTS, "cells": CELLS, "stretches": [1, 3], "seeds": [101, 102]},
+            "config": {"variants": VARIANTS, "cells": CELLS, "stretches": [1, 3], "seeds": [101, 102],
+                       "budget": 10},
             "budgets": {"trainDecisionsPerRow": 10}, "metrics": {"primary.success": "higher"},
             "baseline": None, "runs": runs}
 
@@ -92,6 +94,21 @@ class Rules(unittest.TestCase):
         t = analyze(r)["table"]["native@0.004"]["d1-g1|x1"]
         self.assertEqual((t["errors"], t["frozen"]), (1, 0.15))
         self.assertEqual(t["class"], "partial")
+
+    def test_integrity_fails_closed(self):
+        for field, value, msg in (("decisions", 11, "budget"), ("oracle", 1, "oracle")):
+            r = record({})
+            x = next(x for x in r["runs"] if x["arm"].startswith("native"))
+            if field == "decisions":
+                x["scores"]["training"]["decisions"] = value
+            else:
+                x["scores"]["policyOracleQueries"] = value
+            with self.assertRaisesRegex(ValueError, msg):
+                analyze(r)
+        r = record({})
+        r["runs"][0]["scores"]["frozen"]["maxGoalsPerRepeat"] = 2
+        with self.assertRaisesRegex(ValueError, "blind"):
+            analyze(r)
 
     def test_missing_or_duplicate_rows_fail(self):
         r = record({})
