@@ -32,6 +32,8 @@
 
 - [M0c same-environment construction learnability controls](m0c-stateful-construction-controls-2026-11-17.md): six public-observation control arms, matched primitive actions, deduplicated structural fingerprints and exact training decision accounting; exploratory fixed-generator pilot only.
 - [Execution addendum: M0a/M0b tests and detailed M0c handoff](agi-execution-addendum-2026-11-12.md): status, critical adversarial findings, next implementation sequence and independent benchmark skepticism.
+- [WP1 step-normaliser results](m0c-step-norm-results-2026-11-30.md): opt-in `GAINS.stepNorm`; `fanin` chosen; native Brain has a 1-point usable step window (NEGATIVE), trace-one-step and no-hidden PASS; dev seeds only.
+- [WP1 step-normaliser protocol](m0c-step-norm-protocol-2026-11-30.md), [WP2 goal-coding protocol](m0c-goal-coding-protocol-2026-11-30.md), [WP3 sealed-confirmation protocol](m0c-sealed-confirmation-protocol-2026-11-30.md): preregistrations for blueprint v1.2.
 - [AGI research execution blueprint v1.2](agi-execution-blueprint-v1.2-2026-11-30.md): M0 close-out plan after Rounds 24–30; width-independent step, relational goal coding vs fair controls on independent families, sealed confirmation; **proposed, not executed**.
 - [AGI research execution blueprint v1.1](agi-execution-blueprint-v1.1-2026-11-12.md): revised canonical M0-to-M8 implementation protocol, explicit code-backed measurement blockers and ordered PR handoffs; **M0 is ready for coding, later stages conditional**.
 - [Historical execution blueprint v1.0](agi-execution-blueprint-2026-11-12.md): preserved predecessor for the Git review record.
