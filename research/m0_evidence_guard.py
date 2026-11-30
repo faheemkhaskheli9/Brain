@@ -23,6 +23,12 @@ PINS = [
     {"raw": "m0c-step-norm-windows-2026-11-30.json",
      "analysis": "m0c-step-norm-analysis-2026-11-30.json",
      "blob": "17aea177f6f43c809628e750f94b3dc9118eac7e", "analyzer": "step_norm"},
+    {"raw": "m0c-goal-coding-10seed-2026-11-30.json",
+     "analysis": "m0c-goal-coding-analysis-2026-11-30.json",
+     "blob": "4c61e839b2ea53ed64722d6b04c6a80f35b03fd7", "analyzer": "goal_coding"},
+    {"raw": "m0c-sealed-confirmation-20seed-2026-11-30.json",
+     "analysis": "m0c-sealed-confirmation-analysis-2026-11-30.json",
+     "blob": "0469209011447b721c0020eadce75a652b77e7bc", "analyzer": "sealed"},
 ]
 
 

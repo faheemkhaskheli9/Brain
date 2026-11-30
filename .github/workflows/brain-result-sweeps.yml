@@ -3,10 +3,8 @@ name: Brain World sweeps as brain-result/1 (#131)
 # Blueprint v1.2 WP4: re-run the README sweeps that have no archived brain-result/1 file
 # (sleep #64, k-WTA #82, timeout #54, orienting #83, synaptic intelligence #56), seeds 1-10,
 # with every timeout and crash kept. Results are uploaded for archiving in research/results.
+# Manual only: each run is about five runner-hours. The archived run is cited in the results note.
 on:
-  pull_request:
-    paths:
-      - .github/workflows/brain-result-sweeps.yml
   workflow_dispatch:
 
 permissions:
