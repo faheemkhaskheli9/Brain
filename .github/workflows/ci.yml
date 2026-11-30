@@ -240,6 +240,7 @@ jobs:
           node game/world/reward_starvation_protocol.mjs --seeds 101 --cells d1-g1,dopen-gopen --stretches 1 --budget 60 --count 2 --repeats 1 --jobs 2 --out /tmp/m0c-reward-starvation-smoke.json
           python research/result_schema.py --check /tmp/m0c-reward-starvation-smoke.json
           python research/analyze_m0c_reward_starvation.py /tmp/m0c-reward-starvation-smoke.json
+          node game/world/test_sealed_families_v13.mjs
       - name: Backprop-free stateful option pilot, masking and frozen tests (#112)
         run: |
           node game/world/test_stateful_options.mjs
