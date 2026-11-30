@@ -1,0 +1,91 @@
+{
+  "experiment": "brain-world/m0c-sealed-confirmation",
+  "commit": "26ee78b",
+  "candidate": "brain-absolute",
+  "control": "q-relative",
+  "budget": 20000,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "arms": {
+    "brain-absolute": {
+      "rooms": 0.0,
+      "maze": 0.0,
+      "train": 0.0
+    },
+    "q-relative": {
+      "rooms": 0.03125,
+      "maze": 0.00026041666666666666,
+      "train": 0.8145833333333334
+    },
+    "random": {
+      "rooms": 0.0,
+      "maze": 0.0,
+      "train": 0.0
+    },
+    "heuristic": {
+      "rooms": 0.790625,
+      "maze": 0.725,
+      "train": 1.0
+    }
+  },
+  "errors": 0,
+  "primary": [
+    {
+      "test": "candidate-minus-control",
+      "diff": -0.015755208333333333,
+      "ci": [
+        -0.020963541666666665,
+        -0.010807291666666666
+      ],
+      "p": 7.62939453125e-06,
+      "holm": 7.62939453125e-06
+    },
+    {
+      "test": "candidate-minus-ceiling",
+      "diff": -0.5,
+      "ci": [
+        -0.5,
+        -0.5
+      ],
+      "p": 1.9073486328125e-06,
+      "holm": 3.814697265625e-06
+    }
+  ],
+  "perFamily": {
+    "rooms": {
+      "diff": -0.03125,
+      "ci": [
+        -0.04166666666666667,
+        -0.021614583333333333
+      ]
+    },
+    "maze": {
+      "diff": -0.00026041666666666666,
+      "ci": [
+        -0.00078125,
+        0.0
+      ]
+    }
+  },
+  "decision": "HOLD"
+}

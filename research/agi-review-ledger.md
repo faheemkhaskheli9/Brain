@@ -345,3 +345,83 @@ Reviewed baseline: main at 49e2c6f1; checked AGENTS.md, INDEX.md, #120/#136, imp
 - **Duplicate resolution:** #207 and #208 test the same question. #208 kept: its test asserts the forced replay reproduces the logging learner's model digest exactly, and it has an executed 10-seed result. #207 closed unmerged; its branch stays on the remote. #215 closed as superseded by blueprint v1.2.
 - **Checks (local container):** every `game/world/test_*.mjs` except the per-seed `test_brain.mjs` passes; ruff, index (0 errors), claims and Python unit discovery pass, except two `test_multimodal_io` video cases that need the optional `cv2` dependency. Seven non-`brain-result/1` files in `research/results` (analysis outputs, continual-baseline manifest) fail `result_schema.py --check` both before and after #211, so #211 caused no regression.
 - **Status:** no new science. HOLD M1–M8; no claims.tsv change. Next: WP1.
+
+## Round 34 — WP1 width-independent step normaliser (2026-11-30)
+
+- **Baseline:** main after WP0 (PR #218). New opt-in `GAINS.stepNorm` (`legacy` default and bit-identical, `fixed`, `fanin`) in `brain.js` learn/sleep, tests in `test_step_norm.mjs`. [Preregistration](m0c-step-norm-protocol-2026-11-30.md) committed at `35e1ed1` before the run; [results](m0c-step-norm-results-2026-11-30.md).
+- **Evidence:** 600 dev-only rows (2 modes × 3 arms × 10 η × seeds 101–110), 185 diverged and kept. Under `fanin` (chosen for every arm): native best 0.55 at η 0.008 but a 1-point window (**NEGATIVE**); trace-one-step 0.51 with a 3-point window (PASS); no-hidden 0.58 with a 2-point window (PASS).
+- **Attack:** the window rule (≥ half the best, zero divergence) is a project choice. Native fails it narrowly (0.26 vs 0.275), and dev success is in-sample. `fanin` shifts but does not widen windows for arms with hidden units; traces, not width, narrow native's window.
+- **Status:** no promotion claim; Brain World default unchanged. HOLD M1–M8.
+
+## Round 35 — WP2 goal coding vs fair controls on #216 families (2026-11-30)
+
+- **Baseline:** [preregistration](m0c-goal-coding-protocol-2026-11-30.md) at `513acd5`, including the disclosed seed-111 pilot that set the 100,000-decision budget. [Results](m0c-goal-coding-results-2026-11-30.md): 440 rows, 0 errors.
+- **Evidence:** Brain (absolute, relative and blind goal coding) delivered in ≤ 0.04% of training episodes and scored 0 on every split at every η. Best control q-relative (engineered offset key): 37% dev, 13.2% scattered, 8.0% barrier. Backprop actor-critic ≤ 2%. Heuristic 92%/87%. No learner exceeds the 0.5 goal-blind ceiling.
+- **Attack:** the coding question is untestable for Brain because it never receives terminal reward on random open layouts with tight deadlines. This is an exploration failure, not evidence about goal representation. The pilot overstated the controls (49% dev at seed 111).
+- **Decision:** v1.2 branch "no public-information learner transfers → repair the task family". WP3 runs as preregistered with candidate brain-absolute@0.001 (a tie at 0).
+
+## Round 36 — WP3 sealed two-family confirmation: HOLD (2026-11-30)
+
+- **Baseline:** second generator (`stateful_sealed_families.mjs`, rooms and maze), manifest hashes committed at `513acd5` before training; WP2 analysis frozen at `ffa4e0c`. [Preregistration](m0c-sealed-confirmation-protocol-2026-11-30.md), [results](m0c-sealed-confirmation-results-2026-11-30.md).
+- **Evidence:** seeds 1–20, 80 rows, 0 errors. Candidate 0/0 on rooms/maze. Control q-relative 81.5% on training layouts but 3.1%/0.0% sealed. P1 −0.016 (Holm 7.6e-6), P2 −0.500 (Holm 3.8e-6): significantly opposite to the hypothesis. **HOLD**; M0 stays open.
+- **Attack:** a null-learning candidate makes WP3 uninformative about Brain transfer. The useful finding is that the engineered tabular control memorises training layouts and collapses on new topologies, harder than on #216 holdouts. This sealed set is now opened and serves only as a regression reference; a follow-up needs new sealed families.
+
+## Round 37 — WP4 M0d audit harness (2026-11-30)
+
+- **Added:** `test_m0d_audit.mjs` (train-score-train equivalence for every WP2 learner, eval-seed sensitivity, clone non-aliasing, NaN-state fail-closed, exact budgets at 1/7/13/61, tampered sealed hash refused, honest null row valid) and `research/m0_evidence_guard.py`. The guard pins the WP1–WP3 raw files by git blob SHA and re-derives every analysis exactly. `test_m0_evidence_guard.py` injects omitted rows, extra decisions, laundered failures, empty metrics, changed scores, unpinned byte edits and tampered analyses; each fails closed. All run in CI.
+- **#131 sweeps:** sleep, k-WTA, timeout, orient and SI re-run as brain-result/1 through a manual CI workflow (`brain-result-sweeps.yml`); archived in a later commit when the run completes.
+- **Status:** the M0d harness covers the v1.2 artifacts. M0 is **not** complete because WP3 is HOLD. HOLD M1–M8; no claims.tsv change.
+
+## Round 38 — #131 sweeps archived; v1.2 status (2026-11-30)
+
+- **Evidence:** five README sweeps (sleep, k-WTA, timeout, orient, SI) re-run on current code, seeds 1–10, in CI run 46463444228 and archived as brain-result/1 ([note](brain-world-sweeps-results-2026-11-30.md)). An earlier independent run (46458208908) printed identical per-arm summaries. Files were extracted from job logs, because artifact hosts are blocked in the authoring container.
+- **Observed:** actor sleep graduates faster (rehearse0+sleepActor −8,081 episodes, p 0.004) at a kept-grasp/listen cost. k-WTA and timeout bootstrapping show no measurable effect. The orienting reflex fails 10/10 seeds. SI adds timeouts and has no forgetting to reduce on this code.
+- **v1.2 status:** WP0 merged (#218). WP1 done (native window NEGATIVE). WP2 done (no learner transfers; Brain delivers 0). WP3 HOLD. WP4 harness, evidence guard and #131 archive done. **M0 remains open.** v1.2 section D points to repairing the training family (a curriculum that lets Brain receive reward) under a new protocol version with new sealed families. HOLD M1–M8; no claims.tsv change.
+
+## Round 39 — Blueprint v1.3 plan: learnability before transfer (2026-11-30)
+
+- **Inspected baseline:** branch `ccr-11f70d0a-h3sj8t` at 41d7c94 (PR #219, v1.2 WP1–WP4, Rounds 34–38) on main 0739f5f.
+- **Plan:** [blueprint v1.3](agi-execution-blueprint-v1.3-2026-11-30.md). WP0 housekeeping (merge #219, log-evidence extractor, README sweep pointers); WP1 reward-starvation diagnostic (item distance × goal distance × deadline stretch, Brain vs random) to separate exploration from credit failure; WP2 equal fixed-schedule curriculum with a learnability gate (frozen train completion ≥ 0.25, above blind coding) that must pass before any sealed set exists; WP3 two new sealed families (one unused generator, one fresh-salt rooms) with v1.2's Holm primaries; WP4 curriculum-leakage and schedule mutations in the evidence guard.
+- **Attack on the plan:** a curriculum is shaping, not autonomous exploration; schedule cells come from Brain's WP1 data and favour it; gate and credit thresholds are project choices; fresh-salt rooms shares a generator with an opened family; exact-key leakage checks miss near-duplicates; dev seeds are used twice.
+- **Status:** documentation only; no code or runs. M0 open. HOLD M1–M8; no claims.tsv change.
+
+## Round 40 — v1.3 WP1 reward-starvation diagnostic (2026-11-30)
+
+- **Evidence:**
+  - Grid: 12 cells × 4 stretches, 6 Brain variant/η arms plus random, dev seeds 101–110, 50,000 decisions, 3,360 rows, 0 errors.
+  - Files: the [results note](m0c-reward-starvation-results-2026-11-30.md), plus raw data and analysis pinned in the evidence guard.
+- **Observed:**
+  - At the fixture deadline, open cells starve both Brain and random of reward (≤ 0.02% delivery).
+  - Brain learns only d1-g1 (trace-one-step@0.032: 0.42 frozen at ×1). Every cell with distance ≥ 2 stays below 0.07 frozen, even at ×12 where training delivers up to 17%. Those cells are credit-limited or partial, not only unexplored.
+  - Longer training deadlines lower frozen d1-g1 completion.
+  - The d1-g1 learning is reward acquisition below the 0.5 blind ceiling, not yet goal conditioning.
+- **Decision:** preregistered exit PASS. The frozen WP2 schedule is trace-one-step@0.032 at ×1, d1-g1 → dopen-gopen at 0.5/0.5. WP2 launched unchanged.
+- **Status:** M0 open. HOLD M1–M8; no claims.tsv change.
+
+## Round 41 — v1.3 WP2 equal-curriculum learnability gate (2026-11-30)
+
+- **Evidence:**
+  - Run: 9 arms × 10 dev seeds, 100,000 decisions each, 440 rows, 0 errors.
+  - Schedule: WP1's frozen schedule (trace-one-step at ×1, d1-g1 then dopen-gopen), identical for every learner.
+  - Files: the [results note](m0c-curriculum-gate-results-2026-11-30.md), plus raw data and analysis pinned in the evidence guard.
+- **Observed:**
+  - The curriculum removes reward starvation. Brain's training delivery on the open family rises from 0.03% to 15%.
+  - The candidate brain-relative@0.016 reaches 0.201 train completion. That is below the 0.25 bar, although it is above brain-blind on dev (+0.094, CI [0.067, 0.118]).
+  - All controls pass the train bar, with q-relative at 0.90 under a near-identical delivery stream.
+  - No arm reaches the 0.5 goal-blind ceiling on heldout families.
+- **Decision:**
+  - Preregistered gate FAIL → **D2**: Brain's learner is the bottleneck. Next is a separate backprop-free credit-rule study (rare-reward replay, fixed vs adaptive trace).
+  - WP3 not run. The comb and rooms2 sealed families stay closed and unopened.
+- **Status:** M0 open. HOLD M1–M8; no claims.tsv change.
+
+## Round 42 — v1.3 status (2026-11-30)
+
+- **WP0:** done (log extractor, README pointers). #219 is awaiting merge. #131 stays open for its non-sweep tasks.
+- **WP1:** PASS. Brain learns only one-step cells, and longer routes are credit-limited.
+- **WP2:** gate FAIL → D2.
+- **WP3:** not run, as the gate requires.
+- **WP4:**
+  - The WP1 and WP2 raw files are pinned and re-derived exactly.
+  - Mutation tests cover a reversed schedule, dropped curriculum decisions, dropped rows and a changed sealed hash.
+  - The WP3 driver refuses curriculum layouts that appear in a sealed family.
+- **Status:** the M0 exit (WP3 pass and WP4 green) is not met. **M0 remains open.** v1.3 points to a backprop-free credit-rule study before any further task or transfer work. HOLD M1–M8; no claims.tsv change.

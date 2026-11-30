@@ -1,0 +1,236 @@
+{
+  "experiment": "brain-world/m0c-goal-coding-controls",
+  "commit": "75771be",
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110
+  ],
+  "budget": 20000,
+  "selected": {
+    "brain-absolute": 0.001,
+    "brain-relative": 0.001,
+    "brain-blind": 0.001,
+    "q-absolute": 0.8,
+    "q-relative": 0.05,
+    "ac-absolute": 0.01,
+    "ac-relative": 0.01,
+    "random": null,
+    "heuristic": null
+  },
+  "arms": {
+    "brain-absolute": {
+      "dev": 0.0,
+      "scattered": {
+        "success": 0.0,
+        "minusCeiling": -0.5,
+        "ci": [
+          -0.5,
+          -0.5
+        ]
+      },
+      "barrier": {
+        "success": 0.0,
+        "minusCeiling": -0.5,
+        "ci": [
+          -0.5,
+          -0.5
+        ]
+      },
+      "heldout": 0.0
+    },
+    "brain-relative": {
+      "dev": 0.0,
+      "scattered": {
+        "success": 0.0,
+        "minusCeiling": -0.5,
+        "ci": [
+          -0.5,
+          -0.5
+        ]
+      },
+      "barrier": {
+        "success": 0.0,
+        "minusCeiling": -0.5,
+        "ci": [
+          -0.5,
+          -0.5
+        ]
+      },
+      "heldout": 0.0
+    },
+    "brain-blind": {
+      "dev": 0.0,
+      "scattered": {
+        "success": 0.0,
+        "minusCeiling": -0.5,
+        "ci": [
+          -0.5,
+          -0.5
+        ]
+      },
+      "barrier": {
+        "success": 0.0,
+        "minusCeiling": -0.5,
+        "ci": [
+          -0.5,
+          -0.5
+        ]
+      },
+      "heldout": 0.0
+    },
+    "q-absolute": {
+      "dev": 0.03177083333333333,
+      "scattered": {
+        "success": 0.005208333333333333,
+        "minusCeiling": -0.4947916666666667,
+        "ci": [
+          -0.5,
+          -0.4895833333333333
+        ]
+      },
+      "barrier": {
+        "success": 0.0,
+        "minusCeiling": -0.5,
+        "ci": [
+          -0.5,
+          -0.5
+        ]
+      },
+      "heldout": 0.0026041666666666665
+    },
+    "q-relative": {
+      "dev": 0.36875,
+      "scattered": {
+        "success": 0.13177083333333334,
+        "minusCeiling": -0.36822916666666666,
+        "ci": [
+          -0.38697916666666665,
+          -0.34739583333333335
+        ]
+      },
+      "barrier": {
+        "success": 0.08020833333333334,
+        "minusCeiling": -0.4197916666666667,
+        "ci": [
+          -0.4463541666666667,
+          -0.3927083333333333
+        ]
+      },
+      "heldout": 0.10598958333333333
+    },
+    "ac-absolute": {
+      "dev": 0.007291666666666667,
+      "scattered": {
+        "success": 0.005208333333333333,
+        "minusCeiling": -0.4947916666666667,
+        "ci": [
+          -0.4984375,
+          -0.490625
+        ]
+      },
+      "barrier": {
+        "success": 0.005208333333333334,
+        "minusCeiling": -0.4947916666666667,
+        "ci": [
+          -0.4984375,
+          -0.4901041666666667
+        ]
+      },
+      "heldout": 0.005208333333333334
+    },
+    "ac-relative": {
+      "dev": 0.013020833333333334,
+      "scattered": {
+        "success": 0.004166666666666667,
+        "minusCeiling": -0.4958333333333333,
+        "ci": [
+          -0.4989583333333333,
+          -0.4911458333333333
+        ]
+      },
+      "barrier": {
+        "success": 0.021354166666666667,
+        "minusCeiling": -0.4786458333333333,
+        "ci": [
+          -0.49375,
+          -0.4583333333333333
+        ]
+      },
+      "heldout": 0.012760416666666666
+    },
+    "random": {
+      "dev": 0.0,
+      "scattered": {
+        "success": 0.0,
+        "minusCeiling": -0.5,
+        "ci": [
+          -0.5,
+          -0.5
+        ]
+      },
+      "barrier": {
+        "success": 0.0,
+        "minusCeiling": -0.5,
+        "ci": [
+          -0.5,
+          -0.5
+        ]
+      },
+      "heldout": 0.0
+    },
+    "heuristic": {
+      "dev": 1.0,
+      "scattered": {
+        "success": 0.9166666666666666,
+        "minusCeiling": 0.4166666666666667,
+        "ci": [
+          0.3958333333333333,
+          0.4395833333333333
+        ]
+      },
+      "barrier": {
+        "success": 0.8708333333333333,
+        "minusCeiling": 0.3708333333333333,
+        "ci": [
+          0.35,
+          0.39166666666666666
+        ]
+      },
+      "heldout": 0.89375
+    }
+  },
+  "wp3": {
+    "candidate": "brain-absolute",
+    "candidateParam": 0.001,
+    "strongestControl": "q-relative",
+    "controlParam": 0.05
+  },
+  "secondary": {
+    "candidate-vs-control": {
+      "a": "brain-absolute",
+      "b": "q-relative",
+      "diff": -0.10598958333333335,
+      "ci": [
+        -0.11796875,
+        -0.09270833333333334
+      ]
+    },
+    "relative-vs-absolute": {
+      "a": "brain-relative",
+      "b": "brain-absolute",
+      "diff": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

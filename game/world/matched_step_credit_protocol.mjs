@@ -46,6 +46,20 @@ export function matchedLearn(brain, eta, reward, next, end) {
     return GAINS.lrP / (1 + brain.hh);   // the actor step learn() applied
   } finally { [GAINS.lrP, GAINS.lrV] = saved; }
 }
+// Blueprint v1.2 WP1: learn() with GAINS.stepNorm = mode and lrP = lrV = eta, no external
+// rescaling. Returns the actor step learn() applied (eta / divisor).
+export const STEP_NORMS = Object.freeze(["fixed", "fanin"]);
+export function normLearn(brain, eta, mode, reward, next, end) {
+  if (!(eta > 0) || !Number.isFinite(eta) || !STEP_NORMS.includes(mode))
+    throw new Error("invalid step-norm learn");
+  const saved = [GAINS.lrP, GAINS.lrV, GAINS.stepNorm];
+  GAINS.lrP = eta; GAINS.lrV = eta; GAINS.stepNorm = mode;
+  try {
+    const divisor = brain.stepDivisor(brain.h);
+    brain.learn(reward, next, end);
+    return eta / divisor;
+  } finally { [GAINS.lrP, GAINS.lrV, GAINS.stepNorm] = saved; }
+}
 
 // flag-only (used by the Round 30 transfer protocol): goal plane zeroed, at-goal flag kept.
 export const SENSE_ARMS = Object.freeze([...ARMS, "flag-only"]);
@@ -57,7 +71,7 @@ function senseFor(task, state, arm) {
 }
 
 export function rollout(model, arm, task, { learn = false, eta = null, cap = task.maxSteps,
-  rewards = null } = {}) {
+  rewards = null, stepNorm = null } = {}) {
   if (!SENSE_ARMS.includes(arm) || !Number.isSafeInteger(cap) || cap < 1 || cap > task.maxSteps)
     throw new Error("invalid protocol episode");
   const brain = model.brains[0], was = [brain.learning, brain.greedy];
@@ -75,11 +89,13 @@ export function rollout(model, arm, task, { learn = false, eta = null, cap = tas
       if (learn) {
         rewards?.push(result.reward);
         const next = result.done ? null : brain.encode(senseFor(task, result.state, arm), 0);
-        const applied = matchedLearn(brain, eta, result.reward, next, result.done || k === cap - 1);
+        const end = result.done || k === cap - 1;
+        const applied = stepNorm ? normLearn(brain, eta, stepNorm, result.reward, next, end)
+          : matchedLearn(brain, eta, result.reward, next, end);
         if (!Number.isFinite(brain.dopamine)) throw new Error("nonfinite TD error");
         out.tdAbsSum += Math.abs(brain.dopamine);
         out.stepSum += applied;
-        out.stepMaxDev = Math.max(out.stepMaxDev, Math.abs(applied - eta) / eta);
+        if (!stepNorm) out.stepMaxDev = Math.max(out.stepMaxDev, Math.abs(applied - eta) / eta);
       }
       state = result.state;
       if (result.done) { out.success = result.success; break; }
@@ -124,19 +140,19 @@ export function goalSensitivity(model, arm, seed, goals = GOALS) {
 }
 
 // Goal order comes from a seed-only RNG: every arm and eta sees the same goal sequence.
-export function train(model, arm, split, seed, budget, eta, goals = GOALS) {
+export function train(model, arm, split, seed, budget, eta, goals = GOALS, stepNorm = null) {
   const R = rng(mix(seed, 307)), rewards = [];
   let decisions = 0, episodes = 0, deliveries = 0, td = 0, stepSum = 0, stepMaxDev = 0;
   while (decisions < budget) {
     const goal = goals[split][Math.floor(R() * goals[split].length)];
     const x = rollout(model, arm, taskFor(goal, split), { learn: true, eta, rewards,
-      cap: Math.min(12, budget - decisions) });
+      cap: Math.min(12, budget - decisions), stepNorm });
     decisions += x.decisions; episodes++; deliveries += Number(x.success);
     td += x.tdAbsSum; stepSum += x.stepSum; stepMaxDev = Math.max(stepMaxDev, x.stepMaxDev);
   }
   if (decisions !== budget || rewards.length !== budget) throw new Error("decision budget mismatch");
   return { decisions, episodes, deliveries, meanAbsTD: td / budget, meanActorStep: stepSum / budget,
-    maxStepRelDev: stepMaxDev, eta };
+    maxStepRelDev: stepMaxDev, eta, ...(stepNorm ? { stepNorm } : {}) };
 }
 
 export function attempt(fields, fn) {
@@ -177,7 +193,7 @@ export function select({ seeds = DEV_SEEDS, etas = ETAS, budget = 8000, repeats 
 }
 
 export function evalArm(seed, arm, eta, { budget = 8000, repeats = 12, goals = GOALS,
-  split = "eval" } = {}) {
+  split = "eval", stepNorm = null } = {}) {
   if (!Number.isSafeInteger(seed) || seed < 0 || DEV_SEEDS.includes(seed))
     throw new Error("evaluation seeds must be disjoint from development seeds");
   return attempt({ arm: label(arm, eta), seed, split }, () => {
@@ -185,7 +201,7 @@ export function evalArm(seed, arm, eta, { budget = 8000, repeats = 12, goals = G
     const both = () => ({ train: score(model, arm, "train", repeats, seed, goals),
       heldout: score(model, arm, "heldout", repeats, seed, goals) });
     const before = both();
-    const training = train(model, arm, "train", seed, budget, eta, goals);
+    const training = train(model, arm, "train", seed, budget, eta, goals, stepNorm);
     const after = both();
     return { eta, baseArm: arm, before, training, after, primary: after.train,
       goalSensitivity: goalSensitivity(model, arm, mix(seed, 401), goals),
