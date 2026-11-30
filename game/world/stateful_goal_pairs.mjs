@@ -49,7 +49,9 @@ function shortestFromItem({ item, walls }) {
   return paths;
 }
 
-export function pairedTasks(layout, R) {
+// goalDistance (v1.3 curriculum only): require both goals at exactly this distance from the
+// item, 1 allowed. Default null keeps the fixture rule (any distance >= 2) and its RNG draws.
+export function pairedTasks(layout, R, goalDistance = null) {
   const paths = shortestFromItem(layout), start = paths.get(cell(layout.start));
   if (!start?.distance) return null;
   const choices = [];
@@ -58,7 +60,8 @@ export function pairedTasks(layout, R) {
   const targets = layout.goal ? [cell(layout.goal)] : GRID.map(cell);
   for (const a of targets) {
     const left = paths.get(a);
-    if (!left || left.distance < 2 || a === cell(layout.start)) continue;
+    if (!left || a === cell(layout.start) ||
+        (goalDistance === null ? left.distance < 2 : left.distance !== goalDistance)) continue;
     for (const [b, right] of paths) {
       if ((!layout.goal && b <= a) || b === cell(layout.start) ||
           right.distance !== left.distance || (left.first & right.first)) continue;

@@ -232,8 +232,14 @@ jobs:
           node game/world/test_m0d_audit.mjs
           python research/m0_evidence_guard.py
           python research/test_m0_evidence_guard.py
-      - name: Blueprint v1.3 CI-log evidence extractor fails closed
-        run: python research/test_extract_log_evidence.py
+      - name: Blueprint v1.3 log extractor and WP1 reward-starvation protocol
+        run: |
+          python research/test_extract_log_evidence.py
+          node game/world/test_reward_starvation_protocol.mjs
+          python research/test_analyze_m0c_reward_starvation.py
+          node game/world/reward_starvation_protocol.mjs --seeds 101 --cells d1-g1,dopen-gopen --stretches 1 --budget 60 --count 2 --repeats 1 --jobs 2 --out /tmp/m0c-reward-starvation-smoke.json
+          python research/result_schema.py --check /tmp/m0c-reward-starvation-smoke.json
+          python research/analyze_m0c_reward_starvation.py /tmp/m0c-reward-starvation-smoke.json
       - name: Backprop-free stateful option pilot, masking and frozen tests (#112)
         run: |
           node game/world/test_stateful_options.mjs

@@ -75,7 +75,10 @@ export function makeLearner(arm, seed, param, stepNorm) {
 
 const brainInput = obs => layout(obs, "aligned");
 // Training episode on a copy of the task whose deadline is `stretch` times the fixture's.
-function trainEpisode(L, task, cap, stats) {
+// v1.3: L.trace === "one-step" clears Brain's eligibility traces before every decision (the
+// trace-one-step variant); stats.firstDelivery, when initialised to null, records the global
+// decision count of the first delivery. Neither changes v1.2 behaviour when absent.
+export function trainEpisode(L, task, cap, stats) {
   const mode = MODE[L.arm];
   let state = initial(task), k = 0;
   const steps = [];
@@ -84,6 +87,7 @@ function trainEpisode(L, task, cap, stats) {
   while (!state.done && k < cap) {
     const obs = goalObservation(observe(task, state), mode);
     let action, f;
+    if (brain && L.trace === "one-step") { brain.ev.fill(0); brain.eP.fill(0); }
     if (brain) action = brain.act(brain.encode(brainInput(obs), 0), ALLOWED);
     else if (L.q) action = L.q.act(obs, true);
     else ({ k: action, f } = L.net.act(Float64Array.from(obs), ALLOWED, false));
@@ -98,6 +102,7 @@ function trainEpisode(L, task, cap, stats) {
     } else if (L.q) L.q.update(obs, action, result.reward, nextObs, result.done);
     else steps.push({ x: Float64Array.from(obs), allowed: ALLOWED, k: action, f, r: result.reward });
     stats.deliveries += Number(result.success);
+    if (result.success && stats.firstDelivery === null) stats.firstDelivery = stats.decisions;
     state = result.state;
   }
   if (steps.length) {
