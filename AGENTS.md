@@ -69,7 +69,7 @@ with DOI/URL; record exact versions and limits. Update relevant backlinks /
 research/README.md; do not duplicate existing work.
 
 Before proposing a new Brain mechanism, consult
-[the latest evidence-gated execution blueprint](research/agi-execution-blueprint-v1.1-2026-11-12.md),
+[the latest evidence-gated execution blueprint](research/agi-execution-blueprint-v1.2-2026-11-30.md),
 [the append-only adversarial review ledger](research/agi-review-ledger.md),
 the current issues #120/#136, and [implementation status](research/implementation-status.md).
 After each material decision or code result, append the review outcome (baseline

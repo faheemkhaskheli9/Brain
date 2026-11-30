@@ -260,3 +260,10 @@ Reviewed baseline: main at 49e2c6f1; checked AGENTS.md, INDEX.md, #120/#136, imp
   - The hidden-layer effect is confounded by the |h|² step normaliser.
   - HOLD M1–M8; no claims.tsv change.
 - **Next:** a step normaliser independent of hidden width, ≥ 20 seeds or fewer contrasts, a family where one memorised route cannot reach 1/k, then independent heldout families (#112/#153/#154).
+
+## Blueprint v1.2 — M0 close-out plan (2026-11-30)
+
+- **Inspected baseline:** main [af40c8d](https://github.com/faheemkhaskheli9/Brain/commit/af40c8d2371f1db157e09f916d9eccd2913a5833); open PRs #207, #208, #211, #214 (Rounds 29–30), #215 (branching plan) and #216 (independent goal-pair fixtures) read from their branches; `brain.js::learn/sleep` step normaliser. Round number left unassigned because #214 and #215 both append "Round 29".
+- **Plan:** [blueprint v1.2](agi-execution-blueprint-v1.2-2026-11-30.md). WP0 consolidate open PRs and renumber ledger; WP1 opt-in width-independent step normaliser with usable-window reporting; WP2 one-hot vs relational goal coding vs tuned tabular/gradient controls on the #216 families; WP3 sealed two-family 20-seed confirmation with two Holm-corrected primaries; WP4 M0d mutation harness close-out.
+- **Attack on the plan:** relational adapter is engineered input, not learned abstraction; #216 holdouts are rejection-sampled and may be easy, so WP3 requires a new generator; paired-goal 50% ceiling limits power; Round 30's no-hidden win is one family and 5 dev seeds.
+- **Status:** documentation only; no code, runs or tests of the learner executed. #215 proposed to be closed as superseded. HOLD M1–M8; no claims.tsv change.
