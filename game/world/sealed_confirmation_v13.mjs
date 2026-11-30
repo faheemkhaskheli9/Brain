@@ -11,12 +11,21 @@ import { FAMILIES, SEALED_SEEDS, sealedSuiteV13 } from "./stateful_sealed_famili
 import { FAMILIES as OLD, sealedSuite } from "./stateful_sealed_families.mjs";
 import { MODE, isLearner, makeLearner, policyFactory } from "./goal_coding_protocol.mjs";
 import { scheduleHash, trainCurriculum } from "./curriculum_protocol.mjs";
+import { assertNoLeak, curriculumPairs } from "./goal_curriculum.mjs";
 import { attempt } from "./matched_step_credit_protocol.mjs";
 import { resultRecord, writeResult } from "./result.mjs";
 
 const mix = (a, b) => (Math.imul(a >>> 0, 1664525) + b + 1013904223) >>> 0;
 const mean = a => a.length ? a.reduce((s, v) => s + v, 0) / a.length : 0;
 const TRACE = { native: null, "trace-one-step": "one-step" };
+const parseCell = c => c.slice(1).split("-g").map(v => v === "open" ? "open" : Number(v));
+
+// WP4: no curriculum stage may contain a sealed (v1.3) or opened v1.2 evaluation layout.
+export function assertCurriculumSealedFree(seed, plan, suites) {
+  const stages = plan.schedule.stages.filter(s => s.cell !== "dopen-gopen")
+    .map(s => curriculumPairs(seed, ...parseCell(s.cell), plan.count));
+  return assertNoLeak(stages, suites);
+}
 
 export function frozenPlan(wp2Analysis, wp2Config) {
   if (wp2Analysis.gate?.decision !== "PASS" || !wp2Analysis.wp3?.runWp3)
@@ -35,6 +44,7 @@ export function confirmRow(arm, param, seed, plan, manifest, suites = {
     if (seed > 100) throw new Error("confirmation seeds are 1-20");
     const sealed = suites.sealed(seed, plan.count), old = suites.old(seed, plan.count);
     const open = buildGoalPairSuite(seed, plan.count);
+    assertCurriculumSealedFree(seed, plan, [sealed, old]);
     const L = isLearner(arm) ? makeLearner(arm, seed, param, plan.stepNorm) : null;
     if (L && arm.startsWith("brain")) L.trace = TRACE[plan.schedule.variant];
     const training = L ? trainCurriculum(L, seed, plan.schedule, plan.budget, plan.count, open) :

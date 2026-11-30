@@ -1,6 +1,7 @@
 // v1.3 WP3 driver regressions on UNSEALED seed 99 (sealed seeds 1-20 are never scored here).
 import assert from "node:assert/strict";
 import { confirmRow, frozenPlan } from "./sealed_confirmation_v13.mjs";
+import { curriculumPairs } from "./goal_curriculum.mjs";
 import { scheduleHash } from "./curriculum_protocol.mjs";
 import { buildSealedSuite } from "./stateful_sealed_families.mjs";
 import { buildSealedSuiteV13, sealedSuiteV13 } from "./stateful_sealed_families_v13.mjs";
@@ -28,4 +29,12 @@ const tampered = { count: 3, familyHashes: { 99: { ...v13.manifest.familyHashes,
 assert.equal(confirmRow("random", null, 99, plan, tampered,
   { ...suites, sealed: (s, n) => sealedSuiteV13(s, n, tampered) }).status, "error", "tampered hash refused");
 assert.equal(confirmRow("random", null, 101, plan, manifest, suites).status, "error", "dev seed refused");
+// WP4 mutation: a sealed family that contains a curriculum layout must fail closed.
+const leaky = (s, n) => {
+  const real = sealedSuiteV13(s, n, manifest);
+  return { ...real, splits: { ...real.splits, comb: [curriculumPairs(99, 1, 1, 3)[0], ...real.splits.comb.slice(1)] } };
+};
+const leak = confirmRow("random", null, 99, plan, manifest, { ...suites, sealed: leaky });
+assert.equal(leak.status, "error");
+assert.match(leak.reason, /leaks/);
 console.log("v1.3 sealed confirmation tests passed");

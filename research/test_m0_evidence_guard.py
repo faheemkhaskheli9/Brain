@@ -14,8 +14,9 @@ class GuardTests(unittest.TestCase):
         for pin in PINS:
             for key in ("raw", "analysis"):
                 shutil.copy(RESULTS / pin[key], self.dir / pin[key])
-        manifest = "m0c-sealed-families-manifest-2026-11-30.json"
-        shutil.copy(RESULTS / manifest, self.dir / manifest)
+        for manifest in ("m0c-sealed-families-manifest-2026-11-30.json",
+                         "m0c-sealed-families-v13-manifest-2026-11-30.json"):
+            shutil.copy(RESULTS / manifest, self.dir / manifest)
 
     def tearDown(self):
         shutil.rmtree(self.dir)
@@ -49,6 +50,28 @@ class GuardTests(unittest.TestCase):
                 if name.startswith(("omitted failed", "failed row")) and all(
                         x["status"] == "ok" for x in rec["runs"]):
                     continue
+                self.setUp()
+                pins = self.mutate_raw(pin, fn)
+                self.assertTrue(check_all(pins, self.dir), f"{pin['raw']}: {name} not detected")
+
+    def test_v13_specific_mutations_fail_closed(self):
+        """Blueprint v1.3 WP4: schedule, curriculum-budget and sealed-hash corruptions."""
+        def learner(r):
+            return next(x for x in r["runs"] if x["status"] == "ok" and x["scores"]["training"].get("stages"))
+        kinds = {
+            "curriculum": {
+                "schedule differs between arms": lambda r: learner(r)["scores"]["training"]["stages"].reverse(),
+                "curriculum decisions left out": lambda r: learner(r)["scores"]["training"]["stages"][0]
+                .update(decisions=0),
+            },
+            "sealed_v13": {
+                "schedule differs between arms": lambda r: learner(r)["scores"]["training"]["stages"].reverse(),
+                "sealed hash changed after training": lambda r: next(
+                    x for x in r["runs"] if x["status"] == "ok")["scores"]["sealedHashes"].update(comb="0" * 64),
+            },
+        }
+        for pin in PINS:
+            for name, fn in kinds.get(pin["analyzer"], {}).items():
                 self.setUp()
                 pins = self.mutate_raw(pin, fn)
                 self.assertTrue(check_all(pins, self.dir), f"{pin['raw']}: {name} not detected")
