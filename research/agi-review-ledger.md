@@ -384,3 +384,16 @@ Reviewed baseline: main at 49e2c6f1; checked AGENTS.md, INDEX.md, #120/#136, imp
 - **Plan:** [blueprint v1.3](agi-execution-blueprint-v1.3-2026-11-30.md). WP0 housekeeping (merge #219, log-evidence extractor, README sweep pointers); WP1 reward-starvation diagnostic (item distance × goal distance × deadline stretch, Brain vs random) to separate exploration from credit failure; WP2 equal fixed-schedule curriculum with a learnability gate (frozen train completion ≥ 0.25, above blind coding) that must pass before any sealed set exists; WP3 two new sealed families (one unused generator, one fresh-salt rooms) with v1.2's Holm primaries; WP4 curriculum-leakage and schedule mutations in the evidence guard.
 - **Attack on the plan:** a curriculum is shaping, not autonomous exploration; schedule cells come from Brain's WP1 data and favour it; gate and credit thresholds are project choices; fresh-salt rooms shares a generator with an opened family; exact-key leakage checks miss near-duplicates; dev seeds are used twice.
 - **Status:** documentation only; no code or runs. M0 open. HOLD M1–M8; no claims.tsv change.
+
+## Round 40 — v1.3 WP1 reward-starvation diagnostic (2026-11-30)
+
+- **Evidence:**
+  - Grid: 12 cells × 4 stretches, 6 Brain variant/η arms plus random, dev seeds 101–110, 50,000 decisions, 3,360 rows, 0 errors.
+  - Files: the [results note](m0c-reward-starvation-results-2026-11-30.md), plus raw data and analysis pinned in the evidence guard.
+- **Observed:**
+  - At the fixture deadline, open cells starve both Brain and random of reward (≤ 0.02% delivery).
+  - Brain learns only d1-g1 (trace-one-step@0.032: 0.42 frozen at ×1). Every cell with distance ≥ 2 stays below 0.07 frozen, even at ×12 where training delivers up to 17%. Those cells are credit-limited or partial, not only unexplored.
+  - Longer training deadlines lower frozen d1-g1 completion.
+  - The d1-g1 learning is reward acquisition below the 0.5 blind ceiling, not yet goal conditioning.
+- **Decision:** preregistered exit PASS. The frozen WP2 schedule is trace-one-step@0.032 at ×1, d1-g1 → dopen-gopen at 0.5/0.5. WP2 launched unchanged.
+- **Status:** M0 open. HOLD M1–M8; no claims.tsv change.
