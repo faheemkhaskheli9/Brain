@@ -241,6 +241,12 @@ jobs:
           python research/result_schema.py --check /tmp/m0c-reward-starvation-smoke.json
           python research/analyze_m0c_reward_starvation.py /tmp/m0c-reward-starvation-smoke.json
           node game/world/test_sealed_families_v13.mjs
+          node game/world/test_curriculum_protocol.mjs
+          python research/test_analyze_m0c_curriculum.py
+          printf '%s' '{"exit":"PASS","schedule":{"variant":"native","eta":0.008,"stretch":3,"stages":[{"cell":"d1-g1","share":0.5},{"cell":"dopen-gopen","share":0.5}]}}' > /tmp/wp1-smoke.json
+          node game/world/curriculum_protocol.mjs --wp1-analysis /tmp/wp1-smoke.json --seeds 101 --budget 61 --count 2 --repeats 1 --jobs 2 --out /tmp/m0c-curriculum-smoke.json
+          python research/result_schema.py --check /tmp/m0c-curriculum-smoke.json
+          python research/analyze_m0c_curriculum.py /tmp/m0c-curriculum-smoke.json
       - name: Backprop-free stateful option pilot, masking and frozen tests (#112)
         run: |
           node game/world/test_stateful_options.mjs
