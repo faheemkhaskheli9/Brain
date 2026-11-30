@@ -397,3 +397,31 @@ Reviewed baseline: main at 49e2c6f1; checked AGENTS.md, INDEX.md, #120/#136, imp
   - The d1-g1 learning is reward acquisition below the 0.5 blind ceiling, not yet goal conditioning.
 - **Decision:** preregistered exit PASS. The frozen WP2 schedule is trace-one-step@0.032 at ×1, d1-g1 → dopen-gopen at 0.5/0.5. WP2 launched unchanged.
 - **Status:** M0 open. HOLD M1–M8; no claims.tsv change.
+
+## Round 41 — v1.3 WP2 equal-curriculum learnability gate (2026-11-30)
+
+- **Evidence:**
+  - Run: 9 arms × 10 dev seeds, 100,000 decisions each, 440 rows, 0 errors.
+  - Schedule: WP1's frozen schedule (trace-one-step at ×1, d1-g1 then dopen-gopen), identical for every learner.
+  - Files: the [results note](m0c-curriculum-gate-results-2026-11-30.md), plus raw data and analysis pinned in the evidence guard.
+- **Observed:**
+  - The curriculum removes reward starvation. Brain's training delivery on the open family rises from 0.03% to 15%.
+  - The candidate brain-relative@0.016 reaches 0.201 train completion. That is below the 0.25 bar, although it is above brain-blind on dev (+0.094, CI [0.067, 0.118]).
+  - All controls pass the train bar, with q-relative at 0.90 under a near-identical delivery stream.
+  - No arm reaches the 0.5 goal-blind ceiling on heldout families.
+- **Decision:**
+  - Preregistered gate FAIL → **D2**: Brain's learner is the bottleneck. Next is a separate backprop-free credit-rule study (rare-reward replay, fixed vs adaptive trace).
+  - WP3 not run. The comb and rooms2 sealed families stay closed and unopened.
+- **Status:** M0 open. HOLD M1–M8; no claims.tsv change.
+
+## Round 42 — v1.3 status (2026-11-30)
+
+- **WP0:** done (log extractor, README pointers). #219 is awaiting merge. #131 stays open for its non-sweep tasks.
+- **WP1:** PASS. Brain learns only one-step cells, and longer routes are credit-limited.
+- **WP2:** gate FAIL → D2.
+- **WP3:** not run, as the gate requires.
+- **WP4:**
+  - The WP1 and WP2 raw files are pinned and re-derived exactly.
+  - Mutation tests cover a reversed schedule, dropped curriculum decisions, dropped rows and a changed sealed hash.
+  - The WP3 driver refuses curriculum layouts that appear in a sealed family.
+- **Status:** the M0 exit (WP3 pass and WP4 green) is not met. **M0 remains open.** v1.3 points to a backprop-free credit-rule study before any further task or transfer work. HOLD M1–M8; no claims.tsv change.
