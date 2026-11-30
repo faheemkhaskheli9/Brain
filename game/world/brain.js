@@ -93,6 +93,11 @@ export const GAINS = { gamma: 0.96, lambda: 0.85, lrV: 0.05, lrP: 0.05, stepCost
   // Other modes use observed TD-error priorities or terminal failure outcomes,
   // with inverse-probability correction. These are opt-in experimental arms.
   sleepSampler: "uniform", sleepPriorityAlpha: 0.6, sleepUniformMix: 0.2, sleepImportanceBeta: 1,
+  // Divisor of lrP/lrV (blueprint v1.2 WP1). "legacy": 1 + running mean of |h|^2, so the per-weight
+  // step shrinks as hidden width grows. "fixed": 1, the per-weight step is lr whatever the width.
+  // "fanin": 1 + mean h^2 over the active (nonzero) features, so it tracks activity amplitude but
+  // not the number of units. Opt-in; Brain World uses "legacy".
+  stepNorm: "legacy",
   // k-winners-take-all on the hidden units (issue #82): keep only the kwta strongest, 0 = off.
   kwta: 0,
   // Timeouts of grasp, listen and read (issue #54, Pardo et al. 2018): 0 = treat as the task's end,
@@ -388,11 +393,24 @@ export class Brain {
     // and a small current one would blow the step up (it made the critic diverge).
     let hh = 0; for (let i = 0; i < this.nH; i++) hh += this.h[i] * this.h[i];
     this.hh = this.hh ? 0.99 * this.hh + 0.01 * hh : hh;
-    const norm = 1 + this.hh;
+    const norm = this.stepDivisor(this.h);
     const av = GAINS.lrV / norm, ap = GAINS.lrP / norm;
     this.update(this.v, this.ev, av, delta, this.syn.v);
     this.update(this.P, this.eP, ap, delta, this.syn.P);
     if (end) { this.ev.fill(0); this.eP.fill(0); }
+  }
+
+  // What learn() and sleep() divide lrP and lrV by (GAINS.stepNorm). h: the features being updated.
+  stepDivisor(h) {
+    const mode = GAINS.stepNorm;
+    if (mode === "legacy") return 1 + (this.hh || 0);
+    if (mode === "fixed") return 1;
+    if (mode === "fanin") {
+      let s = 0, n = 0;
+      for (let i = 0; i < h.length; i++) if (h[i] !== 0) { s += h[i] * h[i]; n++; }
+      return 1 + (n ? s / n : 0);
+    }
+    throw new Error(`unknown GAINS.stepNorm: ${mode}`);
   }
 
   // w += a * delta * e (trace x dopamine). With GAINS.si on, also add dw^2 / a to omega and pull w
@@ -426,7 +444,8 @@ export class Brain {
   // by rho = min(1, pi_now / pi_then) (truncated importance weight, as in Retrace: Munos et al.
   // 2016), because the policy has changed since the step was lived. The live traces are untouched.
   sleep(mem, n, rand) {
-    const norm = 1 + (this.hh || 0), av = GAINS.lrV / norm, ap = GAINS.lrP / norm;
+    const perSample = GAINS.stepNorm === "fanin";
+    let norm = perSample ? 1 : this.stepDivisor(null), av = GAINS.lrV / norm, ap = GAINS.lrP / norm;
     const pi = new Float32Array(N_ACT);
     for (let k = 0; k < n; k++) {
       const draw = GAINS.sleepSampler === "uniform" ? { index: mem.sample(rand), importance: 1 }
@@ -434,6 +453,7 @@ export class Brain {
       const e = draw.index;
       if (e < 0) return;
       const h = this.encode(mem.sense(e), mem.slot[e]), nx = mem.next(e);
+      if (perSample) { norm = this.stepDivisor(h); av = GAINS.lrV / norm; ap = GAINS.lrP / norm; }
       const delta = mem.r[e] + (nx >= 0 ? GAINS.gamma * this.value(this.encode(mem.sense(nx), mem.slot[nx])) : 0) - this.value(h);
       // Refresh stale TD priorities after sampling. Inverse-probability
       // weighting corrects replay selection bias; actor off-policy correction
