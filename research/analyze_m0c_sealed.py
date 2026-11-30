@@ -25,8 +25,9 @@ def mean(xs):
     return sum(xs) / len(xs)
 
 
-def analyze(record, manifest, seeds=SEEDS):
-    if record.get("experiment") != EXPERIMENT:
+def analyze(record, manifest, seeds=SEEDS, families=FAMILIES, experiment=EXPERIMENT):
+    FAMILIES = families  # noqa: N806 (v1.3 reuses this analysis with its own sealed families)
+    if record.get("experiment") != experiment:
         raise ValueError("wrong experiment")
     cfg = record["config"]
     if cfg.get("smoke"):
@@ -58,7 +59,7 @@ def analyze(record, manifest, seeds=SEEDS):
                 for s in seeds]
 
     def held(arm):
-        return [(a + b) / 2 for a, b in zip(fam(arm, "rooms"), fam(arm, "maze"))]
+        return [mean(v) for v in zip(*(fam(arm, f) for f in FAMILIES))]
 
     counts = {r["scores"][f]["episodes"] for r in got.values() if r["status"] == "ok"
               for f in FAMILIES}
@@ -75,7 +76,7 @@ def analyze(record, manifest, seeds=SEEDS):
     passed = (adj[0] < 0.05 and mean(d1) > 0 and adj[1] < 0.05 and mean(d2) > 0 and
               all(v["diff"] >= 0.10 and v["ci"][0] > 0 for v in per_family.values()))
     return {
-        "experiment": EXPERIMENT, "commit": record.get("commit"), "candidate": cand,
+        "experiment": experiment, "commit": record.get("commit"), "candidate": cand,
         "control": ctrl, "budget": budget, "seeds": seeds,
         "arms": {a: {f: mean(fam(a, f)) for f in FAMILIES} | {"train": mean(
             [got[a, s]["scores"]["train"]["success"] if got[a, s]["status"] == "ok" else 0.0

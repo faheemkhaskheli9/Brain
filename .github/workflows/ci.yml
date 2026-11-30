@@ -247,6 +247,8 @@ jobs:
           node game/world/curriculum_protocol.mjs --wp1-analysis /tmp/wp1-smoke.json --seeds 101 --budget 61 --count 2 --repeats 1 --jobs 2 --out /tmp/m0c-curriculum-smoke.json
           python research/result_schema.py --check /tmp/m0c-curriculum-smoke.json
           python research/analyze_m0c_curriculum.py /tmp/m0c-curriculum-smoke.json
+          node game/world/test_sealed_confirmation_v13.mjs
+          python research/test_analyze_m0c_sealed_v13.py
       - name: Backprop-free stateful option pilot, masking and frozen tests (#112)
         run: |
           node game/world/test_stateful_options.mjs
