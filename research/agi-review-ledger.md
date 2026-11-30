@@ -267,3 +267,81 @@ Reviewed baseline: main at 49e2c6f1; checked AGENTS.md, INDEX.md, #120/#136, imp
 - **Plan:** [blueprint v1.2](agi-execution-blueprint-v1.2-2026-11-30.md). WP0 consolidate open PRs and renumber ledger; WP1 opt-in width-independent step normaliser with usable-window reporting; WP2 one-hot vs relational goal coding vs tuned tabular/gradient controls on the #216 families; WP3 sealed two-family 20-seed confirmation with two Holm-corrected primaries; WP4 M0d mutation harness close-out.
 - **Attack on the plan:** relational adapter is engineered input, not learned abstraction; #216 holdouts are rejection-sampled and may be easy, so WP3 requires a new generator; paired-goal 50% ceiling limits power; Round 30's no-hidden win is one family and 5 dev seeds.
 - **Status:** documentation only; no code, runs or tests of the learner executed. #215 proposed to be closed as superseded. HOLD M1–M8; no claims.tsv change.
+
+## Round 29 — reject experiment records without outcome metrics (2026-11-23; PR #211, appended as Round 27 on its branch, renumbered at merge)
+
+- **Inspected source:** `main` at [`bcd3c87`](https://github.com/faheemkhaskheli9/Brain/commit/bcd3c87e561c8e9dbc59b178286b4b22edf604c7), `research/result_schema.py::validate`, `research/test_result_schema.py`, and the `brain-result/1` producer `game/world/result.mjs` (all inspected 2026-11-23).
+- **Adversarial counterexample:** a record with `metrics: {}` and an `ok` run passes validation because the metric loops are vacuous; a record where every run fails also passes without any predeclared measurable outcome. Both can masquerade as valid evidence for results tooling without reporting a target variable.
+- **Narrow correction:** require at least one declared metric in the Python schema validator; preserve accepted directions (`higher`, `lower`), explicit null scores, failed-run reporting, and the existing schema version. The JavaScript producer remains unchanged because the shared validator is the acceptance gate.
+- **Regression design:** reject empty metrics with normal and all-failed runs; exercise the `--check` CLI and retain the existing valid/summary/end-to-end cases. Do not infer any change in learner accuracy or human-brain validity from a reporting fix.
+- **Verification status at proposal:** source review and deterministic tests added; full CI and historical artifact compatibility must be checked on the pushed PR. No neuroscience claim update; M1–M8 remain on **HOLD** pending the independent held-out transfer and credit-assignment falsifiers in Round 26.
+
+## Round 30 — matched-step, one-drop credit protocol executed (2026-11-25; PR #214 Round 29, renumbered at merge)
+
+- **Inspected baseline:** main [af40c8d](https://github.com/faheemkhaskheli9/Brain/commit/af40c8d2371f1db157e09f916d9eccd2913a5833). New `matched_step_credit_protocol.mjs` and analyzer; Brain source unchanged. Run at preregistration commit 88dc3c9, local container, not CI. Details: [preregistration](m0c-matched-step-credit-protocol-2026-11-25.md), [results](m0c-matched-step-credit-results-2026-11-25.md).
+- **Defects fixed from Round 28 (code-observed):**
+  - Per-weight step depended on hidden width (no-hidden ~9× larger).
+  - Misplaced drops were not terminal, so a goal-blind sweep of all three goals fit in 12 steps.
+  - Scoring drew different random numbers per goal.
+  - 10 seeds against 12 contrasts.
+- **Design:**
+  - Every arm learns at exactly η per weight; the analyzer gates this to 1e-9 relative.
+  - η is selected on dev goals and seeds (native arm), then frozen.
+  - A misplaced drop ends the episode, and scoring uses common random numbers, so goal-blind success is at most 1/k exactly (gated).
+  - 20 seeds; 3 contrasts × 2 η; Holm.
+- **Results:**
+  - Selected η 0.004, second-best 0.008.
+  - Native trained 67.2% vs goal-masked 28.6% (+38.6 pp, Holm p 1e-5), and +33.9 pp above the 1/3 goal-blind ceiling.
+  - Heldout: native 8.8% vs 0% masked, but far below the 1/2 ceiling.
+  - Hidden layer: +63.3 / +44.9 pp, Holm-significant at both η.
+  - Eligibility: +12.5 pp at 0.004 (significant), −10.1 pp at 0.008 (not significant).
+- **Adversarial correction:**
+  - No-hidden tuned to its own dev optimum (η 0.064, grid edge) beats native's dev best (54.4% vs 43.3%). The hidden-layer finding holds only at a matched per-weight step.
+  - Trace-one-step's Round 28 advantage is mostly a larger-effective-step effect.
+  - Native diverges or collapses on 6/20 seeds at η 0.008.
+- **Verdict:**
+  - Goal-conditional learning on trained goals is supported in this one toy family.
+  - Transfer to untrained goal positions is not supported.
+  - No mechanism claim beyond "same per-weight step".
+  - HOLD M1–M8; no claims.tsv change.
+- **Next:** per-arm dev-tuned or function-space-matched steps with an extended grid; broader goal coverage with interior heldout goals tested against the 1/2 ceiling; then independent heldout families (#112/#153/#154).
+
+## Round 31 — own-step and wide-goal transfer protocol executed (2026-11-26; PR #214 Round 30, renumbered at merge)
+
+- **Inspected baseline:** branch commit 9bb9f1e (Round 29). New `own_step_transfer_protocol.mjs` and analyzer. `matched_step_credit_protocol.mjs` gained goal-map arguments, `evalArm` and a `flag-only` arm; it reproduces Round 29 rows bit for bit. Brain source unchanged. Run at preregistration commit 5117332, local container, not CI. Details: [preregistration](m0c-own-step-transfer-protocol-2026-11-26.md), [results](m0c-own-step-transfer-results-2026-11-26.md).
+- **Why:**
+  - Round 29 held every arm at native's step, and no-hidden peaked at the grid edge.
+  - The goal is a one-hot cell, so a heldout goal's input was never active in training; 3 trained goals allow a fixed route per goal.
+- **Design:**
+  - Part A: each arm selects its own matched step on dev goals and seeds from a grid extended to 0.512, and is evaluated on 20 seeds.
+  - Part B: one-drop family with 19 trained goals and 5 never-trained interior goals (goal-blind ceiling 1/5), 64,000 decisions (budget from a dev-seed pilot), arms native, mask-goal and flag-only at native's dev-selected step.
+  - 5 tests, Holm.
+- **Results:**
+  - Own steps: native 0.004, trace-one-step 0.016, no-hidden 0.064; none at the grid edge.
+  - Hidden layer: native − no-hidden = −10.7 pp (Holm 0.035), **reversed**.
+  - Eligibility: +1.0 pp, not significant.
+  - Goal use on trained goals: +38.6 pp (3 goals); native 63.3% vs a 1/19 ceiling (19 goals).
+  - Heldout: native 21.4% vs a 1/5 ceiling, +1.4 pp, CI [−1.3, +4.1], not significant. **No transfer.**
+- **Adversarial correction:**
+  - Native's heldout behaviour depends on the goal input (2–4 goals delivered per repeat), but total success equals the goal-blind ceiling.
+  - Flag-only reaches only 4.1% on heldout goals.
+  - Heldout goal-use vs mask-goal (+21.2 pp) is significant only because mask-goal falls far below its own ceiling. It is not evidence of transfer.
+- **Verdict:**
+  - Goal-conditional learning on trained goals is supported in this toy family.
+  - Transfer to untrained goal cells, a hidden-layer benefit and an eligibility benefit are not supported.
+  - HOLD M1–M8; no claims.tsv change.
+- **Next:** independent heldout families (#112/#153/#154); a preregistered relational goal-coding adapter arm, to separate the learner from the one-hot encoding; own-step arms on the wide family.
+
+## Round 32 — M0c fixture audit: independent counterfactual goal layouts (2026-11-25; PR #216, unnumbered on its branch)
+
+- **Source and review:** main af40c8d, the proposed PR #215 at f11de9c, and PR #214 at e271ab8. The fixture [protocol](m0c-independent-goal-pairs-protocol-2026-11-25.md) is pinned at a2970d5. Existing issues #112, #153 and #154 cover the follow-up.
+- **Attack:** goal masking can leak through a goal-specific start, clock, action mask or random seed. Multiple drops also let one blind route try both targets. Paired starts, geometry, clocks and action RNG are identical. Scoring stops at the first carrying drop, and rejects different masked action traces. An independent simulator search checks for tied shortest directions that could invalidate exclusivity.
+- **Evidence:** [fixture results](m0c-independent-goal-pairs-results-2026-11-25.md), 10 seeds and 80 status rows. Both walled topologies cleared 50% public-heuristic completion. All 480 offline oracle checks passed; the random control got zero deliveries. Node construction, structural, credit and option regressions passed with lint, index, code blocks, claims and result-schema checks.
+- **Limits and next falsifier:** the heuristic and offset adapter are engineered. Public diagnostic fixtures and tight horizons leave broader transfer and recovery untested. Compare learned absolute, relative and masked arms under a frozen, matched protocol with externally held layouts. No claim change. M1–M8 HOLD.
+
+## Round 33 — WP0 backlog consolidation (2026-11-30)
+
+- **Baseline:** main [7183025](https://github.com/faheemkhaskheli9/Brain/commit/7183025938ba58a00ca7c9a0752a90f209d66094) (blueprint v1.2). Merged with merge commits, no history rewrite: PR #211 (schema rejects empty metrics), PR #214 (matched-step and own-step protocols), PR #216 (independent goal-pair fixtures), PR #208 (identical-transition replay). Ledger headings from those branches renumbered 29–32 in merge order; their bodies keep the original numbers, and each heading states its source.
+- **Duplicate resolution:** #207 and #208 test the same question. #208 kept: its test asserts the forced replay reproduces the logging learner's model digest exactly, and it has an executed 10-seed result. #207 closed unmerged; its branch stays on the remote. #215 closed as superseded by blueprint v1.2.
+- **Checks (local container):** every `game/world/test_*.mjs` except the per-seed `test_brain.mjs` passes; ruff, index (0 errors), claims and Python unit discovery pass, except two `test_multimodal_io` video cases that need the optional `cv2` dependency. Seven non-`brain-result/1` files in `research/results` (analysis outputs, continual-baseline manifest) fail `result_schema.py --check` both before and after #211, so #211 caused no regression.
+- **Status:** no new science. HOLD M1–M8; no claims.tsv change. Next: WP1.
