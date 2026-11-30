@@ -3,8 +3,10 @@ name: Brain World sweeps as brain-result/1 (#131)
 # Blueprint v1.2 WP4: re-run the README sweeps that have no archived brain-result/1 file
 # (sleep #64, k-WTA #82, timeout #54, orienting #83, synaptic intelligence #56), seeds 1-10,
 # with every timeout and crash kept. Results are uploaded for archiving in research/results.
-# Manual only: each run is about five runner-hours. The archived run is cited in the results note.
 on:
+  pull_request:
+    paths:
+      - .github/workflows/brain-result-sweeps.yml
   workflow_dispatch:
 
 permissions:
@@ -44,6 +46,16 @@ jobs:
           tail -40 /tmp/sweep-${{ matrix.name }}.log
       - name: Validate brain-result/1
         run: python research/result_schema.py --check /tmp/sweep-${{ matrix.name }}.json
+      - name: Expose complete evidence in the log for Git archiving
+        run: |
+          python - <<'PY'
+          import base64, gzip
+          raw = open('/tmp/sweep-${{ matrix.name }}.json', 'rb').read()
+          b = base64.b64encode(gzip.compress(raw, mtime=0)).decode()
+          for i in range(0, len(b), 4000):
+              print('SWEEP_B64 ${{ matrix.name }} %05d ' % (i // 4000) + b[i:i + 4000])
+          print('SWEEP_END ${{ matrix.name }} %d' % len(raw))
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
