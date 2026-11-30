@@ -345,3 +345,29 @@ Reviewed baseline: main at 49e2c6f1; checked AGENTS.md, INDEX.md, #120/#136, imp
 - **Duplicate resolution:** #207 and #208 test the same question. #208 kept: its test asserts the forced replay reproduces the logging learner's model digest exactly, and it has an executed 10-seed result. #207 closed unmerged; its branch stays on the remote. #215 closed as superseded by blueprint v1.2.
 - **Checks (local container):** every `game/world/test_*.mjs` except the per-seed `test_brain.mjs` passes; ruff, index (0 errors), claims and Python unit discovery pass, except two `test_multimodal_io` video cases that need the optional `cv2` dependency. Seven non-`brain-result/1` files in `research/results` (analysis outputs, continual-baseline manifest) fail `result_schema.py --check` both before and after #211, so #211 caused no regression.
 - **Status:** no new science. HOLD M1–M8; no claims.tsv change. Next: WP1.
+
+## Round 34 — WP1 width-independent step normaliser (2026-11-30)
+
+- **Baseline:** main after WP0 (PR #218). New opt-in `GAINS.stepNorm` (`legacy` default and bit-identical, `fixed`, `fanin`) in `brain.js` learn/sleep, tests in `test_step_norm.mjs`. [Preregistration](m0c-step-norm-protocol-2026-11-30.md) committed at `35e1ed1` before the run; [results](m0c-step-norm-results-2026-11-30.md).
+- **Evidence:** 600 dev-only rows (2 modes × 3 arms × 10 η × seeds 101–110), 185 diverged and kept. Under `fanin` (chosen for every arm): native best 0.55 at η 0.008 but a 1-point window (**NEGATIVE**); trace-one-step 0.51 with a 3-point window (PASS); no-hidden 0.58 with a 2-point window (PASS).
+- **Attack:** the window rule (≥ half the best, zero divergence) is a project choice. Native fails it narrowly (0.26 vs 0.275), and dev success is in-sample. `fanin` shifts but does not widen windows for arms with hidden units; traces, not width, narrow native's window.
+- **Status:** no promotion claim; Brain World default unchanged. HOLD M1–M8.
+
+## Round 35 — WP2 goal coding vs fair controls on #216 families (2026-11-30)
+
+- **Baseline:** [preregistration](m0c-goal-coding-protocol-2026-11-30.md) at `513acd5`, including the disclosed seed-111 pilot that set the 100,000-decision budget. [Results](m0c-goal-coding-results-2026-11-30.md): 440 rows, 0 errors.
+- **Evidence:** Brain (absolute, relative and blind goal coding) delivered in ≤ 0.04% of training episodes and scored 0 on every split at every η. Best control q-relative (engineered offset key): 37% dev, 13.2% scattered, 8.0% barrier. Backprop actor-critic ≤ 2%. Heuristic 92%/87%. No learner exceeds the 0.5 goal-blind ceiling.
+- **Attack:** the coding question is untestable for Brain because it never receives terminal reward on random open layouts with tight deadlines. This is an exploration failure, not evidence about goal representation. The pilot overstated the controls (49% dev at seed 111).
+- **Decision:** v1.2 branch "no public-information learner transfers → repair the task family". WP3 runs as preregistered with candidate brain-absolute@0.001 (a tie at 0).
+
+## Round 36 — WP3 sealed two-family confirmation: HOLD (2026-11-30)
+
+- **Baseline:** second generator (`stateful_sealed_families.mjs`, rooms and maze), manifest hashes committed at `513acd5` before training; WP2 analysis frozen at `ffa4e0c`. [Preregistration](m0c-sealed-confirmation-protocol-2026-11-30.md), [results](m0c-sealed-confirmation-results-2026-11-30.md).
+- **Evidence:** seeds 1–20, 80 rows, 0 errors. Candidate 0/0 on rooms/maze. Control q-relative 81.5% on training layouts but 3.1%/0.0% sealed. P1 −0.016 (Holm 7.6e-6), P2 −0.500 (Holm 3.8e-6): significantly opposite to the hypothesis. **HOLD**; M0 stays open.
+- **Attack:** a null-learning candidate makes WP3 uninformative about Brain transfer. The useful finding is that the engineered tabular control memorises training layouts and collapses on new topologies, harder than on #216 holdouts. This sealed set is now opened and serves only as a regression reference; a follow-up needs new sealed families.
+
+## Round 37 — WP4 M0d audit harness (2026-11-30)
+
+- **Added:** `test_m0d_audit.mjs` (train-score-train equivalence for every WP2 learner, eval-seed sensitivity, clone non-aliasing, NaN-state fail-closed, exact budgets at 1/7/13/61, tampered sealed hash refused, honest null row valid) and `research/m0_evidence_guard.py`. The guard pins the WP1–WP3 raw files by git blob SHA and re-derives every analysis exactly. `test_m0_evidence_guard.py` injects omitted rows, extra decisions, laundered failures, empty metrics, changed scores, unpinned byte edits and tampered analyses; each fails closed. All run in CI.
+- **#131 sweeps:** sleep, k-WTA, timeout, orient and SI re-run as brain-result/1 through a manual CI workflow (`brain-result-sweeps.yml`); archived in a later commit when the run completes.
+- **Status:** the M0d harness covers the v1.2 artifacts. M0 is **not** complete because WP3 is HOLD. HOLD M1–M8; no claims.tsv change.
