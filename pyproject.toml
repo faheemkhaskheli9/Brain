@@ -13,7 +13,7 @@ dependencies = ["numpy"]
 research = ["scikit-learn", "scipy"]
 
 # Optional codec backends; the structural model itself needs only numpy.
-media = ["Pillow>=10,<13", "opencv-python-headless>=4.8,<5"]
+media = ["Pillow>=10,<13", "opencv-python-headless>=4.8,<6"]
 
 # Not a library: `pip install .` only pulls the dependencies.
 [tool.setuptools]
