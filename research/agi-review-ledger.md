@@ -425,3 +425,10 @@ Reviewed baseline: main at 49e2c6f1; checked AGENTS.md, INDEX.md, #120/#136, imp
   - Mutation tests cover a reversed schedule, dropped curriculum decisions, dropped rows and a changed sealed hash.
   - The WP3 driver refuses curriculum layouts that appear in a sealed family.
 - **Status:** the M0 exit (WP3 pass and WP4 green) is not met. **M0 remains open.** v1.3 points to a backprop-free credit-rule study before any further task or transfer work. HOLD M1–M8; no claims.tsv change.
+
+## Round 43 — v1.4 proposal: credit assignment before transfer (2026-12-08)
+
+- **Inspected baseline:** main 0739f5f; PR #219 head d4947739f92831f432f8e28e6c719659e4d8679e, v1.3 WP1/WP2 results, brain.js and curriculum_protocol.mjs; #208 and #120/#136.
+- **Decision:** [v1.4 proposal](agi-execution-blueprint-v1.4-2026-12-08.md) follows D2: identical-transition delayed-credit diagnostics, bounded fixed/adaptive traces, matched rare-reward replay, independent learnability validation, conditional sealed transfer. No new issue or learner default change.
+- **Adversarial attack:** curriculum bias, off-policy replay, unequal updates, trace interference, memorization, goal-coding leakage and unopened family preservation. Thresholds/caps are proposed, not measured. Require evidence guards and reproducibility before M0 exit.
+- **Status:** plan only; no experiments or tests executed here, PR #219 remains open. M0 open; HOLD M1–M8; claims.tsv unchanged.
