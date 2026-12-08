@@ -431,3 +431,10 @@ Reviewed baseline: main at 49e2c6f1; checked AGENTS.md, INDEX.md, #120/#136, imp
 - Baseline https://github.com/faheemkhaskheli9/Brain/blob/0739f5fca1e73e97db425d893d000283bd8e07d7/pyproject.toml supplies the NumPy and research dependencies. The launcher runs the existing research/test_agent_learning.py and game/ecosystem/test_ecosystem.mjs seed 1 checks. It does not change either learner.
 - Risk reviewed: launching against a different checkout or disturbing staged work. Resolve the root from the tracked script and reject missing checkouts or unexpected origins. Seven launcher tests passed on Linux with temporary Git repositories and simulated inference, including failure on empty output.
 - Unverified: Windows installation, live Aider and GPU inference. Next check: launch on Windows from a non-default branch and compare git status before and after exiting without edits. No scientific claim or gate change.
+
+## Round 43 — v1.4 proposal: credit assignment before transfer (2026-12-08)
+
+- **Inspected baseline:** main 0739f5f; PR #219 head d4947739f92831f432f8e28e6c719659e4d8679e, v1.3 WP1/WP2 results, brain.js and curriculum_protocol.mjs; #208 and #120/#136.
+- **Decision:** [v1.4 proposal](agi-execution-blueprint-v1.4-2026-12-08.md) follows D2: identical-transition delayed-credit diagnostics, bounded fixed/adaptive traces, matched rare-reward replay, independent learnability validation, conditional sealed transfer. No new issue or learner default change.
+- **Adversarial attack:** curriculum bias, off-policy replay, unequal updates, trace interference, memorization, goal-coding leakage and unopened family preservation. Thresholds/caps are proposed, not measured. Require evidence guards and reproducibility before M0 exit.
+- **Status:** plan only; no experiments or tests executed here, PR #219 remains open. M0 open; HOLD M1–M8; claims.tsv unchanged.
