@@ -432,3 +432,10 @@ Reviewed baseline: main at 49e2c6f1; checked AGENTS.md, INDEX.md, #120/#136, imp
 - **Decision:** [v1.4 proposal](agi-execution-blueprint-v1.4-2026-12-08.md) follows D2: identical-transition delayed-credit diagnostics, bounded fixed/adaptive traces, matched rare-reward replay, independent learnability validation, conditional sealed transfer. No new issue or learner default change.
 - **Adversarial attack:** curriculum bias, off-policy replay, unequal updates, trace interference, memorization, goal-coding leakage and unopened family preservation. Thresholds/caps are proposed, not measured. Require evidence guards and reproducibility before M0 exit.
 - **Status:** plan only; no experiments or tests executed here, PR #219 remains open. M0 open; HOLD M1–M8; claims.tsv unchanged.
+
+## Round 44 — adversarial review of v1.4 (2026-12-08)
+
+- **Baseline:** PR #221 7bcb940a49d34fd41306b361dfd020df0d4d8344, stacked on #219 d4947739; inspected brain.js act/learn/sleep, stateful_replay_td.mjs, goal_coding_protocol.mjs, stateful_goal_pairs.mjs, stateful_sealed_families_v13.mjs, m0_evidence_guard.py and v1.1 C1–C5.
+- **Attack:** D2 underdetermined, fixed-log off-policy actor updates, invalid temporal shuffle control, publicly reproducible seals and nonindependent rooms2, selection bias, unequal actual visitation, trace magnitude/config confounds, replay cost, terminal semantics and indefinite M0 loop. Canonical milestone map governs.
+- **Correction:** [v1.4 mandatory Round 44 amendment](agi-execution-blueprint-v1.4-2026-12-08.md): R0–R5, causal chain + alias/history diagnostics, critic-only fixed logs, online on-policy mechanism screen, independent validation, independent seal custody, explicit costs/failure classifications, bounded redesign. Original text retained.
+- **Status:** HOLD on original experiment; R0 and protocol/harness repairs only. No code, tests, simulations, independent replication or claim changes in this review. PR #219 unmerged; PR #221 draft. Proposed thresholds, gate equation and seeds need locked preregistration; M0 open, M1–M8 HOLD.
