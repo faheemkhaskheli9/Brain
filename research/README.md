@@ -112,3 +112,5 @@ against published data. All of these have landed except the topic review
 under `game/levels.py` (Tk view), #133. Its evaluation advice now lives in
 [simulation/evaluating-brain-models.md](../simulation/evaluating-brain-models.md).
 The full report is in git history (`git show 033e79a:research/deep-research-report.md`).
+
+- [R0 evidence reproducibility audit (2026-12-16)](r0-rerun-audit-2026-12-16.md): two existing CI reruns match 675 archived rows; partial integration gate, no promotion.
