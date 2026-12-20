@@ -345,3 +345,9 @@ Reviewed baseline: main at 49e2c6f1; checked AGENTS.md, INDEX.md, #120/#136, imp
 - **Duplicate resolution:** #207 and #208 test the same question. #208 kept: its test asserts the forced replay reproduces the logging learner's model digest exactly, and it has an executed 10-seed result. #207 closed unmerged; its branch stays on the remote. #215 closed as superseded by blueprint v1.2.
 - **Checks (local container):** every `game/world/test_*.mjs` except the per-seed `test_brain.mjs` passes; ruff, index (0 errors), claims and Python unit discovery pass, except two `test_multimodal_io` video cases that need the optional `cv2` dependency. Seven non-`brain-result/1` files in `research/results` (analysis outputs, continual-baseline manifest) fail `result_schema.py --check` both before and after #211, so #211 caused no regression.
 - **Status:** no new science. HOLD M1–M8; no claims.tsv change. Next: WP1.
+
+## 2026-12-20 — Windows launcher review (developer tooling)
+
+- Baseline https://github.com/faheemkhaskheli9/Brain/blob/0739f5fca1e73e97db425d893d000283bd8e07d7/pyproject.toml supplies the NumPy and research dependencies. The launcher runs the existing research/test_agent_learning.py and game/ecosystem/test_ecosystem.mjs seed 1 checks. It does not change either learner.
+- Risk reviewed: launching against a different checkout or disturbing staged work. Resolve the root from the tracked script and reject missing checkouts or unexpected origins. Seven launcher tests passed on Linux with temporary Git repositories and simulated inference, including failure on empty output.
+- Unverified: Windows installation, live Aider and GPU inference. Next check: launch on Windows from a non-default branch and compare git status before and after exiting without edits. No scientific claim or gate change.
