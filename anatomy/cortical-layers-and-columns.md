@@ -9,7 +9,7 @@ use_cases:
   - which layers carry feedforward and which carry feedback signals
   - how could a few thalamic inputs drive the cortex (recurrent amplification)
 status: draft
-last_verified: 2026-10-17
+last_verified: 2026-12-22
 sources:
   - https://doi.org/10.1146/annurev.neuro.27.070203.144152
   - https://doi.org/10.1038/nn.3917
@@ -95,6 +95,8 @@ input ([[dendritic-computation]]).
   stable response, but it needs fast inhibition to stay stable, as balanced
   excitation-inhibition networks do ([[neural-coding-and-computation]]).
 
+**Theory (2026 review):** Rolls (2026) proposes canonical-circuit theories for the cerebral cortex that start from the hippocampus's well-understood circuitry; treat these as theory, not established anatomy.
+
 ## Code (optional)
 Recurrent amplification in one excitatory population with linear-threshold units:
 with recurrent weight `w < 1` the steady state is `input / (1 - w)`.
@@ -147,3 +149,4 @@ assert steady_rate(drive, 1.05, steps=400) > 10 * steady_rate(drive, 0.9, steps=
 - Ohki, Chung, Ch'ng, Kara & Reid (2005) "Functional imaging with cellular resolution reveals precise micro-architecture in visual cortex", *Nature* 433:597. doi:10.1038/nature03274
 - Horton & Adams (2005) "The cortical column: a structure without a function", *Phil Trans R Soc B* 360:837. doi:10.1098/rstb.2005.1623
 - Bastos et al. (2012) "Canonical microcircuits for predictive coding", *Neuron* 76:695. doi:10.1016/j.neuron.2012.10.038
+- Rolls (2026) "Theories of the canonical circuits of the cerebral cortex", *Cereb Cortex*. doi:10.1093/cercor/bhag194

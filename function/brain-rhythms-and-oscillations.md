@@ -8,7 +8,7 @@ use_cases:
   - does gamma synchrony bind features together
   - make a spiking network oscillate in the gamma band
 status: stable
-last_verified: 2026-10-11
+last_verified: 2026-12-22
 sources:
   - https://doi.org/10.1126/science.1099745
   - https://doi.org/10.1146/annurev-neuro-062111-150444
@@ -102,6 +102,8 @@ Most deep networks have no time dimension inside a step, so they have no room fo
 rhythm. [[spiking-neural-networks]] do, and an E-I spiking net will oscillate
 unless tuned not to.
 
+**Perspective (2026):** Buzsáki argues that brains compute "inside-out", with nested rhythms generating internal sequences that experience later labels, and that next-generation AI should copy this nesting (Buzsáki 2026). This is a position, not a tested result.
+
 ## Code: an E-I loop rings at gamma
 
 Leaky integrate-and-fire excitatory cells drive inhibitory cells, which inhibit
@@ -172,3 +174,4 @@ assert sharp_on > 4 * sharp_off                 # and inhibition is what synchro
 - Buzsáki (2015) "Hippocampal sharp wave-ripple: a cognitive biomarker for episodic memory and planning", *Hippocampus* 25:1073. doi:10.1002/hipo.22488
 - Girardeau, Benchenane, Wiener, Buzsáki & Zugaro (2009) "Selective suppression of hippocampal ripples impairs spatial memory", *Nat Neurosci* 12:1222. doi:10.1038/nn.2384
 - Berger (1929) "Über das Elektrenkephalogramm des Menschen", *Archiv für Psychiatrie und Nervenkrankheiten* 87:527. doi:10.1007/BF01797193
+- Buzsáki (2026) "Inside-out intelligence: Nested brain computation and the next generation of AI", *Neuron*. doi:10.1016/j.neuron.2026.11.008
