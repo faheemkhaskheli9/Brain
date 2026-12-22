@@ -425,3 +425,9 @@ Reviewed baseline: main at 49e2c6f1; checked AGENTS.md, INDEX.md, #120/#136, imp
   - Mutation tests cover a reversed schedule, dropped curriculum decisions, dropped rows and a changed sealed hash.
   - The WP3 driver refuses curriculum layouts that appear in a sealed family.
 - **Status:** the M0 exit (WP3 pass and WP4 green) is not met. **M0 remains open.** v1.3 points to a backprop-free credit-rule study before any further task or transfer work. HOLD M1–M8; no claims.tsv change.
+
+## 2026-12-20 — Windows launcher review (developer tooling)
+
+- Baseline https://github.com/faheemkhaskheli9/Brain/blob/0739f5fca1e73e97db425d893d000283bd8e07d7/pyproject.toml supplies the NumPy and research dependencies. The launcher runs the existing research/test_agent_learning.py and game/ecosystem/test_ecosystem.mjs seed 1 checks. It does not change either learner.
+- Risk reviewed: launching against a different checkout or disturbing staged work. Resolve the root from the tracked script and reject missing checkouts or unexpected origins. Seven launcher tests passed on Linux with temporary Git repositories and simulated inference, including failure on empty output.
+- Unverified: Windows installation, live Aider and GPU inference. Next check: launch on Windows from a non-default branch and compare git status before and after exiting without edits. No scientific claim or gate change.
