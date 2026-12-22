@@ -1,5 +1,6 @@
 
 - [Literature scan 2026-12-22](literature-scan-2026-12-22.md): abstract-level review of ~35 new AGI, agent and brain papers mapped to existing hypotheses; one cheap Brain Lab test (STDP window vs missing spikes, H053) and one replay test held until M0 closes. No claims, no status changes.
+- [STDP window vs missing spikes results](stdp-window-deletion-results-2026-12-22.md): preregistered 20-seed toy test of the paper's robustness claim; refuted here (both learned windows survive one missing spike), but removing post-before-pre depression raised learning success 11/20 to 17/20, and the `game/sim.py` rule did not learn the task.
 
 - [Closed-loop sparse reaching](closed-loop-reaching-pilot.md) ([10-seed outcomes](closed-loop-reaching-results-2026-11-12.md), including failed superiority criterion and reversal forgetting) — opt-in learned motor action through visual/S1 packets and the existing joint-body simulator; preregistered frozen transfer, reversal and delayed-feedback controls. **Toy task, not a human connectome.**
 

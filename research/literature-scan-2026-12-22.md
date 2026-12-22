@@ -45,4 +45,4 @@ Local PDFs (gitignored, copyright stays with publishers): `research/pdfs/scan-20
 
 ## Next step
 
-Run Test 1 as a small script in `research/` (it touches neither the creature nor the HOLD), preregister the deletion counts and seeds first, and log the result whether it passes or fails.
+Test 1 has been run: [results](stdp-window-deletion-results-2026-12-22.md). The robustness prediction was refuted in this toy (learned detectors survived one missing spike with or without post-before-pre depression); removing that depression instead raised learning success from 11/20 to 17/20 seeds, and the `game/sim.py` rule did not learn the task at all.
