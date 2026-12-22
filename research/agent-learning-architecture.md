@@ -93,3 +93,7 @@ This prototype has no authenticated multi-tenant storage; `scope` is a string su
 - [Rafailov et al., Direct Preference Optimization (NeurIPS 2023)](https://arxiv.org/abs/2305.18290) — optional future preference fine-tuning from verified chosen/rejected pairs.
 
 Related backlog: [#120](https://github.com/faheemkhaskheli9/Brain/issues/120), [#149](https://github.com/faheemkhaskheli9/Brain/issues/149), [#156](https://github.com/faheemkhaskheli9/Brain/issues/156). See also [`llm-mistake-learning.md`](llm-mistake-learning.md) for strict verifier requirements and the original inference-memory/weight-learning distinction.
+
+## Literature update (2026-12-22)
+
+Abstract-level only, author-reported. [Notes to self](https://arxiv.org/abs/2612.21278) (preprint) shows that self-written notes lift an LLM planner 10-14 points over write-and-discard, but a concise rules-only guide closes most of the apparent "experience" gain (23 to 1.9 points): any memory evaluation here needs write-and-discard, frozen-guide and matched-update controls. [BoRSI](https://arxiv.org/abs/2612.24958) (preprint) gates reuse of abstracted experience with independent verification, which matches this design. [Failure-centric evaluation](https://arxiv.org/abs/2612.10794) argues for per-trajectory failure taxonomies over success rate alone. Details and the full list: [2026-12-22 literature scan](literature-scan-2026-12-22.md).

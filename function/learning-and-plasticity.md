@@ -7,7 +7,7 @@ use_cases:
   - what learning rules could replace backpropagation in a brain-like system
   - how does dopamine relate to reinforcement learning
 status: stable
-last_verified: 2026-10-11
+last_verified: 2026-12-22
 sources:
   - https://doi.org/10.1523/JNEUROSCI.18-24-10464.1998
   - https://doi.org/10.1126/science.275.5306.1593
@@ -100,6 +100,8 @@ limited regions; how much this happens in the adult human hippocampus is debated
 - Dopamine-as-TD-error is directly usable: actor-critic RL is already
   brain-like at the systems level.
 
+**STDP window shape matters (2026 preprint, not peer reviewed):** for one leaky integrate-and-fire neuron learning a repeating spike pattern, Danesh et al. derive that post-before-pre depression cuts the detector's spare-input margin about five-fold, so one missing spike can silence it; a window with no post-before-pre depression and a ~1 ms post-before-pre potentiating lobe keeps spare inputs. The textbook symmetric window (Bi & Poo 1998) is therefore a design choice, not a neutral default. See the [2026-12-22 literature scan](../research/literature-scan-2026-12-22.md) for a test on the Brain Lab rule.
+
 ## Open questions
 - Which rule solves **credit assignment** across many layers of cortex. Every candidate
   in [[brain-vs-deep-learning]] is still a hypothesis.
@@ -131,3 +133,4 @@ limited regions; how much this happens in the adult human hippocampus is debated
 - Kuśmierz, Isomura & Toyoizumi (2017) "Learning with three factors", *Curr Opin Neurobiol* 46:170.
 - Markram, Lübke, Frotscher & Sakmann (1997), *Science* 275:213.
 - Turrigiano (2008) "The self-tuning neuron: synaptic scaling of excitatory synapses", *Cell* 135:422.
+- Danesh et al. (2026) "How the shape of the STDP window lets one neuron learn repeating spike patterns", preprint. arXiv:2612.04176

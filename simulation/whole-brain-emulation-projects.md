@@ -7,7 +7,7 @@ use_cases:
   - which connectomes exist and how big are they
   - how close are we to whole human brain emulation
 status: stable
-last_verified: 2026-10-11
+last_verified: 2026-12-22
 sources:
   - https://www.nih.gov/news-events/nih-research-matters/complete-wiring-map-adult-fruit-fly-brain
   - https://www.microns-explorer.org/cortical-mm3
@@ -73,6 +73,8 @@ imaging alone would be on the order of an exabyte-plus of data.
 - "Digital twin" models (trained to predict recorded neural activity) are a
   practical middle ground between pure AI and full emulation.
 
+**2026 reviews:** a *Sci Adv* review surveys progress and limits in human connectomics (2026), and a *Neuron* perspective discusses "digital brains" built with modern AI (2026). Both are reviews; they report no whole-brain emulation of a human.
+
 ## Open questions
 - What scan resolution and which molecular data are sufficient for emulation.
 - Whether it is possible to verify that an emulation is "the same" mind; this is
@@ -96,3 +98,5 @@ imaging alone would be on the order of an exabyte-plus of data.
 - Winding et al. (2023) "The connectome of an insect brain", *Science* 379:eadd9330.
 - Blue Brain Project: https://bbp.epfl.ch/
 - Sandberg & Bostrom (2008) "Whole Brain Emulation: A Roadmap", FHI Technical Report #2008-3.
+- (2026) "Progress and prospects in human connectomics", *Sci Adv*. doi:10.1126/sciadv.aei8980
+- (2026) "Digital brains in the AI era", *Neuron*. doi:10.1016/j.neuron.2026.11.017

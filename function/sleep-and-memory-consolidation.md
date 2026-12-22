@@ -7,7 +7,7 @@ use_cases:
   - why does the brain replay experiences during sleep
   - add an offline replay or sleep phase to a continual-learning system
 status: stable
-last_verified: 2026-10-12
+last_verified: 2026-12-22
 sources:
   - https://doi.org/10.1152/physrev.00032.2012
   - https://doi.org/10.1126/science.8036517
@@ -155,6 +155,8 @@ scarce. Whether the hippocampus selects by error is a separate question that a t
 cannot answer; the table above lists the reward-and-surprise bias as the brain-side
 parallel.
 
+**Recent model (2026, model plus a check on recorded data):** in a CA3 circuit model, release of CCK basket-cell inhibition by theta-off/ripple-on interneurons starts replay, short-term depression at that synapse sets how long replay lasts, and replay over-represents reward locations; replays that end at a reward location are shorter, which the authors confirm in recordings (Musset & Fukai 2026). For an AI system this suggests a hypothesis: stop a replayed sequence at the first rewarded state. See the [2026-12-22 literature scan](../research/literature-scan-2026-12-22.md).
+
 ## Code: replay stops catastrophic forgetting
 
 A linear associator learns task A, then task B with a local delta rule. Without
@@ -223,3 +225,4 @@ assert err(W_sleep, XB, YB) < 0.05                             # and B is still 
 - Hinton, Dayan, Frey & Neal (1995) "The wake-sleep algorithm for unsupervised neural networks", *Science* 268:1158. doi:10.1126/science.7761831
 - Aljundi, Caccia, Belilovsky, Caccia, Lin, Charlin & Tuytelaars (2019) "Online continual learning with maximal interfered retrieval", NeurIPS. arXiv:1908.04742
 - Robinson, Lau, New, Nichols, Johnson, Wolmetz & Coon (2022) "Continual learning benefits from multiple sleep mechanisms: NREM, REM, and synaptic downscaling". arXiv:2209.05245
+- Musset & Fukai (2026) "A microcircuit model for initiation and reward-dependent termination of hippocampal replay", *Sci Adv*. doi:10.1126/sciadv.aef4346
