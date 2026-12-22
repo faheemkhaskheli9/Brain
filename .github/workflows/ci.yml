@@ -214,6 +214,41 @@ jobs:
           node game/world/own_step_transfer_protocol.mjs --budget 30 --wide-budget 30 --repeats 1 --dev-seeds 101 --etas 0.004,0.064 --wide-etas 0.004,0.008 --out /tmp/m0c-own-smoke.json 1
           python research/result_schema.py --check /tmp/m0c-own-smoke.json
           python research/analyze_m0c_own_step_transfer.py /tmp/m0c-own-smoke.json
+      - name: Blueprint v1.2 WP1 step normaliser and WP2 goal-coding protocol regressions and smoke
+        run: |
+          node game/world/test_step_norm.mjs
+          node game/world/test_step_norm_protocol.mjs
+          python research/test_analyze_m0c_step_norm.py
+          node game/world/step_norm_protocol.mjs --budget 30 --repeats 1 --dev-seeds 101 --etas 0.004,0.016 --out /tmp/m0c-step-norm-smoke.json
+          python research/result_schema.py --check /tmp/m0c-step-norm-smoke.json
+          python research/analyze_m0c_step_norm.py /tmp/m0c-step-norm-smoke.json
+          node game/world/test_goal_coding_protocol.mjs
+          node game/world/goal_coding_protocol.mjs --seeds 101 --budget 60 --count 2 --repeats 1 --out /tmp/m0c-goal-coding-smoke.json
+          python research/result_schema.py --check /tmp/m0c-goal-coding-smoke.json
+          python research/test_analyze_m0c_goal_coding.py
+          python research/analyze_m0c_goal_coding.py /tmp/m0c-goal-coding-smoke.json
+          node game/world/test_sealed_families.mjs
+          python research/test_analyze_m0c_sealed.py
+          node game/world/test_m0d_audit.mjs
+          python research/m0_evidence_guard.py
+          python research/test_m0_evidence_guard.py
+      - name: Blueprint v1.3 log extractor and WP1 reward-starvation protocol
+        run: |
+          python research/test_extract_log_evidence.py
+          node game/world/test_reward_starvation_protocol.mjs
+          python research/test_analyze_m0c_reward_starvation.py
+          node game/world/reward_starvation_protocol.mjs --seeds 101 --cells d1-g1,dopen-gopen --stretches 1 --budget 60 --count 2 --repeats 1 --jobs 2 --out /tmp/m0c-reward-starvation-smoke.json
+          python research/result_schema.py --check /tmp/m0c-reward-starvation-smoke.json
+          python research/analyze_m0c_reward_starvation.py /tmp/m0c-reward-starvation-smoke.json
+          node game/world/test_sealed_families_v13.mjs
+          node game/world/test_curriculum_protocol.mjs
+          python research/test_analyze_m0c_curriculum.py
+          printf '%s' '{"exit":"PASS","schedule":{"variant":"native","eta":0.008,"stretch":3,"stages":[{"cell":"d1-g1","share":0.5},{"cell":"dopen-gopen","share":0.5}]}}' > /tmp/wp1-smoke.json
+          node game/world/curriculum_protocol.mjs --wp1-analysis /tmp/wp1-smoke.json --seeds 101 --budget 61 --count 2 --repeats 1 --jobs 2 --out /tmp/m0c-curriculum-smoke.json
+          python research/result_schema.py --check /tmp/m0c-curriculum-smoke.json
+          python research/analyze_m0c_curriculum.py /tmp/m0c-curriculum-smoke.json
+          node game/world/test_sealed_confirmation_v13.mjs
+          python research/test_analyze_m0c_sealed_v13.py
       - name: Backprop-free stateful option pilot, masking and frozen tests (#112)
         run: |
           node game/world/test_stateful_options.mjs

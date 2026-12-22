@@ -1,0 +1,356 @@
+{
+  "schema": "m0c-sealed-families/1",
+  "families": [
+    "comb",
+    "rooms2"
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "count": 24,
+  "generatorSha256": "dc62d15e96cedabec2c25898eced96b1c6833dd9cab4121cc59505663e299106",
+  "familyHashes": {
+    "1": {
+      "comb": "e0628e4e5b8aa607d20bd767e1025ac29a0466e31b2c2b49412db4dc348e3b80",
+      "rooms2": "ec54c2aef6cbd1ba9df9e03e528cd981400b01b2dcd9633f4c7c899b873fc943"
+    },
+    "2": {
+      "comb": "fc410c4ec22c699283d7e887e4b092004963c14c5f304910d52a87784d3d03f0",
+      "rooms2": "d4ed99908ca997a0cc9b1289871192b972f35a9a7d03bfed304d1dbb26106961"
+    },
+    "3": {
+      "comb": "821d0506f8276e4306a5a0923773a7e1e050af775f646f74f2fcab760b32a8f7",
+      "rooms2": "f47686785aaa3d4086e376cdfff86dcb280a03901e0db59d56edced006ba30f4"
+    },
+    "4": {
+      "comb": "56392763c6fab774613a44109c067613bb3bfe336174519885814423b0c22796",
+      "rooms2": "5e01ebec17e9880ad5157f5988ef522090fb9f89e14375618a04987383c48e27"
+    },
+    "5": {
+      "comb": "1184746403fb7d715d6312de2baf281154db7c7f8aa81feb715b187d31df4409",
+      "rooms2": "9c0ed4160101feee9a637002c0f59c0a85f1356c37b5f3d175cb1e149359f010"
+    },
+    "6": {
+      "comb": "a8e837b0bac37ce4d98e91767ef31d7bb9021f6e4c6e72b937aa18b497ade34d",
+      "rooms2": "3e6d5ff1860b7df97d00a5b48588c78e69746b7ef5de5632cb66726f3a46e57d"
+    },
+    "7": {
+      "comb": "94c740cdfcdbbe52d6575fef213dada9b67ea023e69c0c5da1f9d00480d2507e",
+      "rooms2": "1d1e848ba2596f9a527851a9100145bd11e562cba1994efcb4e00e0bc51d366d"
+    },
+    "8": {
+      "comb": "cdef895ae0d4a13c7bc08833998221460f5ba211c572b0af60cca93035d35d14",
+      "rooms2": "0cec46fa6df3a01869548be0c13ed5bf72fa916b804fe8fba9bcaa376c872611"
+    },
+    "9": {
+      "comb": "246f4c4a86344d10b4fb424802a67c3f92cee53243e1926a84c8d3487d017e54",
+      "rooms2": "8bd0e16e50159878f154dde8b843e06289a15a4835819fd8137c9389fc704f99"
+    },
+    "10": {
+      "comb": "046e0326db164761d64aed237fc8c9cb9993ea2f8d466d2cf1b3815bf7154712",
+      "rooms2": "1db996a64508c91c17b63d3a14a39437097ae89bb6a46fc7f74b15cf59072ff4"
+    },
+    "11": {
+      "comb": "db4daa56ab049f00d6365494b6768f19698cde140d4ca3a837c452d36619d0b6",
+      "rooms2": "2e235949673535041fef9917b8dda89337b35ddd2e0461d9cf41ba7f14340639"
+    },
+    "12": {
+      "comb": "a1d477df70037a6c8471225a523e409f11bfcc135aaf88861a4cd5028af90a87",
+      "rooms2": "ea8415980d78b0e43ea9c15e705749c4d00d4517d453eea61217b427889fdf20"
+    },
+    "13": {
+      "comb": "8fb61b19c594a9a59d8084d2df1bc1c3cb6e47e9dd89a4c3e12fd430cdcdfd91",
+      "rooms2": "92c1823c97e48c94ed4a4775c749b2232db966bfad15a0817bc1e3c6011d976e"
+    },
+    "14": {
+      "comb": "13b6f1a9a7f456ab8ed305c996a52c217e1ee4d414c8fee1e15a0ba944cce797",
+      "rooms2": "ef46c06930e9de332522fab28c028d0dcde43e325fa6bc483013ce37634c054d"
+    },
+    "15": {
+      "comb": "cc5f881c6fc9a19428470370ca4910e12b7e335bd188e25b18b030bb27123773",
+      "rooms2": "f47599325e16415b09c39582dea3d671bbd1bfdecdd8027e5fd951ec095e397e"
+    },
+    "16": {
+      "comb": "7487dfc7aca010f33c32c9bdfb06f1b8f7f802ca0ba9a355fde33d132ec89ef8",
+      "rooms2": "0698835a3bdc758b1719a73e743c0b80b519566552d3faa161bda3ccc6fc3c1c"
+    },
+    "17": {
+      "comb": "3202f347b22cec03552021133b70afca5cafdebeaa1ac54163f2e5a2fa0e2fa6",
+      "rooms2": "bf1d9949450aceb4fb4541982119b418536b0d668252732b9384afa80aa25472"
+    },
+    "18": {
+      "comb": "96d4fb59f8b00e2ee339dab07a82864627f85f28e3f957c2f77e9d5dd55f0ee6",
+      "rooms2": "9076f92e3e942041ab8da6733a6946c914c4d1650e32c63c21f901937b9df298"
+    },
+    "19": {
+      "comb": "dfb27ee1fb1fc3c127ff698a9430aa2fa5e54c81ce93a59b72c3881b6e80d49f",
+      "rooms2": "a8d5dd0b1b0708a262033523e48e9af79617a26befd63a1fea8ff6d33204d320"
+    },
+    "20": {
+      "comb": "c905f657368dcb0130511bdc2e4d0f2a77cb19d658d324ebbaf6c8c37ad35693",
+      "rooms2": "85a4b19339a396bd89ed293f71bc626cda4373795e48e04db196270108935a56"
+    }
+  },
+  "generation": {
+    "1": {
+      "comb": {
+        "candidates": 61,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "rooms2": {
+        "candidates": 38,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "2": {
+      "comb": {
+        "candidates": 75,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "rooms2": {
+        "candidates": 48,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "3": {
+      "comb": {
+        "candidates": 80,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "rooms2": {
+        "candidates": 41,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "4": {
+      "comb": {
+        "candidates": 89,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "rooms2": {
+        "candidates": 43,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "5": {
+      "comb": {
+        "candidates": 76,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "rooms2": {
+        "candidates": 40,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "6": {
+      "comb": {
+        "candidates": 92,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "rooms2": {
+        "candidates": 38,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "7": {
+      "comb": {
+        "candidates": 115,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "rooms2": {
+        "candidates": 42,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "8": {
+      "comb": {
+        "candidates": 69,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "rooms2": {
+        "candidates": 48,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "9": {
+      "comb": {
+        "candidates": 58,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "rooms2": {
+        "candidates": 38,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "10": {
+      "comb": {
+        "candidates": 96,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "rooms2": {
+        "candidates": 41,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "11": {
+      "comb": {
+        "candidates": 70,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "rooms2": {
+        "candidates": 43,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "12": {
+      "comb": {
+        "candidates": 79,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "rooms2": {
+        "candidates": 45,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "13": {
+      "comb": {
+        "candidates": 75,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "rooms2": {
+        "candidates": 41,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "14": {
+      "comb": {
+        "candidates": 91,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "rooms2": {
+        "candidates": 48,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "15": {
+      "comb": {
+        "candidates": 85,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "rooms2": {
+        "candidates": 38,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "16": {
+      "comb": {
+        "candidates": 95,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "rooms2": {
+        "candidates": 38,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "17": {
+      "comb": {
+        "candidates": 100,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "rooms2": {
+        "candidates": 45,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "18": {
+      "comb": {
+        "candidates": 103,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "rooms2": {
+        "candidates": 47,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "19": {
+      "comb": {
+        "candidates": 84,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "rooms2": {
+        "candidates": 33,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "20": {
+      "comb": {
+        "candidates": 84,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "rooms2": {
+        "candidates": 34,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    }
+  },
+  "note": "v1.3 WP3. Sealed before v1.3 WP2 training; scored only if the WP2 gate passes."
+}

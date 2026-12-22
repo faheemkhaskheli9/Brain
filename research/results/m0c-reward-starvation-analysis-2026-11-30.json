@@ -1,0 +1,4997 @@
+{
+ "branch": null,
+ "chosenEta": {
+  "native": {
+   "eta": 0.016,
+   "learningUnits": 1,
+   "meanFrozen": 0.019097222222222224
+  },
+  "trace-one-step": {
+   "eta": 0.032,
+   "learningUnits": 2,
+   "meanFrozen": 0.036360677083333334
+  }
+ },
+ "classCounts": {
+  "native@0.004": {
+   "credit-limited": 36,
+   "learns": 0,
+   "no-reward": 1,
+   "partial": 11
+  },
+  "native@0.008": {
+   "credit-limited": 31,
+   "learns": 0,
+   "no-reward": 1,
+   "partial": 16
+  },
+  "native@0.016": {
+   "credit-limited": 33,
+   "learns": 1,
+   "no-reward": 1,
+   "partial": 13
+  },
+  "trace-one-step@0.008": {
+   "credit-limited": 32,
+   "learns": 0,
+   "no-reward": 1,
+   "partial": 15
+  },
+  "trace-one-step@0.016": {
+   "credit-limited": 23,
+   "learns": 0,
+   "no-reward": 1,
+   "partial": 24
+  },
+  "trace-one-step@0.032": {
+   "credit-limited": 24,
+   "learns": 2,
+   "no-reward": 1,
+   "partial": 21
+  }
+ },
+ "exit": "PASS",
+ "learningCellsByStretch": {
+  "1": [
+   "d1-g1"
+  ],
+  "12": [],
+  "3": [
+   "d1-g1"
+  ],
+  "6": []
+ },
+ "protocol": "m0c-reward-starvation-v1.3-wp1",
+ "rules": {
+  "finalShare": 0.5,
+  "learn": 0.25,
+  "margin": 0.01,
+  "tieVariant": "trace-one-step"
+ },
+ "schedule": {
+  "eta": 0.032,
+  "stages": [
+   {
+    "cell": "d1-g1",
+    "share": 0.5
+   },
+   {
+    "cell": "dopen-gopen",
+    "share": 0.5
+   }
+  ],
+  "stretch": 1,
+  "variant": "trace-one-step"
+ },
+ "table": {
+  "native@0.004": {
+   "d1-g1|x1": {
+    "afterFirstReward": 0.934526,
+    "class": "partial",
+    "deliveries": 2121,
+    "deliveryRate": 0.016822366228725807,
+    "errors": 0,
+    "frozen": 0.04375,
+    "random": {
+     "afterFirstReward": 0.9274560000000001,
+     "deliveries": 101,
+     "deliveryRate": 0.000807016881725797,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g1|x12": {
+    "afterFirstReward": 0.968388,
+    "class": "partial",
+    "deliveries": 2437,
+    "deliveryRate": 0.11870282726355567,
+    "errors": 0,
+    "frozen": 0.0390625,
+    "random": {
+     "afterFirstReward": 0.957672,
+     "deliveries": 373,
+     "deliveryRate": 0.02993981614839991,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g1|x3": {
+    "afterFirstReward": 0.95738,
+    "class": "partial",
+    "deliveries": 3941,
+    "deliveryRate": 0.07549694398091844,
+    "errors": 0,
+    "frozen": 0.0671875,
+    "random": {
+     "afterFirstReward": 0.97879,
+     "deliveries": 432,
+     "deliveryRate": 0.010039308899936601,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g1|x6": {
+    "afterFirstReward": 0.9608359999999999,
+    "class": "partial",
+    "deliveries": 3834,
+    "deliveryRate": 0.12035202376277236,
+    "errors": 0,
+    "frozen": 0.05625,
+    "random": {
+     "afterFirstReward": 0.984136,
+     "deliveries": 400,
+     "deliveryRate": 0.017532857055543402,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x1": {
+    "afterFirstReward": 0.301072,
+    "class": "credit-limited",
+    "deliveries": 14,
+    "deliveryRate": 0.00013947540719946847,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.420068,
+     "deliveries": 12,
+     "deliveryRate": 0.00011962418970508628,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x12": {
+    "afterFirstReward": 0.9117660000000001,
+    "class": "partial",
+    "deliveries": 480,
+    "deliveryRate": 0.02662943195644832,
+    "errors": 0,
+    "frozen": 0.007291666666666667,
+    "random": {
+     "afterFirstReward": 0.942454,
+     "deliveries": 150,
+     "deliveryRate": 0.014296422756545288,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x3": {
+    "afterFirstReward": 0.944032,
+    "class": "credit-limited",
+    "deliveries": 474,
+    "deliveryRate": 0.01144973605398977,
+    "errors": 0,
+    "frozen": 0.010416666666666668,
+    "random": {
+     "afterFirstReward": 0.9567159999999999,
+     "deliveries": 153,
+     "deliveryRate": 0.004372819363009955,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x6": {
+    "afterFirstReward": 0.9359719999999999,
+    "class": "partial",
+    "deliveries": 472,
+    "deliveryRate": 0.01816337539330446,
+    "errors": 0,
+    "frozen": 0.007291666666666667,
+    "random": {
+     "afterFirstReward": 0.8975099999999999,
+     "deliveries": 141,
+     "deliveryRate": 0.007498035583366325,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x1": {
+    "afterFirstReward": 0.2734,
+    "class": "credit-limited",
+    "deliveries": 7,
+    "deliveryRate": 7.521405490245779e-05,
+    "errors": 0,
+    "frozen": 0.0005208333333333333,
+    "random": {
+     "afterFirstReward": 0.46848799999999996,
+     "deliveries": 16,
+     "deliveryRate": 0.000170314236056241,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x12": {
+    "afterFirstReward": 0.8859859999999999,
+    "class": "credit-limited",
+    "deliveries": 251,
+    "deliveryRate": 0.014880670455576195,
+    "errors": 0,
+    "frozen": 0.0020833333333333333,
+    "random": {
+     "afterFirstReward": 0.9103999999999999,
+     "deliveries": 121,
+     "deliveryRate": 0.012372675981720992,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x3": {
+    "afterFirstReward": 0.778316,
+    "class": "credit-limited",
+    "deliveries": 320,
+    "deliveryRate": 0.007840742251726807,
+    "errors": 0,
+    "frozen": 0.004166666666666667,
+    "random": {
+     "afterFirstReward": 0.852646,
+     "deliveries": 116,
+     "deliveryRate": 0.0035620280973128462,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x6": {
+    "afterFirstReward": 0.9323,
+    "class": "credit-limited",
+    "deliveries": 390,
+    "deliveryRate": 0.015119413821684283,
+    "errors": 0,
+    "frozen": 0.0046875,
+    "random": {
+     "afterFirstReward": 0.938804,
+     "deliveries": 141,
+     "deliveryRate": 0.008044668242016278,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x1": {
+    "afterFirstReward": 0.26273599999999997,
+    "class": "credit-limited",
+    "deliveries": 7,
+    "deliveryRate": 6.997501508967721e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.337308,
+     "deliveries": 13,
+     "deliveryRate": 0.00012995801379538156,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x12": {
+    "afterFirstReward": 0.9329560000000001,
+    "class": "partial",
+    "deliveries": 825,
+    "deliveryRate": 0.05226673258246285,
+    "errors": 0,
+    "frozen": 0.0078125,
+    "random": {
+     "afterFirstReward": 0.9671879999999999,
+     "deliveries": 262,
+     "deliveryRate": 0.027326130238228254,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x3": {
+    "afterFirstReward": 0.907802,
+    "class": "partial",
+    "deliveries": 924,
+    "deliveryRate": 0.022979797903154957,
+    "errors": 0,
+    "frozen": 0.0109375,
+    "random": {
+     "afterFirstReward": 0.966104,
+     "deliveries": 187,
+     "deliveryRate": 0.005509850214773104,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x6": {
+    "afterFirstReward": 0.930588,
+    "class": "partial",
+    "deliveries": 854,
+    "deliveryRate": 0.034551741322955576,
+    "errors": 0,
+    "frozen": 0.006770833333333333,
+    "random": {
+     "afterFirstReward": 0.96165,
+     "deliveries": 225,
+     "deliveryRate": 0.012679279927076606,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.34616,
+     "deliveries": 8,
+     "deliveryRate": 9.59132028422582e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x12": {
+    "afterFirstReward": 0.86127,
+    "class": "credit-limited",
+    "deliveries": 180,
+    "deliveryRate": 0.013579098863162964,
+    "errors": 0,
+    "frozen": 0.0010416666666666667,
+    "random": {
+     "afterFirstReward": 0.8734959999999999,
+     "deliveries": 118,
+     "deliveryRate": 0.014379782960743862,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x3": {
+    "afterFirstReward": 0.75351,
+    "class": "credit-limited",
+    "deliveries": 61,
+    "deliveryRate": 0.0019767717867596223,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.801592,
+     "deliveries": 60,
+     "deliveryRate": 0.0021033307073068256,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x6": {
+    "afterFirstReward": 0.845664,
+    "class": "credit-limited",
+    "deliveries": 186,
+    "deliveryRate": 0.009239407242429842,
+    "errors": 0,
+    "frozen": 0.0005208333333333333,
+    "random": {
+     "afterFirstReward": 0.860826,
+     "deliveries": 84,
+     "deliveryRate": 0.005598642176340533,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.020318,
+     "deliveries": 1,
+     "deliveryRate": 1.2743723716069835e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x12": {
+    "afterFirstReward": 0.743804,
+    "class": "credit-limited",
+    "deliveries": 51,
+    "deliveryRate": 0.005656214593945592,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.840378,
+     "deliveries": 58,
+     "deliveryRate": 0.007601142802577234,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x3": {
+    "afterFirstReward": 0.625188,
+    "class": "credit-limited",
+    "deliveries": 19,
+    "deliveryRate": 0.0007230088165064841,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.8185600000000001,
+     "deliveries": 52,
+     "deliveryRate": 0.0019711722923641283,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x6": {
+    "afterFirstReward": 0.645504,
+    "class": "credit-limited",
+    "deliveries": 55,
+    "deliveryRate": 0.003177290294786447,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.8506159999999999,
+     "deliveries": 77,
+     "deliveryRate": 0.005556878182849634,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x1": {
+    "afterFirstReward": 0.110662,
+    "class": "credit-limited",
+    "deliveries": 2,
+    "deliveryRate": 2.3998080153587712e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.376564,
+     "deliveries": 7,
+     "deliveryRate": 8.399040134377732e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x12": {
+    "afterFirstReward": 0.890424,
+    "class": "partial",
+    "deliveries": 511,
+    "deliveryRate": 0.04139660379894765,
+    "errors": 0,
+    "frozen": 0.002604166666666667,
+    "random": {
+     "afterFirstReward": 0.972012,
+     "deliveries": 198,
+     "deliveryRate": 0.025294736844772354,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x3": {
+    "afterFirstReward": 0.7432420000000001,
+    "class": "credit-limited",
+    "deliveries": 22,
+    "deliveryRate": 0.000789534759160597,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.9483979999999999,
+     "deliveries": 96,
+     "deliveryRate": 0.0034238518097522174,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x6": {
+    "afterFirstReward": 0.9086299999999999,
+    "class": "credit-limited",
+    "deliveries": 127,
+    "deliveryRate": 0.007937218117660877,
+    "errors": 0,
+    "frozen": 0.0015625,
+    "random": {
+     "afterFirstReward": 0.9194800000000001,
+     "deliveries": 164,
+     "deliveryRate": 0.011301831389631643,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.093208,
+     "deliveries": 4,
+     "deliveryRate": 5.5989082334650107e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x12": {
+    "afterFirstReward": 0.811572,
+    "class": "credit-limited",
+    "deliveries": 57,
+    "deliveryRate": 0.0075794430962133254,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.89384,
+     "deliveries": 83,
+     "deliveryRate": 0.012101820104618145,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x3": {
+    "afterFirstReward": 0.49765800000000004,
+    "class": "credit-limited",
+    "deliveries": 8,
+    "deliveryRate": 0.000334815618244536,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.793624,
+     "deliveries": 33,
+     "deliveryRate": 0.0013651940022388614,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x6": {
+    "afterFirstReward": 0.68446,
+    "class": "credit-limited",
+    "deliveries": 20,
+    "deliveryRate": 0.0016287002275161186,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.786642,
+     "deliveries": 51,
+     "deliveryRate": 0.004058143219965758,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.086878,
+     "deliveries": 1,
+     "deliveryRate": 1.474708745022858e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x12": {
+    "afterFirstReward": 0.693072,
+    "class": "credit-limited",
+    "deliveries": 64,
+    "deliveryRate": 0.007801769096396313,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.8522320000000001,
+     "deliveries": 61,
+     "deliveryRate": 0.009233060481561011,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x3": {
+    "afterFirstReward": 0.5097940000000001,
+    "class": "credit-limited",
+    "deliveries": 10,
+    "deliveryRate": 0.000438744276761534,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.6742440000000001,
+     "deliveries": 28,
+     "deliveryRate": 0.0012095744904758433,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x6": {
+    "afterFirstReward": 0.7127,
+    "class": "credit-limited",
+    "deliveries": 32,
+    "deliveryRate": 0.0024907909958075533,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.8945359999999999,
+     "deliveries": 54,
+     "deliveryRate": 0.004484930916522656,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x1": {
+    "afterFirstReward": 0.339178,
+    "class": "credit-limited",
+    "deliveries": 5,
+    "deliveryRate": 6.402341917507641e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.5775699999999999,
+     "deliveries": 15,
+     "deliveryRate": 0.00019031385302245254,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x12": {
+    "afterFirstReward": 0.93621,
+    "class": "partial",
+    "deliveries": 430,
+    "deliveryRate": 0.0385817401198236,
+    "errors": 0,
+    "frozen": 0.0015625,
+    "random": {
+     "afterFirstReward": 0.949088,
+     "deliveries": 179,
+     "deliveryRate": 0.02413535499204323,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x3": {
+    "afterFirstReward": 0.8059239999999999,
+    "class": "credit-limited",
+    "deliveries": 22,
+    "deliveryRate": 0.0008363644633270426,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.929792,
+     "deliveries": 97,
+     "deliveryRate": 0.003635107014399501,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x6": {
+    "afterFirstReward": 0.91973,
+    "class": "credit-limited",
+    "deliveries": 146,
+    "deliveryRate": 0.009712381879883837,
+    "errors": 0,
+    "frozen": 0.0005208333333333333,
+    "random": {
+     "afterFirstReward": 0.915002,
+     "deliveries": 159,
+     "deliveryRate": 0.011525675192567576,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x1": {
+    "afterFirstReward": 0.0,
+    "class": "no-reward",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.0,
+     "deliveries": 0,
+     "deliveryRate": 0.0,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x12": {
+    "afterFirstReward": 0.750276,
+    "class": "credit-limited",
+    "deliveries": 101,
+    "deliveryRate": 0.011991707511543232,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.778478,
+     "deliveries": 61,
+     "deliveryRate": 0.009441024055304162,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x3": {
+    "afterFirstReward": 0.27953,
+    "class": "credit-limited",
+    "deliveries": 6,
+    "deliveryRate": 0.0002702821819282234,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.8231360000000001,
+     "deliveries": 48,
+     "deliveryRate": 0.002132987838176831,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x6": {
+    "afterFirstReward": 0.83362,
+    "class": "credit-limited",
+    "deliveries": 21,
+    "deliveryRate": 0.0017844482227058693,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.813978,
+     "deliveries": 61,
+     "deliveryRate": 0.005179732161471149,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x1": {
+    "afterFirstReward": 0.07269400000000001,
+    "class": "credit-limited",
+    "deliveries": 1,
+    "deliveryRate": 1.6414970453053182e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.022024,
+     "deliveries": 1,
+     "deliveryRate": 1.527417137620284e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x12": {
+    "afterFirstReward": 0.772034,
+    "class": "credit-limited",
+    "deliveries": 38,
+    "deliveryRate": 0.005339831490199926,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.8541719999999999,
+     "deliveries": 54,
+     "deliveryRate": 0.008588236431768686,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x3": {
+    "afterFirstReward": 0.177846,
+    "class": "credit-limited",
+    "deliveries": 9,
+    "deliveryRate": 0.00042007491609623044,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.5670040000000001,
+     "deliveries": 29,
+     "deliveryRate": 0.001338071103280772,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x6": {
+    "afterFirstReward": 0.703334,
+    "class": "credit-limited",
+    "deliveries": 20,
+    "deliveryRate": 0.0017808842921318666,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.7983979999999999,
+     "deliveries": 48,
+     "deliveryRate": 0.0041976676840210095,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   }
+  },
+  "native@0.008": {
+   "d1-g1|x1": {
+    "afterFirstReward": 0.93232,
+    "class": "partial",
+    "deliveries": 6567,
+    "deliveryRate": 0.052165593692421484,
+    "errors": 0,
+    "frozen": 0.17760416666666667,
+    "random": {
+     "afterFirstReward": 0.9274560000000001,
+     "deliveries": 101,
+     "deliveryRate": 0.000807016881725797,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g1|x12": {
+    "afterFirstReward": 0.9776300000000001,
+    "class": "partial",
+    "deliveries": 6959,
+    "deliveryRate": 0.3064652117930177,
+    "errors": 0,
+    "frozen": 0.10677083333333333,
+    "random": {
+     "afterFirstReward": 0.957672,
+     "deliveries": 373,
+     "deliveryRate": 0.02993981614839991,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g1|x3": {
+    "afterFirstReward": 0.969248,
+    "class": "partial",
+    "deliveries": 11168,
+    "deliveryRate": 0.21249572431118513,
+    "errors": 0,
+    "frozen": 0.2046875,
+    "random": {
+     "afterFirstReward": 0.97879,
+     "deliveries": 432,
+     "deliveryRate": 0.010039308899936601,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g1|x6": {
+    "afterFirstReward": 0.9624539999999999,
+    "class": "partial",
+    "deliveries": 7899,
+    "deliveryRate": 0.23446508019007145,
+    "errors": 0,
+    "frozen": 0.13020833333333334,
+    "random": {
+     "afterFirstReward": 0.984136,
+     "deliveries": 400,
+     "deliveryRate": 0.017532857055543402,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x1": {
+    "afterFirstReward": 0.570228,
+    "class": "credit-limited",
+    "deliveries": 20,
+    "deliveryRate": 0.00019943769341859387,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.420068,
+     "deliveries": 12,
+     "deliveryRate": 0.00011962418970508628,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x12": {
+    "afterFirstReward": 0.9425380000000001,
+    "class": "partial",
+    "deliveries": 975,
+    "deliveryRate": 0.055213772634715184,
+    "errors": 0,
+    "frozen": 0.01666666666666667,
+    "random": {
+     "afterFirstReward": 0.942454,
+     "deliveries": 150,
+     "deliveryRate": 0.014296422756545288,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x3": {
+    "afterFirstReward": 0.959746,
+    "class": "partial",
+    "deliveries": 1913,
+    "deliveryRate": 0.046297436960510016,
+    "errors": 0,
+    "frozen": 0.0515625,
+    "random": {
+     "afterFirstReward": 0.9567159999999999,
+     "deliveries": 153,
+     "deliveryRate": 0.004372819363009955,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x6": {
+    "afterFirstReward": 0.9665779999999999,
+    "class": "partial",
+    "deliveries": 1496,
+    "deliveryRate": 0.060722094660135686,
+    "errors": 0,
+    "frozen": 0.02760416666666667,
+    "random": {
+     "afterFirstReward": 0.8975099999999999,
+     "deliveries": 141,
+     "deliveryRate": 0.007498035583366325,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x1": {
+    "afterFirstReward": 0.349568,
+    "class": "credit-limited",
+    "deliveries": 16,
+    "deliveryRate": 0.00017320116307270524,
+    "errors": 0,
+    "frozen": 0.0015625,
+    "random": {
+     "afterFirstReward": 0.46848799999999996,
+     "deliveries": 16,
+     "deliveryRate": 0.000170314236056241,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x12": {
+    "afterFirstReward": 0.756406,
+    "class": "partial",
+    "deliveries": 575,
+    "deliveryRate": 0.03262300741228212,
+    "errors": 0,
+    "frozen": 0.005729166666666666,
+    "random": {
+     "afterFirstReward": 0.9103999999999999,
+     "deliveries": 121,
+     "deliveryRate": 0.012372675981720992,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x3": {
+    "afterFirstReward": 0.696306,
+    "class": "partial",
+    "deliveries": 1021,
+    "deliveryRate": 0.02484025974137264,
+    "errors": 0,
+    "frozen": 0.019791666666666666,
+    "random": {
+     "afterFirstReward": 0.852646,
+     "deliveries": 116,
+     "deliveryRate": 0.0035620280973128462,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x6": {
+    "afterFirstReward": 0.800202,
+    "class": "partial",
+    "deliveries": 823,
+    "deliveryRate": 0.032782923220455444,
+    "errors": 0,
+    "frozen": 0.011979166666666667,
+    "random": {
+     "afterFirstReward": 0.938804,
+     "deliveries": 141,
+     "deliveryRate": 0.008044668242016278,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x1": {
+    "afterFirstReward": 0.14621800000000001,
+    "class": "credit-limited",
+    "deliveries": 3,
+    "deliveryRate": 2.9987007295672593e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.337308,
+     "deliveries": 13,
+     "deliveryRate": 0.00012995801379538156,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x12": {
+    "afterFirstReward": 0.882242,
+    "class": "partial",
+    "deliveries": 1738,
+    "deliveryRate": 0.09577897955205897,
+    "errors": 0,
+    "frozen": 0.02395833333333333,
+    "random": {
+     "afterFirstReward": 0.9671879999999999,
+     "deliveries": 262,
+     "deliveryRate": 0.027326130238228254,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x3": {
+    "afterFirstReward": 0.8186820000000001,
+    "class": "partial",
+    "deliveries": 1428,
+    "deliveryRate": 0.03397994055057256,
+    "errors": 0,
+    "frozen": 0.021354166666666667,
+    "random": {
+     "afterFirstReward": 0.966104,
+     "deliveries": 187,
+     "deliveryRate": 0.005509850214773104,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x6": {
+    "afterFirstReward": 0.8426199999999999,
+    "class": "partial",
+    "deliveries": 1326,
+    "deliveryRate": 0.049599048277603634,
+    "errors": 0,
+    "frozen": 0.013020833333333334,
+    "random": {
+     "afterFirstReward": 0.96165,
+     "deliveries": 225,
+     "deliveryRate": 0.012679279927076606,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x1": {
+    "afterFirstReward": 0.187746,
+    "class": "credit-limited",
+    "deliveries": 2,
+    "deliveryRate": 2.399520095980804e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.34616,
+     "deliveries": 8,
+     "deliveryRate": 9.59132028422582e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x12": {
+    "afterFirstReward": 0.6540320000000001,
+    "class": "partial",
+    "deliveries": 414,
+    "deliveryRate": 0.02884089265874524,
+    "errors": 0,
+    "frozen": 0.004166666666666667,
+    "random": {
+     "afterFirstReward": 0.8734959999999999,
+     "deliveries": 118,
+     "deliveryRate": 0.014379782960743862,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x3": {
+    "afterFirstReward": 0.46517,
+    "class": "credit-limited",
+    "deliveries": 265,
+    "deliveryRate": 0.008118066450216867,
+    "errors": 0,
+    "frozen": 0.005729166666666666,
+    "random": {
+     "afterFirstReward": 0.801592,
+     "deliveries": 60,
+     "deliveryRate": 0.0021033307073068256,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x6": {
+    "afterFirstReward": 0.655288,
+    "class": "partial",
+    "deliveries": 430,
+    "deliveryRate": 0.021444532163172887,
+    "errors": 0,
+    "frozen": 0.0026041666666666665,
+    "random": {
+     "afterFirstReward": 0.860826,
+     "deliveries": 84,
+     "deliveryRate": 0.005598642176340533,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x1": {
+    "afterFirstReward": 0.020754,
+    "class": "credit-limited",
+    "deliveries": 1,
+    "deliveryRate": 1.2653422750854106e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.020318,
+     "deliveries": 1,
+     "deliveryRate": 1.2743723716069835e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x12": {
+    "afterFirstReward": 0.581148,
+    "class": "credit-limited",
+    "deliveries": 150,
+    "deliveryRate": 0.011050237712277911,
+    "errors": 0,
+    "frozen": 0.0020833333333333333,
+    "random": {
+     "afterFirstReward": 0.840378,
+     "deliveries": 58,
+     "deliveryRate": 0.007601142802577234,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x3": {
+    "afterFirstReward": 0.47483000000000003,
+    "class": "credit-limited",
+    "deliveries": 173,
+    "deliveryRate": 0.005825720094016808,
+    "errors": 0,
+    "frozen": 0.005208333333333334,
+    "random": {
+     "afterFirstReward": 0.8185600000000001,
+     "deliveries": 52,
+     "deliveryRate": 0.0019711722923641283,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x6": {
+    "afterFirstReward": 0.433084,
+    "class": "credit-limited",
+    "deliveries": 134,
+    "deliveryRate": 0.006660333866392884,
+    "errors": 0,
+    "frozen": 0.003125,
+    "random": {
+     "afterFirstReward": 0.8506159999999999,
+     "deliveries": 77,
+     "deliveryRate": 0.005556878182849634,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x1": {
+    "afterFirstReward": 0.096868,
+    "class": "credit-limited",
+    "deliveries": 1,
+    "deliveryRate": 1.1999040076793856e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.376564,
+     "deliveries": 7,
+     "deliveryRate": 8.399040134377732e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x12": {
+    "afterFirstReward": 0.8887499999999999,
+    "class": "partial",
+    "deliveries": 819,
+    "deliveryRate": 0.058478101925292,
+    "errors": 0,
+    "frozen": 0.003125,
+    "random": {
+     "afterFirstReward": 0.972012,
+     "deliveries": 198,
+     "deliveryRate": 0.025294736844772354,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x3": {
+    "afterFirstReward": 0.6711400000000001,
+    "class": "credit-limited",
+    "deliveries": 243,
+    "deliveryRate": 0.00807358643783464,
+    "errors": 0,
+    "frozen": 0.0020833333333333333,
+    "random": {
+     "afterFirstReward": 0.9483979999999999,
+     "deliveries": 96,
+     "deliveryRate": 0.0034238518097522174,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x6": {
+    "afterFirstReward": 0.83651,
+    "class": "credit-limited",
+    "deliveries": 343,
+    "deliveryRate": 0.019517645733289783,
+    "errors": 0,
+    "frozen": 0.004166666666666667,
+    "random": {
+     "afterFirstReward": 0.9194800000000001,
+     "deliveries": 164,
+     "deliveryRate": 0.011301831389631643,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.093208,
+     "deliveries": 4,
+     "deliveryRate": 5.5989082334650107e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x12": {
+    "afterFirstReward": 0.614596,
+    "class": "credit-limited",
+    "deliveries": 158,
+    "deliveryRate": 0.015255261482427156,
+    "errors": 0,
+    "frozen": 0.0015625,
+    "random": {
+     "afterFirstReward": 0.89384,
+     "deliveries": 83,
+     "deliveryRate": 0.012101820104618145,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x3": {
+    "afterFirstReward": 0.46299999999999997,
+    "class": "credit-limited",
+    "deliveries": 9,
+    "deliveryRate": 0.00037371012791876664,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.793624,
+     "deliveries": 33,
+     "deliveryRate": 0.0013651940022388614,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x6": {
+    "afterFirstReward": 0.665856,
+    "class": "credit-limited",
+    "deliveries": 13,
+    "deliveryRate": 0.0010772895242426063,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.786642,
+     "deliveries": 51,
+     "deliveryRate": 0.004058143219965758,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.086878,
+     "deliveries": 1,
+     "deliveryRate": 1.474708745022858e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x12": {
+    "afterFirstReward": 0.73265,
+    "class": "credit-limited",
+    "deliveries": 90,
+    "deliveryRate": 0.01077563046242647,
+    "errors": 0,
+    "frozen": 0.0015625,
+    "random": {
+     "afterFirstReward": 0.8522320000000001,
+     "deliveries": 61,
+     "deliveryRate": 0.009233060481561011,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x3": {
+    "afterFirstReward": 0.222946,
+    "class": "credit-limited",
+    "deliveries": 6,
+    "deliveryRate": 0.0002585729245996086,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.6742440000000001,
+     "deliveries": 28,
+     "deliveryRate": 0.0012095744904758433,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x6": {
+    "afterFirstReward": 0.46604999999999996,
+    "class": "credit-limited",
+    "deliveries": 54,
+    "deliveryRate": 0.003720295195482147,
+    "errors": 0,
+    "frozen": 0.0010416666666666667,
+    "random": {
+     "afterFirstReward": 0.8945359999999999,
+     "deliveries": 54,
+     "deliveryRate": 0.004484930916522656,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x1": {
+    "afterFirstReward": 0.172434,
+    "class": "credit-limited",
+    "deliveries": 2,
+    "deliveryRate": 2.3568706856026153e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.5775699999999999,
+     "deliveries": 15,
+     "deliveryRate": 0.00019031385302245254,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x12": {
+    "afterFirstReward": 0.8546060000000001,
+    "class": "credit-limited",
+    "deliveries": 226,
+    "deliveryRate": 0.026295183426064028,
+    "errors": 0,
+    "frozen": 0.0015625,
+    "random": {
+     "afterFirstReward": 0.949088,
+     "deliveries": 179,
+     "deliveryRate": 0.02413535499204323,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x3": {
+    "afterFirstReward": 0.730764,
+    "class": "credit-limited",
+    "deliveries": 34,
+    "deliveryRate": 0.0012869826819199726,
+    "errors": 0,
+    "frozen": 0.0005208333333333333,
+    "random": {
+     "afterFirstReward": 0.929792,
+     "deliveries": 97,
+     "deliveryRate": 0.003635107014399501,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x6": {
+    "afterFirstReward": 0.9497220000000001,
+    "class": "credit-limited",
+    "deliveries": 27,
+    "deliveryRate": 0.0020439455161927584,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.915002,
+     "deliveries": 159,
+     "deliveryRate": 0.011525675192567576,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x1": {
+    "afterFirstReward": 0.0,
+    "class": "no-reward",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.0,
+     "deliveries": 0,
+     "deliveryRate": 0.0,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x12": {
+    "afterFirstReward": 0.813138,
+    "class": "credit-limited",
+    "deliveries": 119,
+    "deliveryRate": 0.013149328928229887,
+    "errors": 0,
+    "frozen": 0.0005208333333333333,
+    "random": {
+     "afterFirstReward": 0.778478,
+     "deliveries": 61,
+     "deliveryRate": 0.009441024055304162,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x3": {
+    "afterFirstReward": 0.37024599999999996,
+    "class": "credit-limited",
+    "deliveries": 6,
+    "deliveryRate": 0.00026676252696787616,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.8231360000000001,
+     "deliveries": 48,
+     "deliveryRate": 0.002132987838176831,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x6": {
+    "afterFirstReward": 0.34607200000000005,
+    "class": "credit-limited",
+    "deliveries": 37,
+    "deliveryRate": 0.0029619620891978334,
+    "errors": 0,
+    "frozen": 0.0005208333333333333,
+    "random": {
+     "afterFirstReward": 0.813978,
+     "deliveries": 61,
+     "deliveryRate": 0.005179732161471149,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.022024,
+     "deliveries": 1,
+     "deliveryRate": 1.527417137620284e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x12": {
+    "afterFirstReward": 0.498274,
+    "class": "credit-limited",
+    "deliveries": 86,
+    "deliveryRate": 0.008482676094668413,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.8541719999999999,
+     "deliveries": 54,
+     "deliveryRate": 0.008588236431768686,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x3": {
+    "afterFirstReward": 0.365222,
+    "class": "credit-limited",
+    "deliveries": 7,
+    "deliveryRate": 0.00033576336178166674,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.5670040000000001,
+     "deliveries": 29,
+     "deliveryRate": 0.001338071103280772,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x6": {
+    "afterFirstReward": 0.475456,
+    "class": "credit-limited",
+    "deliveries": 11,
+    "deliveryRate": 0.0009723600650140701,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.7983979999999999,
+     "deliveries": 48,
+     "deliveryRate": 0.0041976676840210095,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   }
+  },
+  "native@0.016": {
+   "d1-g1|x1": {
+    "afterFirstReward": 0.843154,
+    "class": "learns",
+    "deliveries": 18457,
+    "deliveryRate": 0.14688604331568755,
+    "errors": 0,
+    "frozen": 0.34895833333333337,
+    "random": {
+     "afterFirstReward": 0.9274560000000001,
+     "deliveries": 101,
+     "deliveryRate": 0.000807016881725797,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g1|x12": {
+    "afterFirstReward": 0.811492,
+    "class": "partial",
+    "deliveries": 4257,
+    "deliveryRate": 0.21941490373365774,
+    "errors": 0,
+    "frozen": 0.08489583333333334,
+    "random": {
+     "afterFirstReward": 0.957672,
+     "deliveries": 373,
+     "deliveryRate": 0.02993981614839991,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g1|x3": {
+    "afterFirstReward": 0.973804,
+    "class": "partial",
+    "deliveries": 8767,
+    "deliveryRate": 0.159714716462577,
+    "errors": 0,
+    "frozen": 0.16041666666666668,
+    "random": {
+     "afterFirstReward": 0.97879,
+     "deliveries": 432,
+     "deliveryRate": 0.010039308899936601,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g1|x6": {
+    "afterFirstReward": 0.860408,
+    "class": "partial",
+    "deliveries": 5802,
+    "deliveryRate": 0.18206054180882986,
+    "errors": 0,
+    "frozen": 0.10364583333333333,
+    "random": {
+     "afterFirstReward": 0.984136,
+     "deliveries": 400,
+     "deliveryRate": 0.017532857055543402,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x1": {
+    "afterFirstReward": 0.21080800000000002,
+    "class": "credit-limited",
+    "deliveries": 10,
+    "deliveryRate": 9.968410128880451e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.420068,
+     "deliveries": 12,
+     "deliveryRate": 0.00011962418970508628,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x12": {
+    "afterFirstReward": 0.7985439999999999,
+    "class": "partial",
+    "deliveries": 325,
+    "deliveryRate": 0.02685169600235806,
+    "errors": 0,
+    "frozen": 0.005729166666666666,
+    "random": {
+     "afterFirstReward": 0.942454,
+     "deliveries": 150,
+     "deliveryRate": 0.014296422756545288,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x3": {
+    "afterFirstReward": 0.6733480000000001,
+    "class": "partial",
+    "deliveries": 1116,
+    "deliveryRate": 0.02832540532253478,
+    "errors": 0,
+    "frozen": 0.0265625,
+    "random": {
+     "afterFirstReward": 0.9567159999999999,
+     "deliveries": 153,
+     "deliveryRate": 0.004372819363009955,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x6": {
+    "afterFirstReward": 0.9635659999999999,
+    "class": "partial",
+    "deliveries": 1135,
+    "deliveryRate": 0.050478954191574096,
+    "errors": 0,
+    "frozen": 0.0328125,
+    "random": {
+     "afterFirstReward": 0.8975099999999999,
+     "deliveries": 141,
+     "deliveryRate": 0.007498035583366325,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x1": {
+    "afterFirstReward": 0.425856,
+    "class": "credit-limited",
+    "deliveries": 9,
+    "deliveryRate": 9.74838204863422e-05,
+    "errors": 0,
+    "frozen": 0.0005208333333333333,
+    "random": {
+     "afterFirstReward": 0.46848799999999996,
+     "deliveries": 16,
+     "deliveryRate": 0.000170314236056241,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x12": {
+    "afterFirstReward": 0.9127240000000001,
+    "class": "partial",
+    "deliveries": 765,
+    "deliveryRate": 0.05161499203879043,
+    "errors": 0,
+    "frozen": 0.0171875,
+    "random": {
+     "afterFirstReward": 0.9103999999999999,
+     "deliveries": 121,
+     "deliveryRate": 0.012372675981720992,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x3": {
+    "afterFirstReward": 0.678002,
+    "class": "partial",
+    "deliveries": 1046,
+    "deliveryRate": 0.02691833035302495,
+    "errors": 0,
+    "frozen": 0.03020833333333333,
+    "random": {
+     "afterFirstReward": 0.852646,
+     "deliveries": 116,
+     "deliveryRate": 0.0035620280973128462,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x6": {
+    "afterFirstReward": 0.7998580000000001,
+    "class": "credit-limited",
+    "deliveries": 361,
+    "deliveryRate": 0.016996182376187545,
+    "errors": 0,
+    "frozen": 0.018229166666666668,
+    "random": {
+     "afterFirstReward": 0.938804,
+     "deliveries": 141,
+     "deliveryRate": 0.008044668242016278,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x1": {
+    "afterFirstReward": 0.01689,
+    "class": "credit-limited",
+    "deliveries": 1,
+    "deliveryRate": 9.998000399920016e-06,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.337308,
+     "deliveries": 13,
+     "deliveryRate": 0.00012995801379538156,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x12": {
+    "afterFirstReward": 0.669794,
+    "class": "partial",
+    "deliveries": 1475,
+    "deliveryRate": 0.10770248112267852,
+    "errors": 0,
+    "frozen": 0.01875,
+    "random": {
+     "afterFirstReward": 0.9671879999999999,
+     "deliveries": 262,
+     "deliveryRate": 0.027326130238228254,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x3": {
+    "afterFirstReward": 0.4811500000000001,
+    "class": "partial",
+    "deliveries": 1366,
+    "deliveryRate": 0.03590719226232322,
+    "errors": 0,
+    "frozen": 0.014583333333333334,
+    "random": {
+     "afterFirstReward": 0.966104,
+     "deliveries": 187,
+     "deliveryRate": 0.005509850214773104,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x6": {
+    "afterFirstReward": 0.8027340000000001,
+    "class": "partial",
+    "deliveries": 1093,
+    "deliveryRate": 0.053795812937316126,
+    "errors": 0,
+    "frozen": 0.020833333333333336,
+    "random": {
+     "afterFirstReward": 0.96165,
+     "deliveries": 225,
+     "deliveryRate": 0.012679279927076606,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x1": {
+    "afterFirstReward": 0.187746,
+    "class": "credit-limited",
+    "deliveries": 2,
+    "deliveryRate": 2.399520095980804e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.34616,
+     "deliveries": 8,
+     "deliveryRate": 9.59132028422582e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x12": {
+    "afterFirstReward": 0.7102299999999999,
+    "class": "credit-limited",
+    "deliveries": 264,
+    "deliveryRate": 0.021506698481720803,
+    "errors": 0,
+    "frozen": 0.0005208333333333333,
+    "random": {
+     "afterFirstReward": 0.8734959999999999,
+     "deliveries": 118,
+     "deliveryRate": 0.014379782960743862,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x3": {
+    "afterFirstReward": 0.29931,
+    "class": "credit-limited",
+    "deliveries": 372,
+    "deliveryRate": 0.011574392409534031,
+    "errors": 0,
+    "frozen": 0.008333333333333333,
+    "random": {
+     "afterFirstReward": 0.801592,
+     "deliveries": 60,
+     "deliveryRate": 0.0021033307073068256,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x6": {
+    "afterFirstReward": 0.628776,
+    "class": "partial",
+    "deliveries": 409,
+    "deliveryRate": 0.02129257312293074,
+    "errors": 0,
+    "frozen": 0.003645833333333333,
+    "random": {
+     "afterFirstReward": 0.860826,
+     "deliveries": 84,
+     "deliveryRate": 0.005598642176340533,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x1": {
+    "afterFirstReward": 0.06699000000000001,
+    "class": "credit-limited",
+    "deliveries": 1,
+    "deliveryRate": 1.3368983957219252e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.020318,
+     "deliveries": 1,
+     "deliveryRate": 1.2743723716069835e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x12": {
+    "afterFirstReward": 0.509356,
+    "class": "credit-limited",
+    "deliveries": 83,
+    "deliveryRate": 0.009634632212543034,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.840378,
+     "deliveries": 58,
+     "deliveryRate": 0.007601142802577234,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x3": {
+    "afterFirstReward": 0.259744,
+    "class": "credit-limited",
+    "deliveries": 180,
+    "deliveryRate": 0.006316610470969907,
+    "errors": 0,
+    "frozen": 0.00625,
+    "random": {
+     "afterFirstReward": 0.8185600000000001,
+     "deliveries": 52,
+     "deliveryRate": 0.0019711722923641283,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x6": {
+    "afterFirstReward": 0.21290800000000001,
+    "class": "credit-limited",
+    "deliveries": 8,
+    "deliveryRate": 0.0005303866427985619,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.8506159999999999,
+     "deliveries": 77,
+     "deliveryRate": 0.005556878182849634,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x1": {
+    "afterFirstReward": 0.183728,
+    "class": "credit-limited",
+    "deliveries": 2,
+    "deliveryRate": 2.3998080153587712e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.376564,
+     "deliveries": 7,
+     "deliveryRate": 8.399040134377732e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x12": {
+    "afterFirstReward": 0.923392,
+    "class": "credit-limited",
+    "deliveries": 256,
+    "deliveryRate": 0.02515656550178595,
+    "errors": 0,
+    "frozen": 0.002604166666666667,
+    "random": {
+     "afterFirstReward": 0.972012,
+     "deliveries": 198,
+     "deliveryRate": 0.025294736844772354,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x3": {
+    "afterFirstReward": 0.438574,
+    "class": "credit-limited",
+    "deliveries": 116,
+    "deliveryRate": 0.004005455130986447,
+    "errors": 0,
+    "frozen": 0.0020833333333333333,
+    "random": {
+     "afterFirstReward": 0.9483979999999999,
+     "deliveries": 96,
+     "deliveryRate": 0.0034238518097522174,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x6": {
+    "afterFirstReward": 0.551364,
+    "class": "credit-limited",
+    "deliveries": 215,
+    "deliveryRate": 0.013310712505872128,
+    "errors": 0,
+    "frozen": 0.0036458333333333334,
+    "random": {
+     "afterFirstReward": 0.9194800000000001,
+     "deliveries": 164,
+     "deliveryRate": 0.011301831389631643,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.093208,
+     "deliveries": 4,
+     "deliveryRate": 5.5989082334650107e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x12": {
+    "afterFirstReward": 0.558292,
+    "class": "credit-limited",
+    "deliveries": 202,
+    "deliveryRate": 0.021762333968727607,
+    "errors": 0,
+    "frozen": 0.0005208333333333333,
+    "random": {
+     "afterFirstReward": 0.89384,
+     "deliveries": 83,
+     "deliveryRate": 0.012101820104618145,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x3": {
+    "afterFirstReward": 0.27113,
+    "class": "credit-limited",
+    "deliveries": 7,
+    "deliveryRate": 0.00029318531152198627,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.793624,
+     "deliveries": 33,
+     "deliveryRate": 0.0013651940022388614,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x6": {
+    "afterFirstReward": 0.546832,
+    "class": "credit-limited",
+    "deliveries": 126,
+    "deliveryRate": 0.00868189404905611,
+    "errors": 0,
+    "frozen": 0.002604166666666667,
+    "random": {
+     "afterFirstReward": 0.786642,
+     "deliveries": 51,
+     "deliveryRate": 0.004058143219965758,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.086878,
+     "deliveries": 1,
+     "deliveryRate": 1.474708745022858e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x12": {
+    "afterFirstReward": 0.222696,
+    "class": "credit-limited",
+    "deliveries": 120,
+    "deliveryRate": 0.013943962426660322,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.8522320000000001,
+     "deliveries": 61,
+     "deliveryRate": 0.009233060481561011,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x3": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.6742440000000001,
+     "deliveries": 28,
+     "deliveryRate": 0.0012095744904758433,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x6": {
+    "afterFirstReward": 0.252172,
+    "class": "credit-limited",
+    "deliveries": 85,
+    "deliveryRate": 0.005835965895772158,
+    "errors": 0,
+    "frozen": 0.0010416666666666667,
+    "random": {
+     "afterFirstReward": 0.8945359999999999,
+     "deliveries": 54,
+     "deliveryRate": 0.004484930916522656,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x1": {
+    "afterFirstReward": 0.172434,
+    "class": "credit-limited",
+    "deliveries": 2,
+    "deliveryRate": 2.3568706856026153e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.5775699999999999,
+     "deliveries": 15,
+     "deliveryRate": 0.00019031385302245254,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x12": {
+    "afterFirstReward": 0.842278,
+    "class": "credit-limited",
+    "deliveries": 214,
+    "deliveryRate": 0.022828415528884802,
+    "errors": 0,
+    "frozen": 0.0005208333333333333,
+    "random": {
+     "afterFirstReward": 0.949088,
+     "deliveries": 179,
+     "deliveryRate": 0.02413535499204323,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x3": {
+    "afterFirstReward": 0.46402599999999994,
+    "class": "credit-limited",
+    "deliveries": 11,
+    "deliveryRate": 0.0004185246486674097,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.929792,
+     "deliveries": 97,
+     "deliveryRate": 0.003635107014399501,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x6": {
+    "afterFirstReward": 0.705364,
+    "class": "partial",
+    "deliveries": 355,
+    "deliveryRate": 0.023809613757944433,
+    "errors": 0,
+    "frozen": 0.0015625,
+    "random": {
+     "afterFirstReward": 0.915002,
+     "deliveries": 159,
+     "deliveryRate": 0.011525675192567576,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x1": {
+    "afterFirstReward": 0.0,
+    "class": "no-reward",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.0,
+     "deliveries": 0,
+     "deliveryRate": 0.0,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x12": {
+    "afterFirstReward": 0.414034,
+    "class": "credit-limited",
+    "deliveries": 20,
+    "deliveryRate": 0.0029141796768907577,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.778478,
+     "deliveries": 61,
+     "deliveryRate": 0.009441024055304162,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x3": {
+    "afterFirstReward": 0.443882,
+    "class": "credit-limited",
+    "deliveries": 8,
+    "deliveryRate": 0.0003653569985672298,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.8231360000000001,
+     "deliveries": 48,
+     "deliveryRate": 0.002132987838176831,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x6": {
+    "afterFirstReward": 0.374672,
+    "class": "credit-limited",
+    "deliveries": 49,
+    "deliveryRate": 0.004165576054494767,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.813978,
+     "deliveries": 61,
+     "deliveryRate": 0.005179732161471149,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.022024,
+     "deliveries": 1,
+     "deliveryRate": 1.527417137620284e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x12": {
+    "afterFirstReward": 0.378278,
+    "class": "credit-limited",
+    "deliveries": 9,
+    "deliveryRate": 0.0014550374650876166,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.8541719999999999,
+     "deliveries": 54,
+     "deliveryRate": 0.008588236431768686,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x3": {
+    "afterFirstReward": 0.285594,
+    "class": "credit-limited",
+    "deliveries": 3,
+    "deliveryRate": 0.00013605005610620898,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.5670040000000001,
+     "deliveries": 29,
+     "deliveryRate": 0.001338071103280772,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x6": {
+    "afterFirstReward": 0.69459,
+    "class": "credit-limited",
+    "deliveries": 22,
+    "deliveryRate": 0.0019998832591537922,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.7983979999999999,
+     "deliveries": 48,
+     "deliveryRate": 0.0041976676840210095,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   }
+  },
+  "trace-one-step@0.008": {
+   "d1-g1|x1": {
+    "afterFirstReward": 0.848658,
+    "class": "partial",
+    "deliveries": 3993,
+    "deliveryRate": 0.03174137059330119,
+    "errors": 0,
+    "frozen": 0.0734375,
+    "random": {
+     "afterFirstReward": 0.9274560000000001,
+     "deliveries": 101,
+     "deliveryRate": 0.000807016881725797,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g1|x12": {
+    "afterFirstReward": 0.959038,
+    "class": "partial",
+    "deliveries": 2141,
+    "deliveryRate": 0.10755524805889738,
+    "errors": 0,
+    "frozen": 0.0421875,
+    "random": {
+     "afterFirstReward": 0.957672,
+     "deliveries": 373,
+     "deliveryRate": 0.02993981614839991,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g1|x3": {
+    "afterFirstReward": 0.9376099999999999,
+    "class": "partial",
+    "deliveries": 6274,
+    "deliveryRate": 0.12227548545087001,
+    "errors": 0,
+    "frozen": 0.11927083333333333,
+    "random": {
+     "afterFirstReward": 0.97879,
+     "deliveries": 432,
+     "deliveryRate": 0.010039308899936601,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g1|x6": {
+    "afterFirstReward": 0.9639179999999999,
+    "class": "partial",
+    "deliveries": 3975,
+    "deliveryRate": 0.13150649869503708,
+    "errors": 0,
+    "frozen": 0.08541666666666667,
+    "random": {
+     "afterFirstReward": 0.984136,
+     "deliveries": 400,
+     "deliveryRate": 0.017532857055543402,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x1": {
+    "afterFirstReward": 0.23973399999999997,
+    "class": "credit-limited",
+    "deliveries": 10,
+    "deliveryRate": 9.967310259575903e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.420068,
+     "deliveries": 12,
+     "deliveryRate": 0.00011962418970508628,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x12": {
+    "afterFirstReward": 0.756318,
+    "class": "partial",
+    "deliveries": 542,
+    "deliveryRate": 0.030582458818090734,
+    "errors": 0,
+    "frozen": 0.009895833333333333,
+    "random": {
+     "afterFirstReward": 0.942454,
+     "deliveries": 150,
+     "deliveryRate": 0.014296422756545288,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x3": {
+    "afterFirstReward": 0.864132,
+    "class": "partial",
+    "deliveries": 900,
+    "deliveryRate": 0.02151062660808418,
+    "errors": 0,
+    "frozen": 0.01666666666666667,
+    "random": {
+     "afterFirstReward": 0.9567159999999999,
+     "deliveries": 153,
+     "deliveryRate": 0.004372819363009955,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x6": {
+    "afterFirstReward": 0.799824,
+    "class": "partial",
+    "deliveries": 595,
+    "deliveryRate": 0.022789504119023574,
+    "errors": 0,
+    "frozen": 0.013541666666666665,
+    "random": {
+     "afterFirstReward": 0.8975099999999999,
+     "deliveries": 141,
+     "deliveryRate": 0.007498035583366325,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x1": {
+    "afterFirstReward": 0.397602,
+    "class": "credit-limited",
+    "deliveries": 15,
+    "deliveryRate": 0.00016154866989581912,
+    "errors": 0,
+    "frozen": 0.0015625,
+    "random": {
+     "afterFirstReward": 0.46848799999999996,
+     "deliveries": 16,
+     "deliveryRate": 0.000170314236056241,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x12": {
+    "afterFirstReward": 0.618638,
+    "class": "partial",
+    "deliveries": 399,
+    "deliveryRate": 0.022737741416940703,
+    "errors": 0,
+    "frozen": 0.003125,
+    "random": {
+     "afterFirstReward": 0.9103999999999999,
+     "deliveries": 121,
+     "deliveryRate": 0.012372675981720992,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x3": {
+    "afterFirstReward": 0.509912,
+    "class": "credit-limited",
+    "deliveries": 516,
+    "deliveryRate": 0.012222496257957646,
+    "errors": 0,
+    "frozen": 0.009895833333333333,
+    "random": {
+     "afterFirstReward": 0.852646,
+     "deliveries": 116,
+     "deliveryRate": 0.0035620280973128462,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x6": {
+    "afterFirstReward": 0.792748,
+    "class": "credit-limited",
+    "deliveries": 443,
+    "deliveryRate": 0.016646620969392546,
+    "errors": 0,
+    "frozen": 0.008333333333333333,
+    "random": {
+     "afterFirstReward": 0.938804,
+     "deliveries": 141,
+     "deliveryRate": 0.008044668242016278,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.337308,
+     "deliveries": 13,
+     "deliveryRate": 0.00012995801379538156,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x12": {
+    "afterFirstReward": 0.8803179999999999,
+    "class": "partial",
+    "deliveries": 987,
+    "deliveryRate": 0.0637846461841208,
+    "errors": 0,
+    "frozen": 0.013020833333333334,
+    "random": {
+     "afterFirstReward": 0.9671879999999999,
+     "deliveries": 262,
+     "deliveryRate": 0.027326130238228254,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x3": {
+    "afterFirstReward": 0.7259059999999999,
+    "class": "partial",
+    "deliveries": 1252,
+    "deliveryRate": 0.0306581071974799,
+    "errors": 0,
+    "frozen": 0.021875,
+    "random": {
+     "afterFirstReward": 0.966104,
+     "deliveries": 187,
+     "deliveryRate": 0.005509850214773104,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x6": {
+    "afterFirstReward": 0.574662,
+    "class": "partial",
+    "deliveries": 698,
+    "deliveryRate": 0.03115852014958284,
+    "errors": 0,
+    "frozen": 0.010416666666666666,
+    "random": {
+     "afterFirstReward": 0.96165,
+     "deliveries": 225,
+     "deliveryRate": 0.012679279927076606,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x1": {
+    "afterFirstReward": 0.23817399999999997,
+    "class": "credit-limited",
+    "deliveries": 3,
+    "deliveryRate": 3.597554939103319e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.34616,
+     "deliveries": 8,
+     "deliveryRate": 9.59132028422582e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x12": {
+    "afterFirstReward": 0.754548,
+    "class": "credit-limited",
+    "deliveries": 306,
+    "deliveryRate": 0.02167410221308185,
+    "errors": 0,
+    "frozen": 0.0020833333333333333,
+    "random": {
+     "afterFirstReward": 0.8734959999999999,
+     "deliveries": 118,
+     "deliveryRate": 0.014379782960743862,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x3": {
+    "afterFirstReward": 0.477398,
+    "class": "credit-limited",
+    "deliveries": 110,
+    "deliveryRate": 0.0035111350840438377,
+    "errors": 0,
+    "frozen": 0.002604166666666667,
+    "random": {
+     "afterFirstReward": 0.801592,
+     "deliveries": 60,
+     "deliveryRate": 0.0021033307073068256,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x6": {
+    "afterFirstReward": 0.568156,
+    "class": "credit-limited",
+    "deliveries": 276,
+    "deliveryRate": 0.013761901382703407,
+    "errors": 0,
+    "frozen": 0.004166666666666667,
+    "random": {
+     "afterFirstReward": 0.860826,
+     "deliveries": 84,
+     "deliveryRate": 0.005598642176340533,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.020318,
+     "deliveries": 1,
+     "deliveryRate": 1.2743723716069835e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x12": {
+    "afterFirstReward": 0.311056,
+    "class": "credit-limited",
+    "deliveries": 26,
+    "deliveryRate": 0.002419694499142178,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.840378,
+     "deliveries": 58,
+     "deliveryRate": 0.007601142802577234,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x3": {
+    "afterFirstReward": 0.24026199999999998,
+    "class": "credit-limited",
+    "deliveries": 28,
+    "deliveryRate": 0.0009867854177233136,
+    "errors": 0,
+    "frozen": 0.0010416666666666667,
+    "random": {
+     "afterFirstReward": 0.8185600000000001,
+     "deliveries": 52,
+     "deliveryRate": 0.0019711722923641283,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x6": {
+    "afterFirstReward": 0.43076600000000004,
+    "class": "credit-limited",
+    "deliveries": 68,
+    "deliveryRate": 0.0035502418419688874,
+    "errors": 0,
+    "frozen": 0.0010416666666666667,
+    "random": {
+     "afterFirstReward": 0.8506159999999999,
+     "deliveries": 77,
+     "deliveryRate": 0.005556878182849634,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x1": {
+    "afterFirstReward": 0.094708,
+    "class": "credit-limited",
+    "deliveries": 1,
+    "deliveryRate": 1.1999040076793856e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.376564,
+     "deliveries": 7,
+     "deliveryRate": 8.399040134377732e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x12": {
+    "afterFirstReward": 0.655798,
+    "class": "partial",
+    "deliveries": 699,
+    "deliveryRate": 0.05179489023241599,
+    "errors": 0,
+    "frozen": 0.0046875,
+    "random": {
+     "afterFirstReward": 0.972012,
+     "deliveries": 198,
+     "deliveryRate": 0.025294736844772354,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x3": {
+    "afterFirstReward": 0.668806,
+    "class": "credit-limited",
+    "deliveries": 9,
+    "deliveryRate": 0.0003233818522636716,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.9483979999999999,
+     "deliveries": 96,
+     "deliveryRate": 0.0034238518097522174,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x6": {
+    "afterFirstReward": 0.57969,
+    "class": "partial",
+    "deliveries": 505,
+    "deliveryRate": 0.027940244678606885,
+    "errors": 0,
+    "frozen": 0.002604166666666667,
+    "random": {
+     "afterFirstReward": 0.9194800000000001,
+     "deliveries": 164,
+     "deliveryRate": 0.011301831389631643,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.093208,
+     "deliveries": 4,
+     "deliveryRate": 5.5989082334650107e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x12": {
+    "afterFirstReward": 0.643162,
+    "class": "credit-limited",
+    "deliveries": 171,
+    "deliveryRate": 0.015758649339933817,
+    "errors": 0,
+    "frozen": 0.0005208333333333333,
+    "random": {
+     "afterFirstReward": 0.89384,
+     "deliveries": 83,
+     "deliveryRate": 0.012101820104618145,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x3": {
+    "afterFirstReward": 0.2238,
+    "class": "credit-limited",
+    "deliveries": 5,
+    "deliveryRate": 0.00020918957773039502,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.793624,
+     "deliveries": 33,
+     "deliveryRate": 0.0013651940022388614,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x6": {
+    "afterFirstReward": 0.290724,
+    "class": "credit-limited",
+    "deliveries": 169,
+    "deliveryRate": 0.010657595557062935,
+    "errors": 0,
+    "frozen": 0.0020833333333333333,
+    "random": {
+     "afterFirstReward": 0.786642,
+     "deliveries": 51,
+     "deliveryRate": 0.004058143219965758,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.086878,
+     "deliveries": 1,
+     "deliveryRate": 1.474708745022858e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x12": {
+    "afterFirstReward": 0.6291599999999999,
+    "class": "credit-limited",
+    "deliveries": 38,
+    "deliveryRate": 0.005039563922416096,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.8522320000000001,
+     "deliveries": 61,
+     "deliveryRate": 0.009233060481561011,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x3": {
+    "afterFirstReward": 0.190496,
+    "class": "credit-limited",
+    "deliveries": 3,
+    "deliveryRate": 0.00013080167659153074,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.6742440000000001,
+     "deliveries": 28,
+     "deliveryRate": 0.0012095744904758433,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x6": {
+    "afterFirstReward": 0.36813599999999996,
+    "class": "credit-limited",
+    "deliveries": 4,
+    "deliveryRate": 0.0003474996537095309,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.8945359999999999,
+     "deliveries": 54,
+     "deliveryRate": 0.004484930916522656,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x1": {
+    "afterFirstReward": 0.094074,
+    "class": "credit-limited",
+    "deliveries": 2,
+    "deliveryRate": 2.3781212841854935e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.5775699999999999,
+     "deliveries": 15,
+     "deliveryRate": 0.00019031385302245254,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x12": {
+    "afterFirstReward": 0.8271200000000001,
+    "class": "partial",
+    "deliveries": 511,
+    "deliveryRate": 0.04453091359684803,
+    "errors": 0,
+    "frozen": 0.004166666666666667,
+    "random": {
+     "afterFirstReward": 0.949088,
+     "deliveries": 179,
+     "deliveryRate": 0.02413535499204323,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x3": {
+    "afterFirstReward": 0.768482,
+    "class": "credit-limited",
+    "deliveries": 13,
+    "deliveryRate": 0.0004893159382714165,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.929792,
+     "deliveries": 97,
+     "deliveryRate": 0.003635107014399501,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x6": {
+    "afterFirstReward": 0.617486,
+    "class": "credit-limited",
+    "deliveries": 239,
+    "deliveryRate": 0.01529556141919548,
+    "errors": 0,
+    "frozen": 0.0036458333333333334,
+    "random": {
+     "afterFirstReward": 0.915002,
+     "deliveries": 159,
+     "deliveryRate": 0.011525675192567576,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x1": {
+    "afterFirstReward": 0.0,
+    "class": "no-reward",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.0,
+     "deliveries": 0,
+     "deliveryRate": 0.0,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x12": {
+    "afterFirstReward": 0.432618,
+    "class": "partial",
+    "deliveries": 218,
+    "deliveryRate": 0.022052615776045746,
+    "errors": 0,
+    "frozen": 0.002604166666666667,
+    "random": {
+     "afterFirstReward": 0.778478,
+     "deliveries": 61,
+     "deliveryRate": 0.009441024055304162,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x3": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.8231360000000001,
+     "deliveries": 48,
+     "deliveryRate": 0.002132987838176831,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x6": {
+    "afterFirstReward": 0.364116,
+    "class": "credit-limited",
+    "deliveries": 9,
+    "deliveryRate": 0.000813528428746767,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.813978,
+     "deliveries": 61,
+     "deliveryRate": 0.005179732161471149,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.022024,
+     "deliveries": 1,
+     "deliveryRate": 1.527417137620284e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x12": {
+    "afterFirstReward": 0.433002,
+    "class": "credit-limited",
+    "deliveries": 69,
+    "deliveryRate": 0.006732323369776279,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.8541719999999999,
+     "deliveries": 54,
+     "deliveryRate": 0.008588236431768686,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x3": {
+    "afterFirstReward": 0.22528600000000001,
+    "class": "credit-limited",
+    "deliveries": 3,
+    "deliveryRate": 0.00013779461272431004,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.5670040000000001,
+     "deliveries": 29,
+     "deliveryRate": 0.001338071103280772,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x6": {
+    "afterFirstReward": 0.32243,
+    "class": "credit-limited",
+    "deliveries": 17,
+    "deliveryRate": 0.0015325924336396378,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.7983979999999999,
+     "deliveries": 48,
+     "deliveryRate": 0.0041976676840210095,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   }
+  },
+  "trace-one-step@0.016": {
+   "d1-g1|x1": {
+    "afterFirstReward": 0.759944,
+    "class": "partial",
+    "deliveries": 12706,
+    "deliveryRate": 0.10122209298992509,
+    "errors": 0,
+    "frozen": 0.23177083333333334,
+    "random": {
+     "afterFirstReward": 0.9274560000000001,
+     "deliveries": 101,
+     "deliveryRate": 0.000807016881725797,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g1|x12": {
+    "afterFirstReward": 0.661026,
+    "class": "partial",
+    "deliveries": 5173,
+    "deliveryRate": 0.23617073593365454,
+    "errors": 0,
+    "frozen": 0.09427083333333333,
+    "random": {
+     "afterFirstReward": 0.957672,
+     "deliveries": 373,
+     "deliveryRate": 0.02993981614839991,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g1|x3": {
+    "afterFirstReward": 0.879134,
+    "class": "partial",
+    "deliveries": 12603,
+    "deliveryRate": 0.23302812735905304,
+    "errors": 0,
+    "frozen": 0.2484375,
+    "random": {
+     "afterFirstReward": 0.97879,
+     "deliveries": 432,
+     "deliveryRate": 0.010039308899936601,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g1|x6": {
+    "afterFirstReward": 0.943806,
+    "class": "partial",
+    "deliveries": 8042,
+    "deliveryRate": 0.24941724808909194,
+    "errors": 0,
+    "frozen": 0.16458333333333333,
+    "random": {
+     "afterFirstReward": 0.984136,
+     "deliveries": 400,
+     "deliveryRate": 0.017532857055543402,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x1": {
+    "afterFirstReward": 0.27343,
+    "class": "credit-limited",
+    "deliveries": 12,
+    "deliveryRate": 0.00011968894548057912,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.420068,
+     "deliveries": 12,
+     "deliveryRate": 0.00011962418970508628,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x12": {
+    "afterFirstReward": 0.71851,
+    "class": "partial",
+    "deliveries": 871,
+    "deliveryRate": 0.04967604104652124,
+    "errors": 0,
+    "frozen": 0.015104166666666665,
+    "random": {
+     "afterFirstReward": 0.942454,
+     "deliveries": 150,
+     "deliveryRate": 0.014296422756545288,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x3": {
+    "afterFirstReward": 0.649946,
+    "class": "partial",
+    "deliveries": 2171,
+    "deliveryRate": 0.05160314802263759,
+    "errors": 0,
+    "frozen": 0.05260416666666666,
+    "random": {
+     "afterFirstReward": 0.9567159999999999,
+     "deliveries": 153,
+     "deliveryRate": 0.004372819363009955,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x6": {
+    "afterFirstReward": 0.814728,
+    "class": "partial",
+    "deliveries": 1092,
+    "deliveryRate": 0.04151655080959987,
+    "errors": 0,
+    "frozen": 0.021354166666666667,
+    "random": {
+     "afterFirstReward": 0.8975099999999999,
+     "deliveries": 141,
+     "deliveryRate": 0.007498035583366325,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x1": {
+    "afterFirstReward": 0.289078,
+    "class": "credit-limited",
+    "deliveries": 10,
+    "deliveryRate": 0.00010806072438227714,
+    "errors": 0,
+    "frozen": 0.0010416666666666667,
+    "random": {
+     "afterFirstReward": 0.46848799999999996,
+     "deliveries": 16,
+     "deliveryRate": 0.000170314236056241,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x12": {
+    "afterFirstReward": 0.640772,
+    "class": "partial",
+    "deliveries": 598,
+    "deliveryRate": 0.03645657810266191,
+    "errors": 0,
+    "frozen": 0.006770833333333333,
+    "random": {
+     "afterFirstReward": 0.9103999999999999,
+     "deliveries": 121,
+     "deliveryRate": 0.012372675981720992,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x3": {
+    "afterFirstReward": 0.704522,
+    "class": "partial",
+    "deliveries": 998,
+    "deliveryRate": 0.02593280101314029,
+    "errors": 0,
+    "frozen": 0.016666666666666666,
+    "random": {
+     "afterFirstReward": 0.852646,
+     "deliveries": 116,
+     "deliveryRate": 0.0035620280973128462,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x6": {
+    "afterFirstReward": 0.40507799999999994,
+    "class": "partial",
+    "deliveries": 698,
+    "deliveryRate": 0.028931199882641617,
+    "errors": 0,
+    "frozen": 0.011458333333333334,
+    "random": {
+     "afterFirstReward": 0.938804,
+     "deliveries": 141,
+     "deliveryRate": 0.008044668242016278,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.337308,
+     "deliveries": 13,
+     "deliveryRate": 0.00012995801379538156,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x12": {
+    "afterFirstReward": 0.86717,
+    "class": "partial",
+    "deliveries": 2053,
+    "deliveryRate": 0.11591223733362854,
+    "errors": 0,
+    "frozen": 0.0375,
+    "random": {
+     "afterFirstReward": 0.9671879999999999,
+     "deliveries": 262,
+     "deliveryRate": 0.027326130238228254,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x3": {
+    "afterFirstReward": 0.418022,
+    "class": "partial",
+    "deliveries": 1436,
+    "deliveryRate": 0.03458172165310644,
+    "errors": 0,
+    "frozen": 0.028645833333333332,
+    "random": {
+     "afterFirstReward": 0.966104,
+     "deliveries": 187,
+     "deliveryRate": 0.005509850214773104,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x6": {
+    "afterFirstReward": 0.9523699999999999,
+    "class": "partial",
+    "deliveries": 1490,
+    "deliveryRate": 0.057878666442008106,
+    "errors": 0,
+    "frozen": 0.025520833333333333,
+    "random": {
+     "afterFirstReward": 0.96165,
+     "deliveries": 225,
+     "deliveryRate": 0.012679279927076606,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.34616,
+     "deliveries": 8,
+     "deliveryRate": 9.59132028422582e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x12": {
+    "afterFirstReward": 0.645276,
+    "class": "partial",
+    "deliveries": 586,
+    "deliveryRate": 0.04518003491732815,
+    "errors": 0,
+    "frozen": 0.009375,
+    "random": {
+     "afterFirstReward": 0.8734959999999999,
+     "deliveries": 118,
+     "deliveryRate": 0.014379782960743862,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x3": {
+    "afterFirstReward": 0.194992,
+    "class": "partial",
+    "deliveries": 418,
+    "deliveryRate": 0.013035224631440917,
+    "errors": 0,
+    "frozen": 0.00625,
+    "random": {
+     "afterFirstReward": 0.801592,
+     "deliveries": 60,
+     "deliveryRate": 0.0021033307073068256,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x6": {
+    "afterFirstReward": 0.46756000000000003,
+    "class": "partial",
+    "deliveries": 556,
+    "deliveryRate": 0.029614779468708143,
+    "errors": 0,
+    "frozen": 0.010416666666666666,
+    "random": {
+     "afterFirstReward": 0.860826,
+     "deliveries": 84,
+     "deliveryRate": 0.005598642176340533,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.020318,
+     "deliveries": 1,
+     "deliveryRate": 1.2743723716069835e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x12": {
+    "afterFirstReward": 0.260336,
+    "class": "credit-limited",
+    "deliveries": 148,
+    "deliveryRate": 0.011042213516564665,
+    "errors": 0,
+    "frozen": 0.0046875,
+    "random": {
+     "afterFirstReward": 0.840378,
+     "deliveries": 58,
+     "deliveryRate": 0.007601142802577234,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x3": {
+    "afterFirstReward": 0.068856,
+    "class": "credit-limited",
+    "deliveries": 1,
+    "deliveryRate": 3.782148260211801e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.8185600000000001,
+     "deliveries": 52,
+     "deliveryRate": 0.0019711722923641283,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x6": {
+    "afterFirstReward": 0.57214,
+    "class": "credit-limited",
+    "deliveries": 178,
+    "deliveryRate": 0.009161334714154002,
+    "errors": 0,
+    "frozen": 0.00625,
+    "random": {
+     "afterFirstReward": 0.8506159999999999,
+     "deliveries": 77,
+     "deliveryRate": 0.005556878182849634,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.376564,
+     "deliveries": 7,
+     "deliveryRate": 8.399040134377732e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x12": {
+    "afterFirstReward": 0.56822,
+    "class": "partial",
+    "deliveries": 1563,
+    "deliveryRate": 0.11079772722733228,
+    "errors": 0,
+    "frozen": 0.016145833333333335,
+    "random": {
+     "afterFirstReward": 0.972012,
+     "deliveries": 198,
+     "deliveryRate": 0.025294736844772354,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x3": {
+    "afterFirstReward": 0.37778,
+    "class": "partial",
+    "deliveries": 524,
+    "deliveryRate": 0.016996082226601216,
+    "errors": 0,
+    "frozen": 0.0078125,
+    "random": {
+     "afterFirstReward": 0.9483979999999999,
+     "deliveries": 96,
+     "deliveryRate": 0.0034238518097522174,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x6": {
+    "afterFirstReward": 0.8537359999999999,
+    "class": "credit-limited",
+    "deliveries": 287,
+    "deliveryRate": 0.017592232056857247,
+    "errors": 0,
+    "frozen": 0.005208333333333334,
+    "random": {
+     "afterFirstReward": 0.9194800000000001,
+     "deliveries": 164,
+     "deliveryRate": 0.011301831389631643,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.093208,
+     "deliveries": 4,
+     "deliveryRate": 5.5989082334650107e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x12": {
+    "afterFirstReward": 0.5100800000000001,
+    "class": "credit-limited",
+    "deliveries": 37,
+    "deliveryRate": 0.004050358388713474,
+    "errors": 0,
+    "frozen": 0.0005208333333333333,
+    "random": {
+     "afterFirstReward": 0.89384,
+     "deliveries": 83,
+     "deliveryRate": 0.012101820104618145,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x3": {
+    "afterFirstReward": 0.097786,
+    "class": "credit-limited",
+    "deliveries": 2,
+    "deliveryRate": 8.39278220730172e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.793624,
+     "deliveries": 33,
+     "deliveryRate": 0.0013651940022388614,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x6": {
+    "afterFirstReward": 0.248674,
+    "class": "credit-limited",
+    "deliveries": 3,
+    "deliveryRate": 0.0002508362373073268,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.786642,
+     "deliveries": 51,
+     "deliveryRate": 0.004058143219965758,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.086878,
+     "deliveries": 1,
+     "deliveryRate": 1.474708745022858e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x12": {
+    "afterFirstReward": 0.380128,
+    "class": "partial",
+    "deliveries": 272,
+    "deliveryRate": 0.027947979046402956,
+    "errors": 0,
+    "frozen": 0.0005208333333333333,
+    "random": {
+     "afterFirstReward": 0.8522320000000001,
+     "deliveries": 61,
+     "deliveryRate": 0.009233060481561011,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x3": {
+    "afterFirstReward": 0.097254,
+    "class": "credit-limited",
+    "deliveries": 1,
+    "deliveryRate": 4.342162396873643e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.6742440000000001,
+     "deliveries": 28,
+     "deliveryRate": 0.0012095744904758433,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x6": {
+    "afterFirstReward": 0.22327400000000003,
+    "class": "credit-limited",
+    "deliveries": 3,
+    "deliveryRate": 0.00025313343936701055,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.8945359999999999,
+     "deliveries": 54,
+     "deliveryRate": 0.004484930916522656,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.5775699999999999,
+     "deliveries": 15,
+     "deliveryRate": 0.00019031385302245254,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x12": {
+    "afterFirstReward": 0.584702,
+    "class": "partial",
+    "deliveries": 838,
+    "deliveryRate": 0.05878615246155332,
+    "errors": 0,
+    "frozen": 0.011458333333333333,
+    "random": {
+     "afterFirstReward": 0.949088,
+     "deliveries": 179,
+     "deliveryRate": 0.02413535499204323,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x3": {
+    "afterFirstReward": 0.25679799999999997,
+    "class": "partial",
+    "deliveries": 1261,
+    "deliveryRate": 0.038787603668506324,
+    "errors": 0,
+    "frozen": 0.023958333333333335,
+    "random": {
+     "afterFirstReward": 0.929792,
+     "deliveries": 97,
+     "deliveryRate": 0.003635107014399501,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x6": {
+    "afterFirstReward": 0.28688400000000003,
+    "class": "partial",
+    "deliveries": 933,
+    "deliveryRate": 0.04671992526813218,
+    "errors": 0,
+    "frozen": 0.0140625,
+    "random": {
+     "afterFirstReward": 0.915002,
+     "deliveries": 159,
+     "deliveryRate": 0.011525675192567576,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x1": {
+    "afterFirstReward": 0.0,
+    "class": "no-reward",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.0,
+     "deliveries": 0,
+     "deliveryRate": 0.0,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x12": {
+    "afterFirstReward": 0.40948399999999996,
+    "class": "partial",
+    "deliveries": 599,
+    "deliveryRate": 0.05159774136765558,
+    "errors": 0,
+    "frozen": 0.0036458333333333334,
+    "random": {
+     "afterFirstReward": 0.778478,
+     "deliveries": 61,
+     "deliveryRate": 0.009441024055304162,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x3": {
+    "afterFirstReward": 0.055467999999999996,
+    "class": "credit-limited",
+    "deliveries": 1,
+    "deliveryRate": 4.518752824220515e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.8231360000000001,
+     "deliveries": 48,
+     "deliveryRate": 0.002132987838176831,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x6": {
+    "afterFirstReward": 0.39099399999999995,
+    "class": "partial",
+    "deliveries": 409,
+    "deliveryRate": 0.028764018435567168,
+    "errors": 0,
+    "frozen": 0.0020833333333333333,
+    "random": {
+     "afterFirstReward": 0.813978,
+     "deliveries": 61,
+     "deliveryRate": 0.005179732161471149,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.022024,
+     "deliveries": 1,
+     "deliveryRate": 1.527417137620284e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x12": {
+    "afterFirstReward": 0.36425399999999997,
+    "class": "credit-limited",
+    "deliveries": 110,
+    "deliveryRate": 0.010315214513689008,
+    "errors": 0,
+    "frozen": 0.0015625,
+    "random": {
+     "afterFirstReward": 0.8541719999999999,
+     "deliveries": 54,
+     "deliveryRate": 0.008588236431768686,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x3": {
+    "afterFirstReward": 0.270266,
+    "class": "credit-limited",
+    "deliveries": 23,
+    "deliveryRate": 0.0010493561748434084,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.5670040000000001,
+     "deliveries": 29,
+     "deliveryRate": 0.001338071103280772,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x6": {
+    "afterFirstReward": 0.26817599999999997,
+    "class": "credit-limited",
+    "deliveries": 9,
+    "deliveryRate": 0.0007461339076396686,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.7983979999999999,
+     "deliveries": 48,
+     "deliveryRate": 0.0041976676840210095,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   }
+  },
+  "trace-one-step@0.032": {
+   "d1-g1|x1": {
+    "afterFirstReward": 0.756858,
+    "class": "learns",
+    "deliveries": 23614,
+    "deliveryRate": 0.1882870705815361,
+    "errors": 0,
+    "frozen": 0.4171875,
+    "random": {
+     "afterFirstReward": 0.9274560000000001,
+     "deliveries": 101,
+     "deliveryRate": 0.000807016881725797,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g1|x12": {
+    "afterFirstReward": 0.7784679999999999,
+    "class": "partial",
+    "deliveries": 8980,
+    "deliveryRate": 0.4183388957847322,
+    "errors": 0,
+    "frozen": 0.21510416666666665,
+    "random": {
+     "afterFirstReward": 0.957672,
+     "deliveries": 373,
+     "deliveryRate": 0.02993981614839991,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g1|x3": {
+    "afterFirstReward": 0.92563,
+    "class": "learns",
+    "deliveries": 22593,
+    "deliveryRate": 0.3898942856241669,
+    "errors": 0,
+    "frozen": 0.4020833333333333,
+    "random": {
+     "afterFirstReward": 0.97879,
+     "deliveries": 432,
+     "deliveryRate": 0.010039308899936601,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g1|x6": {
+    "afterFirstReward": 0.727746,
+    "class": "partial",
+    "deliveries": 11130,
+    "deliveryRate": 0.3098560734357068,
+    "errors": 0,
+    "frozen": 0.23177083333333334,
+    "random": {
+     "afterFirstReward": 0.984136,
+     "deliveries": 400,
+     "deliveryRate": 0.017532857055543402,
+     "errors": 0,
+     "frozen": 0.0015625,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x1": {
+    "afterFirstReward": 0.247442,
+    "class": "credit-limited",
+    "deliveries": 5,
+    "deliveryRate": 4.993111608397374e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.420068,
+     "deliveries": 12,
+     "deliveryRate": 0.00011962418970508628,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x12": {
+    "afterFirstReward": 0.398606,
+    "class": "partial",
+    "deliveries": 1319,
+    "deliveryRate": 0.0780333706823856,
+    "errors": 0,
+    "frozen": 0.028125,
+    "random": {
+     "afterFirstReward": 0.942454,
+     "deliveries": 150,
+     "deliveryRate": 0.014296422756545288,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x3": {
+    "afterFirstReward": 0.46532999999999997,
+    "class": "partial",
+    "deliveries": 830,
+    "deliveryRate": 0.02163644690657601,
+    "errors": 0,
+    "frozen": 0.04010416666666667,
+    "random": {
+     "afterFirstReward": 0.9567159999999999,
+     "deliveries": 153,
+     "deliveryRate": 0.004372819363009955,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-g2|x6": {
+    "afterFirstReward": 0.518374,
+    "class": "partial",
+    "deliveries": 1757,
+    "deliveryRate": 0.077757804780267,
+    "errors": 0,
+    "frozen": 0.04947916666666667,
+    "random": {
+     "afterFirstReward": 0.8975099999999999,
+     "deliveries": 141,
+     "deliveryRate": 0.007498035583366325,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x1": {
+    "afterFirstReward": 0.093576,
+    "class": "credit-limited",
+    "deliveries": 1,
+    "deliveryRate": 1.0811979673478214e-05,
+    "errors": 0,
+    "frozen": 0.0005208333333333333,
+    "random": {
+     "afterFirstReward": 0.46848799999999996,
+     "deliveries": 16,
+     "deliveryRate": 0.000170314236056241,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x12": {
+    "afterFirstReward": 0.41856799999999994,
+    "class": "partial",
+    "deliveries": 1276,
+    "deliveryRate": 0.08357892601175924,
+    "errors": 0,
+    "frozen": 0.0234375,
+    "random": {
+     "afterFirstReward": 0.9103999999999999,
+     "deliveries": 121,
+     "deliveryRate": 0.012372675981720992,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x3": {
+    "afterFirstReward": 0.44690599999999997,
+    "class": "partial",
+    "deliveries": 1563,
+    "deliveryRate": 0.04115283236714175,
+    "errors": 0,
+    "frozen": 0.0546875,
+    "random": {
+     "afterFirstReward": 0.852646,
+     "deliveries": 116,
+     "deliveryRate": 0.0035620280973128462,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d1-gopen|x6": {
+    "afterFirstReward": 0.39783,
+    "class": "partial",
+    "deliveries": 931,
+    "deliveryRate": 0.04337230064146498,
+    "errors": 0,
+    "frozen": 0.01979166666666667,
+    "random": {
+     "afterFirstReward": 0.938804,
+     "deliveries": 141,
+     "deliveryRate": 0.008044668242016278,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.337308,
+     "deliveries": 13,
+     "deliveryRate": 0.00012995801379538156,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x12": {
+    "afterFirstReward": 0.555704,
+    "class": "partial",
+    "deliveries": 2687,
+    "deliveryRate": 0.1652304685556228,
+    "errors": 0,
+    "frozen": 0.06145833333333334,
+    "random": {
+     "afterFirstReward": 0.9671879999999999,
+     "deliveries": 262,
+     "deliveryRate": 0.027326130238228254,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x3": {
+    "afterFirstReward": 0.42104400000000003,
+    "class": "credit-limited",
+    "deliveries": 87,
+    "deliveryRate": 0.002518444197530787,
+    "errors": 0,
+    "frozen": 0.008333333333333333,
+    "random": {
+     "afterFirstReward": 0.966104,
+     "deliveries": 187,
+     "deliveryRate": 0.005509850214773104,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g1|x6": {
+    "afterFirstReward": 0.29161200000000004,
+    "class": "partial",
+    "deliveries": 1741,
+    "deliveryRate": 0.06072610730323495,
+    "errors": 0,
+    "frozen": 0.036458333333333336,
+    "random": {
+     "afterFirstReward": 0.96165,
+     "deliveries": 225,
+     "deliveryRate": 0.012679279927076606,
+     "errors": 0,
+     "frozen": 0.0005208333333333333,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.34616,
+     "deliveries": 8,
+     "deliveryRate": 9.59132028422582e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x12": {
+    "afterFirstReward": 0.385858,
+    "class": "partial",
+    "deliveries": 1000,
+    "deliveryRate": 0.07617710938375669,
+    "errors": 0,
+    "frozen": 0.015104166666666669,
+    "random": {
+     "afterFirstReward": 0.8734959999999999,
+     "deliveries": 118,
+     "deliveryRate": 0.014379782960743862,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x3": {
+    "afterFirstReward": 0.21644999999999998,
+    "class": "partial",
+    "deliveries": 573,
+    "deliveryRate": 0.017586983494033447,
+    "errors": 0,
+    "frozen": 0.013541666666666665,
+    "random": {
+     "afterFirstReward": 0.801592,
+     "deliveries": 60,
+     "deliveryRate": 0.0021033307073068256,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-g2|x6": {
+    "afterFirstReward": 0.48377800000000004,
+    "class": "partial",
+    "deliveries": 1011,
+    "deliveryRate": 0.05492939040857696,
+    "errors": 0,
+    "frozen": 0.021354166666666667,
+    "random": {
+     "afterFirstReward": 0.860826,
+     "deliveries": 84,
+     "deliveryRate": 0.005598642176340533,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x1": {
+    "afterFirstReward": 0.09870999999999999,
+    "class": "credit-limited",
+    "deliveries": 1,
+    "deliveryRate": 1.3379716350013379e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.020318,
+     "deliveries": 1,
+     "deliveryRate": 1.2743723716069835e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x12": {
+    "afterFirstReward": 0.26178,
+    "class": "credit-limited",
+    "deliveries": 174,
+    "deliveryRate": 0.013659137517749673,
+    "errors": 0,
+    "frozen": 0.0078125,
+    "random": {
+     "afterFirstReward": 0.840378,
+     "deliveries": 58,
+     "deliveryRate": 0.007601142802577234,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x3": {
+    "afterFirstReward": 0.189026,
+    "class": "credit-limited",
+    "deliveries": 128,
+    "deliveryRate": 0.004434049646631742,
+    "errors": 0,
+    "frozen": 0.008854166666666666,
+    "random": {
+     "afterFirstReward": 0.8185600000000001,
+     "deliveries": 52,
+     "deliveryRate": 0.0019711722923641283,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d2-gopen|x6": {
+    "afterFirstReward": 0.411506,
+    "class": "partial",
+    "deliveries": 258,
+    "deliveryRate": 0.015883542777135388,
+    "errors": 0,
+    "frozen": 0.010416666666666668,
+    "random": {
+     "afterFirstReward": 0.8506159999999999,
+     "deliveries": 77,
+     "deliveryRate": 0.005556878182849634,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.376564,
+     "deliveries": 7,
+     "deliveryRate": 8.399040134377732e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x12": {
+    "afterFirstReward": 0.372532,
+    "class": "partial",
+    "deliveries": 1111,
+    "deliveryRate": 0.0688236372461545,
+    "errors": 0,
+    "frozen": 0.015625,
+    "random": {
+     "afterFirstReward": 0.972012,
+     "deliveries": 198,
+     "deliveryRate": 0.025294736844772354,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x3": {
+    "afterFirstReward": 0.14813,
+    "class": "credit-limited",
+    "deliveries": 120,
+    "deliveryRate": 0.004150783613716189,
+    "errors": 0,
+    "frozen": 0.005208333333333334,
+    "random": {
+     "afterFirstReward": 0.9483979999999999,
+     "deliveries": 96,
+     "deliveryRate": 0.0034238518097522174,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g1|x6": {
+    "afterFirstReward": 0.394336,
+    "class": "partial",
+    "deliveries": 1363,
+    "deliveryRate": 0.059225704308352126,
+    "errors": 0,
+    "frozen": 0.0171875,
+    "random": {
+     "afterFirstReward": 0.9194800000000001,
+     "deliveries": 164,
+     "deliveryRate": 0.011301831389631643,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.093208,
+     "deliveries": 4,
+     "deliveryRate": 5.5989082334650107e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x12": {
+    "afterFirstReward": 0.184044,
+    "class": "credit-limited",
+    "deliveries": 40,
+    "deliveryRate": 0.005439374453309434,
+    "errors": 0,
+    "frozen": 0.0015625,
+    "random": {
+     "afterFirstReward": 0.89384,
+     "deliveries": 83,
+     "deliveryRate": 0.012101820104618145,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x3": {
+    "afterFirstReward": 0.103182,
+    "class": "credit-limited",
+    "deliveries": 2,
+    "deliveryRate": 8.366532888471545e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.793624,
+     "deliveries": 33,
+     "deliveryRate": 0.0013651940022388614,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-g2|x6": {
+    "afterFirstReward": 0.31322,
+    "class": "credit-limited",
+    "deliveries": 42,
+    "deliveryRate": 0.003190216811672149,
+    "errors": 0,
+    "frozen": 0.0020833333333333333,
+    "random": {
+     "afterFirstReward": 0.786642,
+     "deliveries": 51,
+     "deliveryRate": 0.004058143219965758,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.086878,
+     "deliveries": 1,
+     "deliveryRate": 1.474708745022858e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x12": {
+    "afterFirstReward": 0.077264,
+    "class": "partial",
+    "deliveries": 397,
+    "deliveryRate": 0.04014155712841254,
+    "errors": 0,
+    "frozen": 0.006770833333333333,
+    "random": {
+     "afterFirstReward": 0.8522320000000001,
+     "deliveries": 61,
+     "deliveryRate": 0.009233060481561011,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x3": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.6742440000000001,
+     "deliveries": 28,
+     "deliveryRate": 0.0012095744904758433,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "d3-gopen|x6": {
+    "afterFirstReward": 0.125756,
+    "class": "credit-limited",
+    "deliveries": 11,
+    "deliveryRate": 0.0007814320235869024,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.8945359999999999,
+     "deliveries": 54,
+     "deliveryRate": 0.004484930916522656,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x1": {
+    "afterFirstReward": 0.0,
+    "class": "credit-limited",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.5775699999999999,
+     "deliveries": 15,
+     "deliveryRate": 0.00019031385302245254,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x12": {
+    "afterFirstReward": 0.388486,
+    "class": "partial",
+    "deliveries": 1158,
+    "deliveryRate": 0.07038335560303312,
+    "errors": 0,
+    "frozen": 0.021354166666666667,
+    "random": {
+     "afterFirstReward": 0.949088,
+     "deliveries": 179,
+     "deliveryRate": 0.02413535499204323,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x3": {
+    "afterFirstReward": 0.098464,
+    "class": "credit-limited",
+    "deliveries": 3,
+    "deliveryRate": 0.00010856886847427601,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.929792,
+     "deliveries": 97,
+     "deliveryRate": 0.003635107014399501,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g1|x6": {
+    "afterFirstReward": 0.298916,
+    "class": "credit-limited",
+    "deliveries": 10,
+    "deliveryRate": 0.000808933232568952,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.915002,
+     "deliveries": 159,
+     "deliveryRate": 0.011525675192567576,
+     "errors": 0,
+     "frozen": 0.0010416666666666667,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x1": {
+    "afterFirstReward": 0.0,
+    "class": "no-reward",
+    "deliveries": 0,
+    "deliveryRate": 0.0,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.0,
+     "deliveries": 0,
+     "deliveryRate": 0.0,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x12": {
+    "afterFirstReward": 0.263398,
+    "class": "partial",
+    "deliveries": 240,
+    "deliveryRate": 0.028405639178748422,
+    "errors": 0,
+    "frozen": 0.0010416666666666667,
+    "random": {
+     "afterFirstReward": 0.778478,
+     "deliveries": 61,
+     "deliveryRate": 0.009441024055304162,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x3": {
+    "afterFirstReward": 0.094912,
+    "class": "credit-limited",
+    "deliveries": 1,
+    "deliveryRate": 4.5207956600361664e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.8231360000000001,
+     "deliveries": 48,
+     "deliveryRate": 0.002132987838176831,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-g2|x6": {
+    "afterFirstReward": 0.05223799999999999,
+    "class": "credit-limited",
+    "deliveries": 1,
+    "deliveryRate": 9.407337723424271e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.813978,
+     "deliveries": 61,
+     "deliveryRate": 0.005179732161471149,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x1": {
+    "afterFirstReward": 0.097578,
+    "class": "credit-limited",
+    "deliveries": 1,
+    "deliveryRate": 1.4990256333383302e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.022024,
+     "deliveries": 1,
+     "deliveryRate": 1.527417137620284e-05,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x12": {
+    "afterFirstReward": 0.280786,
+    "class": "partial",
+    "deliveries": 234,
+    "deliveryRate": 0.026780449572043542,
+    "errors": 0,
+    "frozen": 0.0036458333333333334,
+    "random": {
+     "afterFirstReward": 0.8541719999999999,
+     "deliveries": 54,
+     "deliveryRate": 0.008588236431768686,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x3": {
+    "afterFirstReward": 0.099498,
+    "class": "credit-limited",
+    "deliveries": 1,
+    "deliveryRate": 4.800768122899664e-05,
+    "errors": 0,
+    "frozen": 0.0,
+    "random": {
+     "afterFirstReward": 0.5670040000000001,
+     "deliveries": 29,
+     "deliveryRate": 0.001338071103280772,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   },
+   "dopen-gopen|x6": {
+    "afterFirstReward": 0.097996,
+    "class": "partial",
+    "deliveries": 231,
+    "deliveryRate": 0.017381489841986456,
+    "errors": 0,
+    "frozen": 0.005208333333333334,
+    "random": {
+     "afterFirstReward": 0.7983979999999999,
+     "deliveries": 48,
+     "deliveryRate": 0.0041976676840210095,
+     "errors": 0,
+     "frozen": 0.0,
+     "seeds": 10
+    },
+    "seeds": 10
+   }
+  }
+ },
+ "variant": "trace-one-step"
+}

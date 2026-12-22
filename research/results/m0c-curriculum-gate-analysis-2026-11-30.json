@@ -1,0 +1,321 @@
+{
+  "experiment": "brain-world/m0c-curriculum-gate",
+  "commit": "732e2d0",
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110
+  ],
+  "budget": 100000,
+  "schedule": {
+    "variant": "trace-one-step",
+    "stretch": 1,
+    "stages": [
+      {
+        "cell": "d1-g1",
+        "share": 0.5
+      },
+      {
+        "cell": "dopen-gopen",
+        "share": 0.5
+      }
+    ]
+  },
+  "selected": {
+    "brain-absolute": 0.032,
+    "brain-relative": 0.016,
+    "brain-blind": 0.032,
+    "q-absolute": 0.2,
+    "q-relative": 0.025,
+    "ac-absolute": 0.001,
+    "ac-relative": 0.001,
+    "random": null,
+    "heuristic": null
+  },
+  "flatCurve": {
+    "brain-absolute": false,
+    "brain-relative": false,
+    "brain-blind": false,
+    "q-absolute": false,
+    "q-relative": false,
+    "ac-absolute": false,
+    "ac-relative": false
+  },
+  "arms": {
+    "brain-absolute": {
+      "train": 0.06197916666666666,
+      "dev": 0.025,
+      "heldout": 0.01953125,
+      "trainToHeldoutDrop": 0.04244791666666666,
+      "x3": {
+        "dev": 0.090625,
+        "scattered": 0.06614583333333333,
+        "barrier": 0.08072916666666666
+      },
+      "scattered": {
+        "success": 0.016666666666666666,
+        "minusCeiling": -0.4833333333333333,
+        "ci": [
+          -0.4942708333333333,
+          -0.4708333333333333
+        ]
+      },
+      "barrier": {
+        "success": 0.022395833333333334,
+        "minusCeiling": -0.4776041666666667,
+        "ci": [
+          -0.4880208333333333,
+          -0.4671875
+        ]
+      }
+    },
+    "brain-relative": {
+      "train": 0.20104166666666665,
+      "dev": 0.09583333333333334,
+      "heldout": 0.065625,
+      "trainToHeldoutDrop": 0.13541666666666663,
+      "x3": {
+        "dev": 0.23489583333333336,
+        "scattered": 0.13020833333333331,
+        "barrier": 0.21458333333333335
+      },
+      "scattered": {
+        "success": 0.03802083333333334,
+        "minusCeiling": -0.4619791666666667,
+        "ci": [
+          -0.4770833333333333,
+          -0.4463541666666667
+        ]
+      },
+      "barrier": {
+        "success": 0.09322916666666667,
+        "minusCeiling": -0.4067708333333333,
+        "ci": [
+          -0.4338541666666667,
+          -0.38229166666666664
+        ]
+      }
+    },
+    "brain-blind": {
+      "train": 0.006770833333333334,
+      "dev": 0.0020833333333333333,
+      "heldout": 0.00078125,
+      "trainToHeldoutDrop": 0.005989583333333335,
+      "x3": {
+        "dev": 0.005729166666666666,
+        "scattered": 0.003125,
+        "barrier": 0.0010416666666666667
+      },
+      "scattered": {
+        "success": 0.0005208333333333333,
+        "minusCeiling": -0.4994791666666667,
+        "ci": [
+          -0.5,
+          -0.4984375
+        ]
+      },
+      "barrier": {
+        "success": 0.0010416666666666667,
+        "minusCeiling": -0.4989583333333333,
+        "ci": [
+          -0.5,
+          -0.4973958333333333
+        ]
+      }
+    },
+    "q-absolute": {
+      "train": 0.4828125,
+      "dev": 0.028645833333333332,
+      "heldout": 0.0049479166666666664,
+      "trainToHeldoutDrop": 0.4778645833333333,
+      "x3": {
+        "dev": 0.09895833333333334,
+        "scattered": 0.0265625,
+        "barrier": 0.016145833333333335
+      },
+      "scattered": {
+        "success": 0.009375,
+        "minusCeiling": -0.490625,
+        "ci": [
+          -0.4984375,
+          -0.4807291666666667
+        ]
+      },
+      "barrier": {
+        "success": 0.0005208333333333333,
+        "minusCeiling": -0.4994791666666667,
+        "ci": [
+          -0.5,
+          -0.4984375
+        ]
+      }
+    },
+    "q-relative": {
+      "train": 0.9041666666666666,
+      "dev": 0.4385416666666667,
+      "heldout": 0.121875,
+      "trainToHeldoutDrop": 0.7822916666666666,
+      "x3": {
+        "dev": 0.7239583333333333,
+        "scattered": 0.38958333333333334,
+        "barrier": 0.21354166666666666
+      },
+      "scattered": {
+        "success": 0.15208333333333332,
+        "minusCeiling": -0.34791666666666665,
+        "ci": [
+          -0.378125,
+          -0.3171875
+        ]
+      },
+      "barrier": {
+        "success": 0.09166666666666666,
+        "minusCeiling": -0.4083333333333333,
+        "ci": [
+          -0.4286458333333333,
+          -0.3859375
+        ]
+      }
+    },
+    "ac-absolute": {
+      "train": 0.3296875,
+      "dev": 0.0734375,
+      "heldout": 0.05364583333333334,
+      "trainToHeldoutDrop": 0.2760416666666667,
+      "x3": {
+        "dev": 0.16666666666666669,
+        "scattered": 0.11875,
+        "barrier": 0.125
+      },
+      "scattered": {
+        "success": 0.04114583333333333,
+        "minusCeiling": -0.4588541666666667,
+        "ci": [
+          -0.4723958333333333,
+          -0.4421875
+        ]
+      },
+      "barrier": {
+        "success": 0.06614583333333333,
+        "minusCeiling": -0.4338541666666667,
+        "ci": [
+          -0.4484375,
+          -0.4192708333333333
+        ]
+      }
+    },
+    "ac-relative": {
+      "train": 0.4989583333333333,
+      "dev": 0.18177083333333333,
+      "heldout": 0.11015625,
+      "trainToHeldoutDrop": 0.38880208333333327,
+      "x3": {
+        "dev": 0.2776041666666667,
+        "scattered": 0.1578125,
+        "barrier": 0.21979166666666666
+      },
+      "scattered": {
+        "success": 0.08333333333333334,
+        "minusCeiling": -0.4166666666666667,
+        "ci": [
+          -0.4432291666666667,
+          -0.38958333333333334
+        ]
+      },
+      "barrier": {
+        "success": 0.13697916666666668,
+        "minusCeiling": -0.36302083333333335,
+        "ci": [
+          -0.39010416666666664,
+          -0.33697916666666666
+        ]
+      }
+    },
+    "random": {
+      "train": 0.0,
+      "dev": 0.0,
+      "heldout": 0.0,
+      "trainToHeldoutDrop": 0.0,
+      "x3": {
+        "dev": 0.0005208333333333333,
+        "scattered": 0.0015625,
+        "barrier": 0.0010416666666666667
+      },
+      "scattered": {
+        "success": 0.0,
+        "minusCeiling": -0.5,
+        "ci": [
+          -0.5,
+          -0.5
+        ]
+      },
+      "barrier": {
+        "success": 0.0,
+        "minusCeiling": -0.5,
+        "ci": [
+          -0.5,
+          -0.5
+        ]
+      }
+    },
+    "heuristic": {
+      "train": 1.0,
+      "dev": 1.0,
+      "heldout": 0.89375,
+      "trainToHeldoutDrop": 0.10624999999999996,
+      "x3": {
+        "dev": 1.0,
+        "scattered": 1.0,
+        "barrier": 1.0
+      },
+      "scattered": {
+        "success": 0.9166666666666666,
+        "minusCeiling": 0.4166666666666667,
+        "ci": [
+          0.3958333333333333,
+          0.4395833333333333
+        ]
+      },
+      "barrier": {
+        "success": 0.8708333333333333,
+        "minusCeiling": 0.3708333333333333,
+        "ci": [
+          0.35,
+          0.39166666666666666
+        ]
+      }
+    }
+  },
+  "gate": {
+    "candidate": "brain-relative",
+    "candidateParam": 0.016,
+    "train": 0.20104166666666665,
+    "devMinusBlind": 0.09375,
+    "ci": [
+      0.06666666666666667,
+      0.11770833333333333
+    ],
+    "decision": "FAIL"
+  },
+  "branch": "D2",
+  "controlsReachingLearn": [
+    "q-absolute",
+    "q-relative",
+    "ac-absolute",
+    "ac-relative"
+  ],
+  "wp3": {
+    "candidate": "brain-relative",
+    "candidateParam": 0.016,
+    "strongestControl": "q-relative",
+    "controlParam": 0.025,
+    "runWp3": false
+  }
+}
