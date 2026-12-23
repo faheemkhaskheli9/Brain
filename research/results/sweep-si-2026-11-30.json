@@ -1,0 +1,2005 @@
+{
+ "schema": "brain-result/1",
+ "experiment": "brain-world/sweep",
+ "commit": "c1d383b",
+ "created": "2026-11-30T17:06:30Z",
+ "command": "node game/world/sweep.mjs 1 2 3 4 5 6 7 8 9 10 --arms copy,copy+si,copy15,copy15+si --jobs 4 --out /tmp/sweep-si.json",
+ "environment": {
+  "runtime": "node v22.23.5",
+  "world": "brain.js save v5"
+ },
+ "config": {
+  "arms": {
+   "copy": {
+    "replay": 0.3,
+    "sleepEvery": 0,
+    "copy": true
+   },
+   "copy+si": {
+    "replay": 0.3,
+    "sleepEvery": 0,
+    "si": 0.0001,
+    "copy": true
+   },
+   "copy15": {
+    "replay": 0.15,
+    "sleepEvery": 0,
+    "copy": true
+   },
+   "copy15+si": {
+    "replay": 0.15,
+    "sleepEvery": 0,
+    "si": 0.0001,
+    "copy": true
+   }
+  },
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "gains": {
+   "gamma": 0.96,
+   "lambda": 0.85,
+   "lrV": 0.05,
+   "lrP": 0.05,
+   "stepCost": 0.005,
+   "wrongCost": 0.6,
+   "hidden": 1000,
+   "maxSteps": 150,
+   "replay": 0.3,
+   "gate": 0.5,
+   "memory": 0.9,
+   "memCap": 2048,
+   "sleepEvery": 0,
+   "sleepSize": 200,
+   "sleepActor": false,
+   "sleepSampler": "uniform",
+   "sleepPriorityAlpha": 0.6,
+   "sleepUniformMix": 0.2,
+   "sleepImportanceBeta": 1,
+   "stepNorm": "legacy",
+   "kwta": 0,
+   "timeoutBootstrap": 0,
+   "orient": 0,
+   "performGreedy": [
+    "walk",
+    "write",
+    "copy",
+    "newletters"
+   ],
+   "si": 0,
+   "slots": 8,
+   "vigilance": 0.35,
+   "minUses": 20,
+   "joints": false,
+   "torque": 6,
+   "damping": 3,
+   "cpg": false,
+   "cpgRate": 2.356194490192345,
+   "cpgDecay": 0.5,
+   "surprise": 0,
+   "surpriseMin": 100,
+   "toneNoise": 0,
+   "retina": "rays",
+   "hebb": 0,
+   "hebbShare": 0.5,
+   "hebbDelta": 0.4,
+   "hebbOnline": false
+  },
+  "keep": {
+   "grasp": 0.7,
+   "listen": 0.5,
+   "read": 0.4,
+   "write": 0.5
+  }
+ },
+ "budgets": {
+  "episodes_per_stage": 20000,
+  "scored_episodes": 4000
+ },
+ "metrics": {
+  "total": "lower",
+  "episodes.walk": "lower",
+  "episodes.grasp": "lower",
+  "episodes.listen": "lower",
+  "episodes.read": "lower",
+  "episodes.write": "lower",
+  "kept.grasp": "higher",
+  "kept.listen": "higher",
+  "kept.read": "higher",
+  "kept.write": "higher"
+ },
+ "baseline": "copy",
+ "runs": [
+  {
+   "arm": "copy",
+   "seed": 1,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 92.074,
+   "scores": {
+    "episodes": {
+     "walk": 99,
+     "grasp": 437,
+     "listen": 1561,
+     "read": 1883,
+     "write": 10703
+    },
+    "total": 14683,
+    "kept": {
+     "grasp": 0.872,
+     "listen": 0.635,
+     "read": 0.557,
+     "write": 0.673
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.91,
+     "listen": 0.72,
+     "read": 0.52,
+     "write": 1
+    },
+    "active": 72.8,
+    "copy": {
+     "learned": true,
+     "episodes": 4557,
+     "before": {
+      "walk": 1,
+      "grasp": 0.87,
+      "listen": 0.67,
+      "read": 0.61,
+      "write": 1
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.84,
+      "listen": 0.67,
+      "read": 0.71,
+      "write": 1,
+      "copy": 1
+     },
+     "slot": 5,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 6
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy",
+   "seed": 2,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 95.612,
+   "scores": {
+    "episodes": {
+     "walk": 125,
+     "grasp": 423,
+     "listen": 2217,
+     "read": 1697,
+     "write": 12300
+    },
+    "total": 16762,
+    "kept": {
+     "grasp": 0.857,
+     "listen": 0.766,
+     "read": 0.787,
+     "write": 0.698
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.87,
+     "listen": 0.71,
+     "read": 0.83,
+     "write": 1
+    },
+    "active": 68.6,
+    "copy": {
+     "learned": true,
+     "episodes": 3160,
+     "before": {
+      "walk": 1,
+      "grasp": 0.87,
+      "listen": 0.81,
+      "read": 0.83,
+      "write": 1
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.91,
+      "listen": 0.76,
+      "read": 0.8,
+      "write": 1,
+      "copy": 1
+     },
+     "slot": 5,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 6
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy",
+   "seed": 3,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 124.422,
+   "scores": {
+    "episodes": {
+     "walk": 91,
+     "grasp": 533,
+     "listen": 3943,
+     "read": 1746,
+     "write": 7945
+    },
+    "total": 14258,
+    "kept": {
+     "grasp": 0.839,
+     "listen": 0.586,
+     "read": 0.52,
+     "write": 0.691
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.88,
+     "listen": 0.58,
+     "read": 0.51,
+     "write": 1
+    },
+    "active": 80,
+    "copy": {
+     "learned": true,
+     "episodes": 9517,
+     "before": {
+      "walk": 1,
+      "grasp": 0.87,
+      "listen": 0.63,
+      "read": 0.54,
+      "write": 1
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.87,
+      "listen": 0.57,
+      "read": 0.6,
+      "write": 1,
+      "copy": 0.66
+     },
+     "slot": 7,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 8
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy",
+   "seed": 4,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 169.124,
+   "scores": {
+    "episodes": {
+     "walk": 103,
+     "grasp": 277,
+     "listen": 1136,
+     "read": 6703,
+     "write": 10373
+    },
+    "total": 18592,
+    "kept": {
+     "grasp": 0.88,
+     "listen": 0.687,
+     "read": 0.404,
+     "write": 0.699
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.91,
+     "listen": 0.75,
+     "read": 0.37,
+     "write": 1
+    },
+    "active": 85.1,
+    "copy": {
+     "learned": false,
+     "episodes": 20000,
+     "before": {
+      "walk": 1,
+      "grasp": 0.92,
+      "listen": 0.75,
+      "read": 0.41,
+      "write": 1
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.88,
+      "listen": 0.77,
+      "read": 0.41,
+      "write": 1
+     },
+     "slot": 7,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 8
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy",
+   "seed": 6,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 108.936,
+   "scores": {
+    "episodes": {
+     "walk": 95,
+     "grasp": 1118,
+     "listen": 1642,
+     "read": 3182,
+     "write": 6887
+    },
+    "total": 12924,
+    "kept": {
+     "grasp": 0.867,
+     "listen": 0.712,
+     "read": 0.542,
+     "write": 0.619
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.89,
+     "listen": 0.73,
+     "read": 0.56,
+     "write": 0.72
+    },
+    "active": 82,
+    "copy": {
+     "learned": true,
+     "episodes": 8785,
+     "before": {
+      "walk": 1,
+      "grasp": 0.89,
+      "listen": 0.78,
+      "read": 0.51,
+      "write": 0.69
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.91,
+      "listen": 0.77,
+      "read": 0.62,
+      "write": 0.66,
+      "copy": 0.7
+     },
+     "slot": 5,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 6
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy",
+   "seed": 5,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 118.592,
+   "scores": {
+    "episodes": {
+     "walk": 151,
+     "grasp": 398,
+     "listen": 2249,
+     "read": 2012,
+     "write": 12140
+    },
+    "total": 16950,
+    "kept": {
+     "grasp": 0.887,
+     "listen": 0.715,
+     "read": 0.734,
+     "write": 0.608
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.89,
+     "listen": 0.72,
+     "read": 0.75,
+     "write": 0.69
+    },
+    "active": 64.7,
+    "copy": {
+     "learned": true,
+     "episodes": 15715,
+     "before": {
+      "walk": 1,
+      "grasp": 0.87,
+      "listen": 0.74,
+      "read": 0.78,
+      "write": 0.65
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.91,
+      "listen": 0.74,
+      "read": 0.86,
+      "write": 0.67,
+      "copy": 0.7
+     },
+     "slot": 7,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 8
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy",
+   "seed": 7,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 121.647,
+   "scores": {
+    "episodes": {
+     "walk": 106,
+     "grasp": 385,
+     "listen": 2846,
+     "read": 2897,
+     "write": 6258
+    },
+    "total": 12492,
+    "kept": {
+     "grasp": 0.83,
+     "listen": 0.65,
+     "read": 0.592,
+     "write": 0.607
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.91,
+     "listen": 0.67,
+     "read": 0.62,
+     "write": 0.67
+    },
+    "active": 65.6,
+    "copy": {
+     "learned": false,
+     "episodes": 20000,
+     "before": {
+      "walk": 1,
+      "grasp": 0.87,
+      "listen": 0.66,
+      "read": 0.66,
+      "write": 0.69
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.89,
+      "listen": 0.75,
+      "read": 0.66,
+      "write": 0.67
+     },
+     "slot": 7,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 8
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy",
+   "seed": 10,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 99.772,
+   "scores": {
+    "episodes": {
+     "walk": 127,
+     "grasp": 927,
+     "listen": 2377,
+     "read": 2588,
+     "write": 17482
+    },
+    "total": 23501,
+    "kept": {
+     "grasp": 0.873,
+     "listen": 0.776,
+     "read": 0.748,
+     "write": 0.626
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.94,
+     "listen": 0.8,
+     "read": 0.72,
+     "write": 0.67
+    },
+    "active": 68.3,
+    "copy": {
+     "learned": true,
+     "episodes": 5303,
+     "before": {
+      "walk": 1,
+      "grasp": 0.9,
+      "listen": 0.79,
+      "read": 0.68,
+      "write": 0.67
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.9,
+      "listen": 0.79,
+      "read": 0.68,
+      "write": 0.66,
+      "copy": 1
+     },
+     "slot": 6,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 7
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy",
+   "seed": 8,
+   "split": null,
+   "status": "timeout",
+   "reason": "read not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 98,
+     "grasp": 459,
+     "listen": 2596,
+     "read": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy",
+   "seed": 9,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 176.215,
+   "scores": {
+    "episodes": {
+     "walk": 103,
+     "grasp": 1063,
+     "listen": 4480,
+     "read": 6109,
+     "write": 6715
+    },
+    "total": 18470,
+    "kept": {
+     "grasp": 0.894,
+     "listen": 0.771,
+     "read": 0.412,
+     "write": 0.661
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.9,
+     "listen": 0.81,
+     "read": 0.48,
+     "write": 1
+    },
+    "active": 68.1,
+    "copy": {
+     "learned": true,
+     "episodes": 7878,
+     "before": {
+      "walk": 1,
+      "grasp": 0.89,
+      "listen": 0.77,
+      "read": 0.43,
+      "write": 1
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.9,
+      "listen": 0.77,
+      "read": 0.42,
+      "write": 1,
+      "copy": 1
+     },
+     "slot": 5,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 6
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy+si",
+   "seed": 1,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 192.56,
+   "scores": {
+    "episodes": {
+     "walk": 99,
+     "grasp": 606,
+     "listen": 2905,
+     "read": 2879,
+     "write": 9822
+    },
+    "total": 16311,
+    "kept": {
+     "grasp": 0.832,
+     "listen": 0.502,
+     "read": 0.493,
+     "write": 0.659
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.88,
+     "listen": 0.58,
+     "read": 0.5,
+     "write": 1
+    },
+    "active": 67.8,
+    "copy": {
+     "learned": true,
+     "episodes": 5153,
+     "before": {
+      "walk": 1,
+      "grasp": 0.81,
+      "listen": 0.55,
+      "read": 0.51,
+      "write": 1
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.84,
+      "listen": 0.54,
+      "read": 0.53,
+      "write": 1,
+      "copy": 1
+     },
+     "slot": 5,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 6
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy+si",
+   "seed": 2,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 190.403,
+   "scores": {
+    "episodes": {
+     "walk": 125,
+     "grasp": 358,
+     "listen": 4712,
+     "read": 3240,
+     "write": 5914
+    },
+    "total": 14349,
+    "kept": {
+     "grasp": 0.797,
+     "listen": 0.583,
+     "read": 0.496,
+     "write": 0.702
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.86,
+     "listen": 0.59,
+     "read": 0.51,
+     "write": 1
+    },
+    "active": 77.7,
+    "copy": {
+     "learned": true,
+     "episodes": 8632,
+     "before": {
+      "walk": 1,
+      "grasp": 0.79,
+      "listen": 0.57,
+      "read": 0.5,
+      "write": 1
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.81,
+      "listen": 0.57,
+      "read": 0.46,
+      "write": 1,
+      "copy": 1
+     },
+     "slot": 6,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 7
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy+si",
+   "seed": 4,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 165.426,
+   "scores": {
+    "episodes": {
+     "walk": 103,
+     "grasp": 298,
+     "listen": 1499,
+     "read": 2997,
+     "write": 9765
+    },
+    "total": 14662,
+    "kept": {
+     "grasp": 0.806,
+     "listen": 0.546,
+     "read": 0.505,
+     "write": 0.663
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.82,
+     "listen": 0.53,
+     "read": 0.51,
+     "write": 1
+    },
+    "active": 79.4,
+    "copy": {
+     "learned": true,
+     "episodes": 7132,
+     "before": {
+      "walk": 1,
+      "grasp": 0.82,
+      "listen": 0.55,
+      "read": 0.55,
+      "write": 1
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.86,
+      "listen": 0.54,
+      "read": 0.5,
+      "write": 1,
+      "copy": 1
+     },
+     "slot": 7,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 8
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy+si",
+   "seed": 3,
+   "split": null,
+   "status": "timeout",
+   "reason": "listen not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 91,
+     "grasp": 486,
+     "listen": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy+si",
+   "seed": 5,
+   "split": null,
+   "status": "timeout",
+   "reason": "read not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 151,
+     "grasp": 569,
+     "listen": 7957,
+     "read": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy+si",
+   "seed": 6,
+   "split": null,
+   "status": "timeout",
+   "reason": "listen not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 95,
+     "grasp": 714,
+     "listen": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy+si",
+   "seed": 7,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 349.806,
+   "scores": {
+    "episodes": {
+     "walk": 106,
+     "grasp": 244,
+     "listen": 11893,
+     "read": 4003,
+     "write": 9085
+    },
+    "total": 25331,
+    "kept": {
+     "grasp": 0.847,
+     "listen": 0.515,
+     "read": 0.512,
+     "write": 0.605
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.81,
+     "listen": 0.45,
+     "read": 0.47,
+     "write": 0.59
+    },
+    "active": 56.8,
+    "copy": {
+     "learned": true,
+     "episodes": 19706,
+     "before": {
+      "walk": 1,
+      "grasp": 0.85,
+      "listen": 0.54,
+      "read": 0.48,
+      "write": 0.62
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.86,
+      "listen": 0.52,
+      "read": 0.51,
+      "write": 0.69,
+      "copy": 0.65
+     },
+     "slot": 7,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 8
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy+si",
+   "seed": 8,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 318.073,
+   "scores": {
+    "episodes": {
+     "walk": 98,
+     "grasp": 517,
+     "listen": 13038,
+     "read": 5619,
+     "write": 4390
+    },
+    "total": 23662,
+    "kept": {
+     "grasp": 0.835,
+     "listen": 0.527,
+     "read": 0.349,
+     "write": 0.71
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.74,
+     "listen": 0.61,
+     "read": 0.3,
+     "write": 1
+    },
+    "active": 70.4,
+    "copy": {
+     "learned": true,
+     "episodes": 12794,
+     "before": {
+      "walk": 1,
+      "grasp": 0.85,
+      "listen": 0.52,
+      "read": 0.33,
+      "write": 1
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.82,
+      "listen": 0.55,
+      "read": 0.29,
+      "write": 1,
+      "copy": 0.63
+     },
+     "slot": 6,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 7
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy+si",
+   "seed": 10,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 161.914,
+   "scores": {
+    "episodes": {
+     "walk": 127,
+     "grasp": 323,
+     "listen": 2611,
+     "read": 2231,
+     "write": 6543
+    },
+    "total": 11835,
+    "kept": {
+     "grasp": 0.768,
+     "listen": 0.533,
+     "read": 0.61,
+     "write": 0.716
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.82,
+     "listen": 0.53,
+     "read": 0.63,
+     "write": 1
+    },
+    "active": 65.1,
+    "copy": {
+     "learned": true,
+     "episodes": 14612,
+     "before": {
+      "walk": 1,
+      "grasp": 0.84,
+      "listen": 0.53,
+      "read": 0.57,
+      "write": 1
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.81,
+      "listen": 0.57,
+      "read": 0.6,
+      "write": 1,
+      "copy": 0.67
+     },
+     "slot": 7,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 8
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy15",
+   "seed": 1,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 115.331,
+   "scores": {
+    "episodes": {
+     "walk": 99,
+     "grasp": 437,
+     "listen": 2095,
+     "read": 3370,
+     "write": 11888
+    },
+    "total": 17889,
+    "kept": {
+     "grasp": 0.803,
+     "listen": 0.644,
+     "read": 0.402,
+     "write": 0.588
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.81,
+     "listen": 0.64,
+     "read": 0.45,
+     "write": 0.68
+    },
+    "active": 76.1,
+    "copy": {
+     "learned": true,
+     "episodes": 14235,
+     "before": {
+      "walk": 1,
+      "grasp": 0.8,
+      "listen": 0.69,
+      "read": 0.47,
+      "write": 0.64
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.81,
+      "listen": 0.69,
+      "read": 0.44,
+      "write": 0.63,
+      "copy": 0.67
+     },
+     "slot": 7,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 8
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy+si",
+   "seed": 9,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 233.19,
+   "scores": {
+    "episodes": {
+     "walk": 103,
+     "grasp": 535,
+     "listen": 3636,
+     "read": 9221,
+     "write": 6141
+    },
+    "total": 19636,
+    "kept": {
+     "grasp": 0.829,
+     "listen": 0.644,
+     "read": 0.4,
+     "write": 0.632
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.78,
+     "listen": 0.66,
+     "read": 0.41,
+     "write": 1
+    },
+    "active": 77.5,
+    "copy": {
+     "learned": true,
+     "episodes": 8961,
+     "before": {
+      "walk": 1,
+      "grasp": 0.86,
+      "listen": 0.66,
+      "read": 0.41,
+      "write": 1
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.84,
+      "listen": 0.65,
+      "read": 0.43,
+      "write": 1,
+      "copy": 1
+     },
+     "slot": 5,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 6
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy15",
+   "seed": 2,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 76.747,
+   "scores": {
+    "episodes": {
+     "walk": 125,
+     "grasp": 423,
+     "listen": 2185,
+     "read": 1402,
+     "write": 3502
+    },
+    "total": 7637,
+    "kept": {
+     "grasp": 0.826,
+     "listen": 0.656,
+     "read": 0.679,
+     "write": 0.702
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.84,
+     "listen": 0.66,
+     "read": 0.72,
+     "write": 1
+    },
+    "active": 68.4,
+    "copy": {
+     "learned": true,
+     "episodes": 8174,
+     "before": {
+      "walk": 1,
+      "grasp": 0.85,
+      "listen": 0.69,
+      "read": 0.78,
+      "write": 1
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.81,
+      "listen": 0.62,
+      "read": 0.71,
+      "write": 1,
+      "copy": 0.65
+     },
+     "slot": 6,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 7
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy15",
+   "seed": 3,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 112.558,
+   "scores": {
+    "episodes": {
+     "walk": 91,
+     "grasp": 533,
+     "listen": 4428,
+     "read": 2313,
+     "write": 4626
+    },
+    "total": 11991,
+    "kept": {
+     "grasp": 0.807,
+     "listen": 0.542,
+     "read": 0.514,
+     "write": 0.564
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.74,
+     "listen": 0.57,
+     "read": 0.55,
+     "write": 0.63
+    },
+    "active": 77,
+    "copy": {
+     "learned": true,
+     "episodes": 9789,
+     "before": {
+      "walk": 1,
+      "grasp": 0.82,
+      "listen": 0.58,
+      "read": 0.52,
+      "write": 0.66
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.8,
+      "listen": 0.58,
+      "read": 0.55,
+      "write": 0.67,
+      "copy": 0.67
+     },
+     "slot": 7,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 8
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy15",
+   "seed": 4,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 101.177,
+   "scores": {
+    "episodes": {
+     "walk": 103,
+     "grasp": 277,
+     "listen": 2616,
+     "read": 2022,
+     "write": 10781
+    },
+    "total": 15799,
+    "kept": {
+     "grasp": 0.849,
+     "listen": 0.622,
+     "read": 0.631,
+     "write": 0.633
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.88,
+     "listen": 0.6,
+     "read": 0.66,
+     "write": 0.59
+    },
+    "active": 73,
+    "copy": {
+     "learned": true,
+     "episodes": 16911,
+     "before": {
+      "walk": 1,
+      "grasp": 0.85,
+      "listen": 0.68,
+      "read": 0.65,
+      "write": 0.69
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.86,
+      "listen": 0.64,
+      "read": 0.66,
+      "write": 0.68,
+      "copy": 0.63
+     },
+     "slot": 7,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 8
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy15",
+   "seed": 5,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 81.71,
+   "scores": {
+    "episodes": {
+     "walk": 151,
+     "grasp": 398,
+     "listen": 2168,
+     "read": 1185,
+     "write": 6495
+    },
+    "total": 10397,
+    "kept": {
+     "grasp": 0.828,
+     "listen": 0.713,
+     "read": 0.656,
+     "write": 0.625
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.85,
+     "listen": 0.75,
+     "read": 0.68,
+     "write": 0.55
+    },
+    "active": 63.3,
+    "copy": {
+     "learned": true,
+     "episodes": 10520,
+     "before": {
+      "walk": 1,
+      "grasp": 0.8,
+      "listen": 0.75,
+      "read": 0.73,
+      "write": 0.68
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.88,
+      "listen": 0.75,
+      "read": 0.72,
+      "write": 0.68,
+      "copy": 1
+     },
+     "slot": 7,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 8
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy15",
+   "seed": 6,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 131.945,
+   "scores": {
+    "episodes": {
+     "walk": 95,
+     "grasp": 1118,
+     "listen": 934,
+     "read": 5486,
+     "write": 7741
+    },
+    "total": 15374,
+    "kept": {
+     "grasp": 0.831,
+     "listen": 0.702,
+     "read": 0.413,
+     "write": 0.633
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.85,
+     "listen": 0.66,
+     "read": 0.34,
+     "write": 0.8
+    },
+    "active": 83.2,
+    "copy": {
+     "learned": true,
+     "episodes": 16252,
+     "before": {
+      "walk": 1,
+      "grasp": 0.86,
+      "listen": 0.72,
+      "read": 0.41,
+      "write": 0.77
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.9,
+      "listen": 0.73,
+      "read": 0.47,
+      "write": 0.99,
+      "copy": 0.65
+     },
+     "slot": 5,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 6
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy15",
+   "seed": 7,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 123.196,
+   "scores": {
+    "episodes": {
+     "walk": 106,
+     "grasp": 385,
+     "listen": 3980,
+     "read": 3710,
+     "write": 5193
+    },
+    "total": 13374,
+    "kept": {
+     "grasp": 0.782,
+     "listen": 0.656,
+     "read": 0.559,
+     "write": 0.728
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.85,
+     "listen": 0.62,
+     "read": 0.66,
+     "write": 1
+    },
+    "active": 66.5,
+    "copy": {
+     "learned": true,
+     "episodes": 12818,
+     "before": {
+      "walk": 1,
+      "grasp": 0.81,
+      "listen": 0.72,
+      "read": 0.59,
+      "write": 1
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.81,
+      "listen": 0.69,
+      "read": 0.6,
+      "write": 1,
+      "copy": 0.65
+     },
+     "slot": 7,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 8
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy15",
+   "seed": 9,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 129.356,
+   "scores": {
+    "episodes": {
+     "walk": 103,
+     "grasp": 1063,
+     "listen": 2385,
+     "read": 2619,
+     "write": 14273
+    },
+    "total": 20443,
+    "kept": {
+     "grasp": 0.841,
+     "listen": 0.691,
+     "read": 0.56,
+     "write": 0.606
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.86,
+     "listen": 0.77,
+     "read": 0.53,
+     "write": 0.63
+    },
+    "active": 66.3,
+    "copy": {
+     "learned": true,
+     "episodes": 12973,
+     "before": {
+      "walk": 1,
+      "grasp": 0.87,
+      "listen": 0.74,
+      "read": 0.61,
+      "write": 0.7
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.92,
+      "listen": 0.76,
+      "read": 0.6,
+      "write": 0.68,
+      "copy": 0.69
+     },
+     "slot": 6,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 7
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy15",
+   "seed": 10,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 72.576,
+   "scores": {
+    "episodes": {
+     "walk": 127,
+     "grasp": 927,
+     "listen": 960,
+     "read": 2354,
+     "write": 10409
+    },
+    "total": 14777,
+    "kept": {
+     "grasp": 0.787,
+     "listen": 0.634,
+     "read": 0.617,
+     "write": 0.579
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.84,
+     "listen": 0.68,
+     "read": 0.68,
+     "write": 0.56
+    },
+    "active": 70.6,
+    "copy": {
+     "learned": true,
+     "episodes": 7861,
+     "before": {
+      "walk": 1,
+      "grasp": 0.83,
+      "listen": 0.72,
+      "read": 0.66,
+      "write": 0.64
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.84,
+      "listen": 0.71,
+      "read": 0.68,
+      "write": 0.66,
+      "copy": 1
+     },
+     "slot": 6,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 7
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy15",
+   "seed": 8,
+   "split": null,
+   "status": "timeout",
+   "reason": "read not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 98,
+     "grasp": 459,
+     "listen": 2941,
+     "read": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy15+si",
+   "seed": 2,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 117.071,
+   "scores": {
+    "episodes": {
+     "walk": 125,
+     "grasp": 358,
+     "listen": 2390,
+     "read": 1130,
+     "write": 9051
+    },
+    "total": 13054,
+    "kept": {
+     "grasp": 0.805,
+     "listen": 0.628,
+     "read": 0.604,
+     "write": 0.599
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.76,
+     "listen": 0.65,
+     "read": 0.62,
+     "write": 0.91
+    },
+    "active": 64.9,
+    "copy": {
+     "learned": true,
+     "episodes": 7002,
+     "before": {
+      "walk": 1,
+      "grasp": 0.79,
+      "listen": 0.64,
+      "read": 0.61,
+      "write": 0.9
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.75,
+      "listen": 0.59,
+      "read": 0.62,
+      "write": 0.66,
+      "copy": 0.67
+     },
+     "slot": 5,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 6
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy15+si",
+   "seed": 1,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 187.83,
+   "scores": {
+    "episodes": {
+     "walk": 99,
+     "grasp": 606,
+     "listen": 3560,
+     "read": 2769,
+     "write": 12048
+    },
+    "total": 19082,
+    "kept": {
+     "grasp": 0.827,
+     "listen": 0.568,
+     "read": 0.446,
+     "write": 0.606
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.88,
+     "listen": 0.53,
+     "read": 0.4,
+     "write": 0.63
+    },
+    "active": 67.8,
+    "copy": {
+     "learned": true,
+     "episodes": 6957,
+     "before": {
+      "walk": 1,
+      "grasp": 0.82,
+      "listen": 0.55,
+      "read": 0.53,
+      "write": 0.65
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.8,
+      "listen": 0.57,
+      "read": 0.5,
+      "write": 0.7,
+      "copy": 0.66
+     },
+     "slot": 7,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 8
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy15+si",
+   "seed": 4,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 173.935,
+   "scores": {
+    "episodes": {
+     "walk": 103,
+     "grasp": 298,
+     "listen": 1867,
+     "read": 2929,
+     "write": 10154
+    },
+    "total": 15351,
+    "kept": {
+     "grasp": 0.801,
+     "listen": 0.586,
+     "read": 0.49,
+     "write": 0.672
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.82,
+     "listen": 0.56,
+     "read": 0.45,
+     "write": 1
+    },
+    "active": 80.3,
+    "copy": {
+     "learned": false,
+     "episodes": 20000,
+     "before": {
+      "walk": 1,
+      "grasp": 0.83,
+      "listen": 0.62,
+      "read": 0.43,
+      "write": 1
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.81,
+      "listen": 0.59,
+      "read": 0.45,
+      "write": 1
+     },
+     "slot": 7,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 8
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy15+si",
+   "seed": 3,
+   "split": null,
+   "status": "timeout",
+   "reason": "listen not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 91,
+     "grasp": 486,
+     "listen": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy15+si",
+   "seed": 6,
+   "split": null,
+   "status": "timeout",
+   "reason": "listen not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 95,
+     "grasp": 714,
+     "listen": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy15+si",
+   "seed": 5,
+   "split": null,
+   "status": "timeout",
+   "reason": "read not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 151,
+     "grasp": 569,
+     "listen": 8465,
+     "read": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy15+si",
+   "seed": 7,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 286.562,
+   "scores": {
+    "episodes": {
+     "walk": 106,
+     "grasp": 244,
+     "listen": 8210,
+     "read": 4706,
+     "write": 7138
+    },
+    "total": 20404,
+    "kept": {
+     "grasp": 0.757,
+     "listen": 0.487,
+     "read": 0.494,
+     "write": 0.775
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.79,
+     "listen": 0.5,
+     "read": 0.48,
+     "write": 1
+    },
+    "active": 58,
+    "copy": {
+     "learned": true,
+     "episodes": 15186,
+     "before": {
+      "walk": 1,
+      "grasp": 0.74,
+      "listen": 0.47,
+      "read": 0.47,
+      "write": 1
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.74,
+      "listen": 0.48,
+      "read": 0.5,
+      "write": 1,
+      "copy": 0.68
+     },
+     "slot": 7,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 8
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy15+si",
+   "seed": 10,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 70.635,
+   "scores": {
+    "episodes": {
+     "walk": 127,
+     "grasp": 323,
+     "listen": 1562,
+     "read": 1285,
+     "write": 6946
+    },
+    "total": 10243,
+    "kept": {
+     "grasp": 0.742,
+     "listen": 0.586,
+     "read": 0.564,
+     "write": 0.735
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.69,
+     "listen": 0.66,
+     "read": 0.56,
+     "write": 1
+    },
+    "active": 65.2,
+    "copy": {
+     "learned": true,
+     "episodes": 11335,
+     "before": {
+      "walk": 1,
+      "grasp": 0.78,
+      "listen": 0.56,
+      "read": 0.59,
+      "write": 1
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.76,
+      "listen": 0.54,
+      "read": 0.57,
+      "write": 1,
+      "copy": 0.68
+     },
+     "slot": 7,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 8
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy15+si",
+   "seed": 8,
+   "split": null,
+   "status": "timeout",
+   "reason": "read not learned within 20000 episodes",
+   "seconds": null,
+   "scores": {
+    "episodes": {
+     "walk": 98,
+     "grasp": 517,
+     "listen": 7819,
+     "read": 20000
+    }
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "copy15+si",
+   "seed": 9,
+   "split": null,
+   "status": "ok",
+   "reason": null,
+   "seconds": 154.795,
+   "scores": {
+    "episodes": {
+     "walk": 103,
+     "grasp": 535,
+     "listen": 3459,
+     "read": 7826,
+     "write": 6054
+    },
+    "total": 17977,
+    "kept": {
+     "grasp": 0.814,
+     "listen": 0.631,
+     "read": 0.501,
+     "write": 0.684
+    },
+    "perform": {
+     "walk": 1,
+     "grasp": 0.83,
+     "listen": 0.7,
+     "read": 0.53,
+     "write": 1
+    },
+    "active": 76.8,
+    "copy": {
+     "learned": true,
+     "episodes": 5912,
+     "before": {
+      "walk": 1,
+      "grasp": 0.82,
+      "listen": 0.66,
+      "read": 0.46,
+      "write": 1
+     },
+     "after": {
+      "walk": 1,
+      "grasp": 0.81,
+      "listen": 0.67,
+      "read": 0.48,
+      "write": 1,
+      "copy": 1
+     },
+     "slot": 5,
+     "share": 1,
+     "founded": true,
+     "slotsUsed": 6
+    }
+   },
+   "checkpoint": null
+  }
+ ]
+}

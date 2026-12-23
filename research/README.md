@@ -1,4 +1,7 @@
 
+- [Literature scan 2026-12-22](literature-scan-2026-12-22.md): abstract-level review of ~35 new AGI, agent and brain papers mapped to existing hypotheses; one cheap Brain Lab test (STDP window vs missing spikes, H053) and one replay test held until M0 closes. No claims, no status changes.
+- [STDP window vs missing spikes results](stdp-window-deletion-results-2026-12-22.md): preregistered 20-seed toy test of the paper's robustness claim; refuted here (both learned windows survive one missing spike), but removing post-before-pre depression raised learning success 11/20 to 17/20, and the `game/sim.py` rule did not learn the task.
+
 - [Closed-loop sparse reaching](closed-loop-reaching-pilot.md) ([10-seed outcomes](closed-loop-reaching-results-2026-11-12.md), including failed superiority criterion and reversal forgetting) — opt-in learned motor action through visual/S1 packets and the existing joint-body simulator; preregistered frozen transfer, reversal and delayed-feedback controls. **Toy task, not a human connectome.**
 
 - [Sparse context memory](context-memory-pilot.md) ([ten-seed negative primary finding](context-memory-results-2026-11-12.md)) — two independently learned bounded synaptic checkpoint policies, reward-probe retrieval, source-task retention after motor reversal; preregistered controls and result schema. Not autonomous context discovery.
@@ -32,6 +35,13 @@
 
 - [M0c same-environment construction learnability controls](m0c-stateful-construction-controls-2026-11-17.md): six public-observation control arms, matched primitive actions, deduplicated structural fingerprints and exact training decision accounting; exploratory fixed-generator pilot only.
 - [Execution addendum: M0a/M0b tests and detailed M0c handoff](agi-execution-addendum-2026-11-12.md): status, critical adversarial findings, next implementation sequence and independent benchmark skepticism.
+- [Brain World sweeps as brain-result/1](brain-world-sweeps-results-2026-11-30.md): sleep, k-WTA, timeout, orient and SI re-run on current code, seeds 1–10, two identical CI runs (#131).
+- [WP3 sealed confirmation results](m0c-sealed-confirmation-results-2026-11-30.md): second generator (rooms, maze), 20 seeds; Brain candidate 0, tabular control 3%/0% after 81% on training layouts; **HOLD**, M0 open.
+- [WP2 goal-coding results](m0c-goal-coding-results-2026-11-30.md): Brain delivers 0 on the #216 families at every η and goal coding; best control q-relative 13%/8% heldout vs 0.5 ceiling; no learner transfers.
+- [WP1 step-normaliser results](m0c-step-norm-results-2026-11-30.md): opt-in `GAINS.stepNorm`; `fanin` chosen; native Brain has a 1-point usable step window (NEGATIVE), trace-one-step and no-hidden PASS; dev seeds only.
+- [WP1 step-normaliser protocol](m0c-step-norm-protocol-2026-11-30.md), [WP2 goal-coding protocol](m0c-goal-coding-protocol-2026-11-30.md), [WP3 sealed-confirmation protocol](m0c-sealed-confirmation-protocol-2026-11-30.md): preregistrations for blueprint v1.2.
+- [AGI research execution blueprint v1.3](agi-execution-blueprint-v1.3-2026-11-30.md): plan after v1.2 HOLD; reward-starvation diagnostic, equal-curriculum learnability gate before any sealed set, fresh sealed confirmation; executed: WP1 PASS, WP2 gate FAIL → D2 (Brain learner is the bottleneck), WP3 not run, sealed families closed.
+- [WP1 reward-starvation protocol](m0c-reward-starvation-protocol-2026-11-30.md) / [results](m0c-reward-starvation-results-2026-11-30.md), [WP2 curriculum-gate protocol](m0c-curriculum-gate-protocol-2026-11-30.md) / [results](m0c-curriculum-gate-results-2026-11-30.md), [WP3 sealed-confirmation protocol](m0c-sealed-confirmation-v13-protocol-2026-11-30.md) (not run): blueprint v1.3.
 - [AGI research execution blueprint v1.2](agi-execution-blueprint-v1.2-2026-11-30.md): M0 close-out plan after Rounds 24–30; width-independent step, relational goal coding vs fair controls on independent families, sealed confirmation; **proposed, not executed**.
 - [AGI research execution blueprint v1.1](agi-execution-blueprint-v1.1-2026-11-12.md): revised canonical M0-to-M8 implementation protocol, explicit code-backed measurement blockers and ordered PR handoffs; **M0 is ready for coding, later stages conditional**.
 - [Historical execution blueprint v1.0](agi-execution-blueprint-2026-11-12.md): preserved predecessor for the Git review record.

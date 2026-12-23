@@ -1,0 +1,4146 @@
+{
+ "schema": "brain-result/1",
+ "experiment": "brain-world/m0c-sealed-confirmation",
+ "commit": "26ee78b",
+ "created": "2026-11-30T16:20:14Z",
+ "command": "node game/world/sealed_confirmation.mjs --wp2-analysis research/results/m0c-goal-coding-analysis-2026-11-30.json --wp2-result research/results/m0c-goal-coding-10seed-2026-11-30.json --out research/results/m0c-sealed-confirmation-20seed-2026-11-30.json",
+ "environment": {
+  "runtime": "node v22.23.5",
+  "world": "brain.js save v5"
+ },
+ "config": {
+  "arms": {
+   "brain-absolute": 0.001,
+   "q-relative": 0.05,
+   "random": null,
+   "heuristic": null
+  },
+  "candidate": "brain-absolute",
+  "control": "q-relative",
+  "budget": 20000,
+  "stretch": 3,
+  "count": 24,
+  "repeats": 4,
+  "stepNorm": "fanin",
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "families": [
+   "rooms",
+   "maze"
+  ],
+  "smoke": false,
+  "manifest": "research/results/m0c-sealed-families-manifest-2026-11-30.json"
+ },
+ "budgets": {
+  "trainDecisionsPerArm": 20000,
+  "policyOracleQueriesPerArm": 0,
+  "frozenScoring": true,
+  "note": "frozen WP2 configuration; no tuning on sealed families"
+ },
+ "metrics": {
+  "primary.success": "higher"
+ },
+ "baseline": "q-relative",
+ "runs": [
+  {
+   "arm": "brain-absolute",
+   "seed": 1,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 2.448,
+   "scores": {
+    "baseArm": "brain-absolute",
+    "param": 0.001,
+    "training": {
+     "decisions": 20000,
+     "episodes": 858,
+     "deliveries": 2
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1522,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1728,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1928,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "3f53b1534f4ac791e4a27b657538c6352e539c4a52503b829ff49f6eec94e8b6",
+     "maze": "4cbaeb0453d11a6888decf8736bfdd9cb2814f9bf6d823cfbc7098be6bbcade2"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "brain-absolute",
+   "seed": 2,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 3.146,
+   "scores": {
+    "baseArm": "brain-absolute",
+    "param": 0.001,
+    "training": {
+     "decisions": 20000,
+     "episodes": 845,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1528,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1696,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1832,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "1fcafa2d61f847dc46128dd5b6504be67f2acfeb78601e1470895d010af28965",
+     "maze": "e68636ae69bc8f1385cd03ea8ebead8132d0cf8c665293278f6d1e28a701509d"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "brain-absolute",
+   "seed": 3,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 3.36,
+   "scores": {
+    "baseArm": "brain-absolute",
+    "param": 0.001,
+    "training": {
+     "decisions": 20000,
+     "episodes": 808,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1600,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1544,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1984,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "979a164d13853ff76006fedb5b021ed7bc7a2b0f221dbff8af10055f32813a9c",
+     "maze": "662ced0c80b2be6014321b3d05e3dca70fc5cbe3450943c9b9eef1ff7334d1f8"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "brain-absolute",
+   "seed": 4,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 3.323,
+   "scores": {
+    "baseArm": "brain-absolute",
+    "param": 0.001,
+    "training": {
+     "decisions": 20000,
+     "episodes": 853,
+     "deliveries": 1
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1544,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1733,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1984,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "83bce8dbae33d50c01ba0550efc25226570e429ac219d98eb543e445cb4d5695",
+     "maze": "9da6d6ff812e393f88b962c1abe2b3fb21696131a7e4516b0fe91f57cc196d8a"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "brain-absolute",
+   "seed": 5,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 3.303,
+   "scores": {
+    "baseArm": "brain-absolute",
+    "param": 0.001,
+    "training": {
+     "decisions": 20000,
+     "episodes": 913,
+     "deliveries": 2
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1432,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1638,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1896,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "2d5515114097c5f8bf1b15a0213e3b6c86026e3306f4155aff95d1255c35a2e2",
+     "maze": "412d80fcd7244736f4b2f34b1578ca324647dfbc5162d7d440384f243a496fd2"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "brain-absolute",
+   "seed": 6,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 3.242,
+   "scores": {
+    "baseArm": "brain-absolute",
+    "param": 0.001,
+    "training": {
+     "decisions": 20000,
+     "episodes": 868,
+     "deliveries": 4
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1480,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1904,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 2088,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "dabaf976935d5daf40ddc40ec91d8e6d92a1e7cc8ba9c02483d6d15e65787f66",
+     "maze": "66e0a8888007daba8244e910025171d1f6a87e8939c31515d39122355bf9c9e2"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "brain-absolute",
+   "seed": 7,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 3.157,
+   "scores": {
+    "baseArm": "brain-absolute",
+    "param": 0.001,
+    "training": {
+     "decisions": 20000,
+     "episodes": 809,
+     "deliveries": 1
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1584,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1880,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1888,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "f5ccd63d61ab83048bb0e9449c46a605bc377b443cbd94f2326e924c9e627f4b",
+     "maze": "177fe4bb91fc9072c67ea93678aa28e8b696267c799ebe3e182da569dafb1db8"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "brain-absolute",
+   "seed": 8,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 2.971,
+   "scores": {
+    "baseArm": "brain-absolute",
+    "param": 0.001,
+    "training": {
+     "decisions": 20000,
+     "episodes": 884,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1456,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1852,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1864,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "f9363b9a13455dd2121df8ea996b3effec38cc242cd349701284816b6acff60c",
+     "maze": "63183580c3e1729f8357cf78d55c5bc70449f3a4797fd07ce1143ffaaf976c8b"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "brain-absolute",
+   "seed": 9,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 3.163,
+   "scores": {
+    "baseArm": "brain-absolute",
+    "param": 0.001,
+    "training": {
+     "decisions": 20000,
+     "episodes": 841,
+     "deliveries": 1
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1532,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1816,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1696,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "9e8e5ad0338724db548197859cbf32e968f1f851ca063d370847526092700555",
+     "maze": "913ad731eb8caf41949865981e3d06fb0b19030d4305affbad9c2caddb5fae55"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "brain-absolute",
+   "seed": 10,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 3.388,
+   "scores": {
+    "baseArm": "brain-absolute",
+    "param": 0.001,
+    "training": {
+     "decisions": 20000,
+     "episodes": 874,
+     "deliveries": 1
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1501,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1744,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1822,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "1c1ec8a42b640d4c20d7e4b5a2478cbf5dbc82f74f34ccbdbbeb765d5119f674",
+     "maze": "90b229c516f8230aef933fb204670cbe42833ef3a854e5968e5798844fe6149b"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "brain-absolute",
+   "seed": 11,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 2.987,
+   "scores": {
+    "baseArm": "brain-absolute",
+    "param": 0.001,
+    "training": {
+     "decisions": 20000,
+     "episodes": 890,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1456,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1752,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1864,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "e73267e1637e66afc84f133919d7ebee7695c8e4d2200092d8879f058502473b",
+     "maze": "f1fd1bd08fdb9663fd16de526db822008220c7a9a1db47c0b573e1efe9e1001e"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "brain-absolute",
+   "seed": 12,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 3.114,
+   "scores": {
+    "baseArm": "brain-absolute",
+    "param": 0.001,
+    "training": {
+     "decisions": 20000,
+     "episodes": 842,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1544,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1672,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1976,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "3aa76cd5dccf62f8daf12b4de5197b293813c8c8d5cbaec184ed934ce7978491",
+     "maze": "a957ca85aeb033f94a282efdf5dc42c7462ee269b0ec1e4e223d370dcb73c6c6"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "brain-absolute",
+   "seed": 13,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 3.175,
+   "scores": {
+    "baseArm": "brain-absolute",
+    "param": 0.001,
+    "training": {
+     "decisions": 20000,
+     "episodes": 883,
+     "deliveries": 1
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1472,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1654,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1973,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "eede4367d2b012068643f8121974d557b435c31376be5047f30c68ef0ed4d907",
+     "maze": "9d05781af9c1ce704e2edd1263125ba52403606be53386a2e6cf8140d56dd282"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "brain-absolute",
+   "seed": 14,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 3.137,
+   "scores": {
+    "baseArm": "brain-absolute",
+    "param": 0.001,
+    "training": {
+     "decisions": 20000,
+     "episodes": 840,
+     "deliveries": 4
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1520,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1664,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1788,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "1a701a8114b99205229432f37ddda9e4d1e47e3865a02fc1a56d45d4fb51c1a7",
+     "maze": "8786026ece87d72306029f5569add837d6cc8c09c6f39e19e6c971ea8d0bfa32"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "brain-absolute",
+   "seed": 15,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 3.1,
+   "scores": {
+    "baseArm": "brain-absolute",
+    "param": 0.001,
+    "training": {
+     "decisions": 20000,
+     "episodes": 836,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1556,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1816,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1976,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "f11aac33e9e6b796b1d1d8415280d2e2176f2307c50d4aa8dad045d1a23fb3ce",
+     "maze": "ce9b78b5f6d36cba3121a3bca1cff0569d46a6e397441343203e0422dced1842"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "brain-absolute",
+   "seed": 16,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 3.059,
+   "scores": {
+    "baseArm": "brain-absolute",
+    "param": 0.001,
+    "training": {
+     "decisions": 20000,
+     "episodes": 917,
+     "deliveries": 2
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1416,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1720,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 2016,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "bec003d61dbec47fdd74c29407c1f3b284650a926d9c8c7179cfe525f3fd059c",
+     "maze": "b2f59f3cf7cfca3e360faec3e53643ae1ee8e987a84c2c71e5c1b4c8f20027f7"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "brain-absolute",
+   "seed": 17,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 2.978,
+   "scores": {
+    "baseArm": "brain-absolute",
+    "param": 0.001,
+    "training": {
+     "decisions": 20000,
+     "episodes": 881,
+     "deliveries": 1
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1464,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1888,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1824,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "435f7b7b45076acb0e672ad60d97b8b4cb144590f55ff6cdb6e7015e2a22f6f3",
+     "maze": "4c8a446f5f7c467f1c416c4836c8dd2c25f013876ec8c6eb12c2f48abb638974"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "brain-absolute",
+   "seed": 18,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 3.13,
+   "scores": {
+    "baseArm": "brain-absolute",
+    "param": 0.001,
+    "training": {
+     "decisions": 20000,
+     "episodes": 881,
+     "deliveries": 1
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1480,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1648,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1928,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "220f97c0d228d997bf121fb91827daa52577865238d580362fd55f8b186c29e5",
+     "maze": "9cdf960fdd1b81fe3439fd7e4bf22c5b3319eb7edbb36b8a2d6abdf7a4337c97"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "brain-absolute",
+   "seed": 19,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 3.172,
+   "scores": {
+    "baseArm": "brain-absolute",
+    "param": 0.001,
+    "training": {
+     "decisions": 20000,
+     "episodes": 825,
+     "deliveries": 2
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1576,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1664,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1920,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "b894048ba35e5d66586abc5c61281e37e12665f8cb4caacd01d1cbbaccc1a5a9",
+     "maze": "8da117a35b366b734ecdaf4aa1df6979f083266d7577e60f2596f9d9622a6e53"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "brain-absolute",
+   "seed": 20,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 3.249,
+   "scores": {
+    "baseArm": "brain-absolute",
+    "param": 0.001,
+    "training": {
+     "decisions": 20000,
+     "episodes": 892,
+     "deliveries": 2
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1468,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1832,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1852,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "24b00bea0ae8f8e443b3918931b52ba6306c078ad2e3c1f0632962f17e972061",
+     "maze": "02f2076033379b27eecc654eec560dbb04ec0aba6296c64e929d7cdb994c6dfa"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "q-relative",
+   "seed": 1,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.251,
+   "scores": {
+    "baseArm": "q-relative",
+    "param": 0.05,
+    "training": {
+     "decisions": 20000,
+     "episodes": 1292,
+     "deliveries": 538
+    },
+    "train": {
+     "success": 0.6666666666666666,
+     "deliveries": 128,
+     "episodes": 192,
+     "decisions": 1528,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.03125,
+     "deliveries": 6,
+     "episodes": 192,
+     "decisions": 1703,
+     "maxGoalsPerRepeat": 1,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1917,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.015625,
+    "primary": {
+     "success": 0.015625
+    },
+    "sealedHashes": {
+     "rooms": "3f53b1534f4ac791e4a27b657538c6352e539c4a52503b829ff49f6eec94e8b6",
+     "maze": "4cbaeb0453d11a6888decf8736bfdd9cb2814f9bf6d823cfbc7098be6bbcade2"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "q-relative",
+   "seed": 2,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.285,
+   "scores": {
+    "baseArm": "q-relative",
+    "param": 0.05,
+    "training": {
+     "decisions": 20000,
+     "episodes": 1374,
+     "deliveries": 713
+    },
+    "train": {
+     "success": 0.75,
+     "deliveries": 144,
+     "episodes": 192,
+     "decisions": 1528,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.005208333333333333,
+     "deliveries": 1,
+     "episodes": 192,
+     "decisions": 1694,
+     "maxGoalsPerRepeat": 1,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1828,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.0026041666666666665,
+    "primary": {
+     "success": 0.0026041666666666665
+    },
+    "sealedHashes": {
+     "rooms": "1fcafa2d61f847dc46128dd5b6504be67f2acfeb78601e1470895d010af28965",
+     "maze": "e68636ae69bc8f1385cd03ea8ebead8132d0cf8c665293278f6d1e28a701509d"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "q-relative",
+   "seed": 3,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.225,
+   "scores": {
+    "baseArm": "q-relative",
+    "param": 0.05,
+    "training": {
+     "decisions": 20000,
+     "episodes": 1356,
+     "deliveries": 742
+    },
+    "train": {
+     "success": 0.7916666666666666,
+     "deliveries": 152,
+     "episodes": 192,
+     "decisions": 1600,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.08854166666666667,
+     "deliveries": 17,
+     "episodes": 192,
+     "decisions": 1535,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1964,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.044270833333333336,
+    "primary": {
+     "success": 0.044270833333333336
+    },
+    "sealedHashes": {
+     "rooms": "979a164d13853ff76006fedb5b021ed7bc7a2b0f221dbff8af10055f32813a9c",
+     "maze": "662ced0c80b2be6014321b3d05e3dca70fc5cbe3450943c9b9eef1ff7334d1f8"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "q-relative",
+   "seed": 4,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.239,
+   "scores": {
+    "baseArm": "q-relative",
+    "param": 0.05,
+    "training": {
+     "decisions": 20000,
+     "episodes": 1332,
+     "deliveries": 607
+    },
+    "train": {
+     "success": 0.6666666666666666,
+     "deliveries": 128,
+     "episodes": 192,
+     "decisions": 1544,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.020833333333333332,
+     "deliveries": 4,
+     "episodes": 192,
+     "decisions": 1734,
+     "maxGoalsPerRepeat": 1,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1984,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.010416666666666666,
+    "primary": {
+     "success": 0.010416666666666666
+    },
+    "sealedHashes": {
+     "rooms": "83bce8dbae33d50c01ba0550efc25226570e429ac219d98eb543e445cb4d5695",
+     "maze": "9da6d6ff812e393f88b962c1abe2b3fb21696131a7e4516b0fe91f57cc196d8a"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "q-relative",
+   "seed": 5,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.233,
+   "scores": {
+    "baseArm": "q-relative",
+    "param": 0.05,
+    "training": {
+     "decisions": 20000,
+     "episodes": 1497,
+     "deliveries": 825
+    },
+    "train": {
+     "success": 0.75,
+     "deliveries": 144,
+     "episodes": 192,
+     "decisions": 1432,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.057291666666666664,
+     "deliveries": 11,
+     "episodes": 192,
+     "decisions": 1610,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1874,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.028645833333333332,
+    "primary": {
+     "success": 0.028645833333333332
+    },
+    "sealedHashes": {
+     "rooms": "2d5515114097c5f8bf1b15a0213e3b6c86026e3306f4155aff95d1255c35a2e2",
+     "maze": "412d80fcd7244736f4b2f34b1578ca324647dfbc5162d7d440384f243a496fd2"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "q-relative",
+   "seed": 6,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.232,
+   "scores": {
+    "baseArm": "q-relative",
+    "param": 0.05,
+    "training": {
+     "decisions": 20000,
+     "episodes": 1463,
+     "deliveries": 814
+    },
+    "train": {
+     "success": 0.875,
+     "deliveries": 168,
+     "episodes": 192,
+     "decisions": 1480,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.041666666666666664,
+     "deliveries": 8,
+     "episodes": 192,
+     "decisions": 1899,
+     "maxGoalsPerRepeat": 1,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 2082,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.020833333333333332,
+    "primary": {
+     "success": 0.020833333333333332
+    },
+    "sealedHashes": {
+     "rooms": "dabaf976935d5daf40ddc40ec91d8e6d92a1e7cc8ba9c02483d6d15e65787f66",
+     "maze": "66e0a8888007daba8244e910025171d1f6a87e8939c31515d39122355bf9c9e2"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "q-relative",
+   "seed": 7,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.203,
+   "scores": {
+    "baseArm": "q-relative",
+    "param": 0.05,
+    "training": {
+     "decisions": 20000,
+     "episodes": 1355,
+     "deliveries": 797
+    },
+    "train": {
+     "success": 0.7916666666666666,
+     "deliveries": 152,
+     "episodes": 192,
+     "decisions": 1584,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.026041666666666668,
+     "deliveries": 5,
+     "episodes": 192,
+     "decisions": 1870,
+     "maxGoalsPerRepeat": 1,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1880,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.013020833333333334,
+    "primary": {
+     "success": 0.013020833333333334
+    },
+    "sealedHashes": {
+     "rooms": "f5ccd63d61ab83048bb0e9449c46a605bc377b443cbd94f2326e924c9e627f4b",
+     "maze": "177fe4bb91fc9072c67ea93678aa28e8b696267c799ebe3e182da569dafb1db8"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "q-relative",
+   "seed": 8,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.213,
+   "scores": {
+    "baseArm": "q-relative",
+    "param": 0.05,
+    "training": {
+     "decisions": 20000,
+     "episodes": 1576,
+     "deliveries": 984
+    },
+    "train": {
+     "success": 0.9791666666666666,
+     "deliveries": 188,
+     "episodes": 192,
+     "decisions": 1456,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.046875,
+     "deliveries": 9,
+     "episodes": 192,
+     "decisions": 1842,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1858,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.0234375,
+    "primary": {
+     "success": 0.0234375
+    },
+    "sealedHashes": {
+     "rooms": "f9363b9a13455dd2121df8ea996b3effec38cc242cd349701284816b6acff60c",
+     "maze": "63183580c3e1729f8357cf78d55c5bc70449f3a4797fd07ce1143ffaaf976c8b"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "q-relative",
+   "seed": 9,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.222,
+   "scores": {
+    "baseArm": "q-relative",
+    "param": 0.05,
+    "training": {
+     "decisions": 20000,
+     "episodes": 1323,
+     "deliveries": 658
+    },
+    "train": {
+     "success": 0.8333333333333334,
+     "deliveries": 160,
+     "episodes": 192,
+     "decisions": 1536,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.020833333333333332,
+     "deliveries": 4,
+     "episodes": 192,
+     "decisions": 1797,
+     "maxGoalsPerRepeat": 1,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1684,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.010416666666666666,
+    "primary": {
+     "success": 0.010416666666666666
+    },
+    "sealedHashes": {
+     "rooms": "9e8e5ad0338724db548197859cbf32e968f1f851ca063d370847526092700555",
+     "maze": "913ad731eb8caf41949865981e3d06fb0b19030d4305affbad9c2caddb5fae55"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "q-relative",
+   "seed": 10,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.227,
+   "scores": {
+    "baseArm": "q-relative",
+    "param": 0.05,
+    "training": {
+     "decisions": 20000,
+     "episodes": 1364,
+     "deliveries": 634
+    },
+    "train": {
+     "success": 0.7083333333333334,
+     "deliveries": 136,
+     "episodes": 192,
+     "decisions": 1504,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1725,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1820,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "1c1ec8a42b640d4c20d7e4b5a2478cbf5dbc82f74f34ccbdbbeb765d5119f674",
+     "maze": "90b229c516f8230aef933fb204670cbe42833ef3a854e5968e5798844fe6149b"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "q-relative",
+   "seed": 11,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.212,
+   "scores": {
+    "baseArm": "q-relative",
+    "param": 0.05,
+    "training": {
+     "decisions": 20000,
+     "episodes": 1680,
+     "deliveries": 1055
+    },
+    "train": {
+     "success": 0.9583333333333334,
+     "deliveries": 184,
+     "episodes": 192,
+     "decisions": 1456,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.052083333333333336,
+     "deliveries": 10,
+     "episodes": 192,
+     "decisions": 1735,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1854,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.026041666666666668,
+    "primary": {
+     "success": 0.026041666666666668
+    },
+    "sealedHashes": {
+     "rooms": "e73267e1637e66afc84f133919d7ebee7695c8e4d2200092d8879f058502473b",
+     "maze": "f1fd1bd08fdb9663fd16de526db822008220c7a9a1db47c0b573e1efe9e1001e"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "q-relative",
+   "seed": 12,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.247,
+   "scores": {
+    "baseArm": "q-relative",
+    "param": 0.05,
+    "training": {
+     "decisions": 20000,
+     "episodes": 1419,
+     "deliveries": 839
+    },
+    "train": {
+     "success": 0.9166666666666666,
+     "deliveries": 176,
+     "episodes": 192,
+     "decisions": 1544,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.046875,
+     "deliveries": 9,
+     "episodes": 192,
+     "decisions": 1654,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1960,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.0234375,
+    "primary": {
+     "success": 0.0234375
+    },
+    "sealedHashes": {
+     "rooms": "3aa76cd5dccf62f8daf12b4de5197b293813c8c8d5cbaec184ed934ce7978491",
+     "maze": "a957ca85aeb033f94a282efdf5dc42c7462ee269b0ec1e4e223d370dcb73c6c6"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "q-relative",
+   "seed": 13,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.222,
+   "scores": {
+    "baseArm": "q-relative",
+    "param": 0.05,
+    "training": {
+     "decisions": 20000,
+     "episodes": 1625,
+     "deliveries": 1065
+    },
+    "train": {
+     "success": 1,
+     "deliveries": 192,
+     "episodes": 192,
+     "decisions": 1472,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.036458333333333336,
+     "deliveries": 7,
+     "episodes": 192,
+     "decisions": 1620,
+     "maxGoalsPerRepeat": 1,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1966,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.018229166666666668,
+    "primary": {
+     "success": 0.018229166666666668
+    },
+    "sealedHashes": {
+     "rooms": "eede4367d2b012068643f8121974d557b435c31376be5047f30c68ef0ed4d907",
+     "maze": "9d05781af9c1ce704e2edd1263125ba52403606be53386a2e6cf8140d56dd282"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "q-relative",
+   "seed": 14,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.21,
+   "scores": {
+    "baseArm": "q-relative",
+    "param": 0.05,
+    "training": {
+     "decisions": 20000,
+     "episodes": 1284,
+     "deliveries": 611
+    },
+    "train": {
+     "success": 0.5208333333333334,
+     "deliveries": 100,
+     "episodes": 192,
+     "decisions": 1520,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.0625,
+     "deliveries": 12,
+     "episodes": 192,
+     "decisions": 1662,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1786,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.03125,
+    "primary": {
+     "success": 0.03125
+    },
+    "sealedHashes": {
+     "rooms": "1a701a8114b99205229432f37ddda9e4d1e47e3865a02fc1a56d45d4fb51c1a7",
+     "maze": "8786026ece87d72306029f5569add837d6cc8c09c6f39e19e6c971ea8d0bfa32"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "q-relative",
+   "seed": 15,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.218,
+   "scores": {
+    "baseArm": "q-relative",
+    "param": 0.05,
+    "training": {
+     "decisions": 20000,
+     "episodes": 1353,
+     "deliveries": 696
+    },
+    "train": {
+     "success": 0.8958333333333334,
+     "deliveries": 172,
+     "episodes": 192,
+     "decisions": 1560,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.005208333333333333,
+     "deliveries": 1,
+     "episodes": 192,
+     "decisions": 1794,
+     "maxGoalsPerRepeat": 1,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1973,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.0026041666666666665,
+    "primary": {
+     "success": 0.0026041666666666665
+    },
+    "sealedHashes": {
+     "rooms": "f11aac33e9e6b796b1d1d8415280d2e2176f2307c50d4aa8dad045d1a23fb3ce",
+     "maze": "ce9b78b5f6d36cba3121a3bca1cff0569d46a6e397441343203e0422dced1842"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "q-relative",
+   "seed": 16,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.198,
+   "scores": {
+    "baseArm": "q-relative",
+    "param": 0.05,
+    "training": {
+     "decisions": 20000,
+     "episodes": 1594,
+     "deliveries": 992
+    },
+    "train": {
+     "success": 0.875,
+     "deliveries": 168,
+     "episodes": 192,
+     "decisions": 1416,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.036458333333333336,
+     "deliveries": 7,
+     "episodes": 192,
+     "decisions": 1689,
+     "maxGoalsPerRepeat": 1,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0.005208333333333333,
+     "deliveries": 1,
+     "episodes": 192,
+     "decisions": 2006,
+     "maxGoalsPerRepeat": 1,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.020833333333333336,
+    "primary": {
+     "success": 0.020833333333333336
+    },
+    "sealedHashes": {
+     "rooms": "bec003d61dbec47fdd74c29407c1f3b284650a926d9c8c7179cfe525f3fd059c",
+     "maze": "b2f59f3cf7cfca3e360faec3e53643ae1ee8e987a84c2c71e5c1b4c8f20027f7"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "q-relative",
+   "seed": 17,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.204,
+   "scores": {
+    "baseArm": "q-relative",
+    "param": 0.05,
+    "training": {
+     "decisions": 20000,
+     "episodes": 1436,
+     "deliveries": 765
+    },
+    "train": {
+     "success": 0.8333333333333334,
+     "deliveries": 160,
+     "episodes": 192,
+     "decisions": 1464,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.010416666666666666,
+     "deliveries": 2,
+     "episodes": 192,
+     "decisions": 1872,
+     "maxGoalsPerRepeat": 1,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1814,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.005208333333333333,
+    "primary": {
+     "success": 0.005208333333333333
+    },
+    "sealedHashes": {
+     "rooms": "435f7b7b45076acb0e672ad60d97b8b4cb144590f55ff6cdb6e7015e2a22f6f3",
+     "maze": "4c8a446f5f7c467f1c416c4836c8dd2c25f013876ec8c6eb12c2f48abb638974"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "q-relative",
+   "seed": 18,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.234,
+   "scores": {
+    "baseArm": "q-relative",
+    "param": 0.05,
+    "training": {
+     "decisions": 20000,
+     "episodes": 1506,
+     "deliveries": 846
+    },
+    "train": {
+     "success": 0.8125,
+     "deliveries": 156,
+     "episodes": 192,
+     "decisions": 1480,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.010416666666666666,
+     "deliveries": 2,
+     "episodes": 192,
+     "decisions": 1641,
+     "maxGoalsPerRepeat": 1,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1920,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.005208333333333333,
+    "primary": {
+     "success": 0.005208333333333333
+    },
+    "sealedHashes": {
+     "rooms": "220f97c0d228d997bf121fb91827daa52577865238d580362fd55f8b186c29e5",
+     "maze": "9cdf960fdd1b81fe3439fd7e4bf22c5b3319eb7edbb36b8a2d6abdf7a4337c97"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "q-relative",
+   "seed": 19,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.207,
+   "scores": {
+    "baseArm": "q-relative",
+    "param": 0.05,
+    "training": {
+     "decisions": 20000,
+     "episodes": 1307,
+     "deliveries": 646
+    },
+    "train": {
+     "success": 0.875,
+     "deliveries": 168,
+     "episodes": 192,
+     "decisions": 1576,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.026041666666666668,
+     "deliveries": 5,
+     "episodes": 192,
+     "decisions": 1648,
+     "maxGoalsPerRepeat": 1,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1920,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.013020833333333334,
+    "primary": {
+     "success": 0.013020833333333334
+    },
+    "sealedHashes": {
+     "rooms": "b894048ba35e5d66586abc5c61281e37e12665f8cb4caacd01d1cbbaccc1a5a9",
+     "maze": "8da117a35b366b734ecdaf4aa1df6979f083266d7577e60f2596f9d9622a6e53"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "q-relative",
+   "seed": 20,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.219,
+   "scores": {
+    "baseArm": "q-relative",
+    "param": 0.05,
+    "training": {
+     "decisions": 20000,
+     "episodes": 1513,
+     "deliveries": 876
+    },
+    "train": {
+     "success": 0.7916666666666666,
+     "deliveries": 152,
+     "episodes": 192,
+     "decisions": 1472,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1820,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1839,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "24b00bea0ae8f8e443b3918931b52ba6306c078ad2e3c1f0632962f17e972061",
+     "maze": "02f2076033379b27eecc654eec560dbb04ec0aba6296c64e929d7cdb994c6dfa"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "random",
+   "seed": 1,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.083,
+   "scores": {
+    "baseArm": "random",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1522,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1728,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1928,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "3f53b1534f4ac791e4a27b657538c6352e539c4a52503b829ff49f6eec94e8b6",
+     "maze": "4cbaeb0453d11a6888decf8736bfdd9cb2814f9bf6d823cfbc7098be6bbcade2"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "random",
+   "seed": 2,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.071,
+   "scores": {
+    "baseArm": "random",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1522,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1696,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1832,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "1fcafa2d61f847dc46128dd5b6504be67f2acfeb78601e1470895d010af28965",
+     "maze": "e68636ae69bc8f1385cd03ea8ebead8132d0cf8c665293278f6d1e28a701509d"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "random",
+   "seed": 3,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.081,
+   "scores": {
+    "baseArm": "random",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1600,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1544,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1984,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "979a164d13853ff76006fedb5b021ed7bc7a2b0f221dbff8af10055f32813a9c",
+     "maze": "662ced0c80b2be6014321b3d05e3dca70fc5cbe3450943c9b9eef1ff7334d1f8"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "random",
+   "seed": 4,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.071,
+   "scores": {
+    "baseArm": "random",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1544,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1734,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1984,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "83bce8dbae33d50c01ba0550efc25226570e429ac219d98eb543e445cb4d5695",
+     "maze": "9da6d6ff812e393f88b962c1abe2b3fb21696131a7e4516b0fe91f57cc196d8a"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "random",
+   "seed": 5,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.08,
+   "scores": {
+    "baseArm": "random",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1432,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1640,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1896,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "2d5515114097c5f8bf1b15a0213e3b6c86026e3306f4155aff95d1255c35a2e2",
+     "maze": "412d80fcd7244736f4b2f34b1578ca324647dfbc5162d7d440384f243a496fd2"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "random",
+   "seed": 6,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.079,
+   "scores": {
+    "baseArm": "random",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1480,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1904,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 2082,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "dabaf976935d5daf40ddc40ec91d8e6d92a1e7cc8ba9c02483d6d15e65787f66",
+     "maze": "66e0a8888007daba8244e910025171d1f6a87e8939c31515d39122355bf9c9e2"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "random",
+   "seed": 7,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.071,
+   "scores": {
+    "baseArm": "random",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1584,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1874,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1880,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "f5ccd63d61ab83048bb0e9449c46a605bc377b443cbd94f2326e924c9e627f4b",
+     "maze": "177fe4bb91fc9072c67ea93678aa28e8b696267c799ebe3e182da569dafb1db8"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "random",
+   "seed": 8,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.068,
+   "scores": {
+    "baseArm": "random",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1452,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1856,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1864,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "f9363b9a13455dd2121df8ea996b3effec38cc242cd349701284816b6acff60c",
+     "maze": "63183580c3e1729f8357cf78d55c5bc70449f3a4797fd07ce1143ffaaf976c8b"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "random",
+   "seed": 9,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.069,
+   "scores": {
+    "baseArm": "random",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1528,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1816,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1690,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "9e8e5ad0338724db548197859cbf32e968f1f851ca063d370847526092700555",
+     "maze": "913ad731eb8caf41949865981e3d06fb0b19030d4305affbad9c2caddb5fae55"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "random",
+   "seed": 10,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.073,
+   "scores": {
+    "baseArm": "random",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1502,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1742,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1822,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "1c1ec8a42b640d4c20d7e4b5a2478cbf5dbc82f74f34ccbdbbeb765d5119f674",
+     "maze": "90b229c516f8230aef933fb204670cbe42833ef3a854e5968e5798844fe6149b"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "random",
+   "seed": 11,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.07,
+   "scores": {
+    "baseArm": "random",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1452,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1748,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1854,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "e73267e1637e66afc84f133919d7ebee7695c8e4d2200092d8879f058502473b",
+     "maze": "f1fd1bd08fdb9663fd16de526db822008220c7a9a1db47c0b573e1efe9e1001e"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "random",
+   "seed": 12,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.067,
+   "scores": {
+    "baseArm": "random",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1544,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1672,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1970,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "3aa76cd5dccf62f8daf12b4de5197b293813c8c8d5cbaec184ed934ce7978491",
+     "maze": "a957ca85aeb033f94a282efdf5dc42c7462ee269b0ec1e4e223d370dcb73c6c6"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "random",
+   "seed": 13,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.075,
+   "scores": {
+    "baseArm": "random",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1470,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1656,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1970,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "eede4367d2b012068643f8121974d557b435c31376be5047f30c68ef0ed4d907",
+     "maze": "9d05781af9c1ce704e2edd1263125ba52403606be53386a2e6cf8140d56dd282"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "random",
+   "seed": 14,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.069,
+   "scores": {
+    "baseArm": "random",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1520,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1664,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1792,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "1a701a8114b99205229432f37ddda9e4d1e47e3865a02fc1a56d45d4fb51c1a7",
+     "maze": "8786026ece87d72306029f5569add837d6cc8c09c6f39e19e6c971ea8d0bfa32"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "random",
+   "seed": 15,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.067,
+   "scores": {
+    "baseArm": "random",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1560,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1816,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1976,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "f11aac33e9e6b796b1d1d8415280d2e2176f2307c50d4aa8dad045d1a23fb3ce",
+     "maze": "ce9b78b5f6d36cba3121a3bca1cff0569d46a6e397441343203e0422dced1842"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "random",
+   "seed": 16,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.066,
+   "scores": {
+    "baseArm": "random",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1414,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1720,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 2016,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "bec003d61dbec47fdd74c29407c1f3b284650a926d9c8c7179cfe525f3fd059c",
+     "maze": "b2f59f3cf7cfca3e360faec3e53643ae1ee8e987a84c2c71e5c1b4c8f20027f7"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "random",
+   "seed": 17,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.067,
+   "scores": {
+    "baseArm": "random",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1464,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1888,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1816,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "435f7b7b45076acb0e672ad60d97b8b4cb144590f55ff6cdb6e7015e2a22f6f3",
+     "maze": "4c8a446f5f7c467f1c416c4836c8dd2c25f013876ec8c6eb12c2f48abb638974"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "random",
+   "seed": 18,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.071,
+   "scores": {
+    "baseArm": "random",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1480,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1648,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1920,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "220f97c0d228d997bf121fb91827daa52577865238d580362fd55f8b186c29e5",
+     "maze": "9cdf960fdd1b81fe3439fd7e4bf22c5b3319eb7edbb36b8a2d6abdf7a4337c97"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "random",
+   "seed": 19,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.064,
+   "scores": {
+    "baseArm": "random",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1576,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1664,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1920,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "b894048ba35e5d66586abc5c61281e37e12665f8cb4caacd01d1cbbaccc1a5a9",
+     "maze": "8da117a35b366b734ecdaf4aa1df6979f083266d7577e60f2596f9d9622a6e53"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "random",
+   "seed": 20,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.069,
+   "scores": {
+    "baseArm": "random",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1470,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1832,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0,
+     "deliveries": 0,
+     "episodes": 192,
+     "decisions": 1850,
+     "maxGoalsPerRepeat": 0,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0,
+    "primary": {
+     "success": 0
+    },
+    "sealedHashes": {
+     "rooms": "24b00bea0ae8f8e443b3918931b52ba6306c078ad2e3c1f0632962f17e972061",
+     "maze": "02f2076033379b27eecc654eec560dbb04ec0aba6296c64e929d7cdb994c6dfa"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "heuristic",
+   "seed": 1,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.087,
+   "scores": {
+    "baseArm": "heuristic",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 1,
+     "deliveries": 192,
+     "episodes": 192,
+     "decisions": 1528,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.7708333333333334,
+     "deliveries": 148,
+     "episodes": 192,
+     "decisions": 1728,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0.75,
+     "deliveries": 144,
+     "episodes": 192,
+     "decisions": 1928,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.7604166666666667,
+    "primary": {
+     "success": 0.7604166666666667
+    },
+    "sealedHashes": {
+     "rooms": "3f53b1534f4ac791e4a27b657538c6352e539c4a52503b829ff49f6eec94e8b6",
+     "maze": "4cbaeb0453d11a6888decf8736bfdd9cb2814f9bf6d823cfbc7098be6bbcade2"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "heuristic",
+   "seed": 2,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.072,
+   "scores": {
+    "baseArm": "heuristic",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 1,
+     "deliveries": 192,
+     "episodes": 192,
+     "decisions": 1528,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.7708333333333334,
+     "deliveries": 148,
+     "episodes": 192,
+     "decisions": 1696,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0.7083333333333334,
+     "deliveries": 136,
+     "episodes": 192,
+     "decisions": 1832,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.7395833333333334,
+    "primary": {
+     "success": 0.7395833333333334
+    },
+    "sealedHashes": {
+     "rooms": "1fcafa2d61f847dc46128dd5b6504be67f2acfeb78601e1470895d010af28965",
+     "maze": "e68636ae69bc8f1385cd03ea8ebead8132d0cf8c665293278f6d1e28a701509d"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "heuristic",
+   "seed": 3,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.083,
+   "scores": {
+    "baseArm": "heuristic",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 1,
+     "deliveries": 192,
+     "episodes": 192,
+     "decisions": 1600,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.8333333333333334,
+     "deliveries": 160,
+     "episodes": 192,
+     "decisions": 1544,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0.6666666666666666,
+     "deliveries": 128,
+     "episodes": 192,
+     "decisions": 1984,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.75,
+    "primary": {
+     "success": 0.75
+    },
+    "sealedHashes": {
+     "rooms": "979a164d13853ff76006fedb5b021ed7bc7a2b0f221dbff8af10055f32813a9c",
+     "maze": "662ced0c80b2be6014321b3d05e3dca70fc5cbe3450943c9b9eef1ff7334d1f8"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "heuristic",
+   "seed": 4,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.074,
+   "scores": {
+    "baseArm": "heuristic",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 1,
+     "deliveries": 192,
+     "episodes": 192,
+     "decisions": 1544,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.8541666666666666,
+     "deliveries": 164,
+     "episodes": 192,
+     "decisions": 1736,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0.6666666666666666,
+     "deliveries": 128,
+     "episodes": 192,
+     "decisions": 1984,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.7604166666666666,
+    "primary": {
+     "success": 0.7604166666666666
+    },
+    "sealedHashes": {
+     "rooms": "83bce8dbae33d50c01ba0550efc25226570e429ac219d98eb543e445cb4d5695",
+     "maze": "9da6d6ff812e393f88b962c1abe2b3fb21696131a7e4516b0fe91f57cc196d8a"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "heuristic",
+   "seed": 5,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.074,
+   "scores": {
+    "baseArm": "heuristic",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 1,
+     "deliveries": 192,
+     "episodes": 192,
+     "decisions": 1432,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.8541666666666666,
+     "deliveries": 164,
+     "episodes": 192,
+     "decisions": 1640,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0.8958333333333334,
+     "deliveries": 172,
+     "episodes": 192,
+     "decisions": 1896,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.875,
+    "primary": {
+     "success": 0.875
+    },
+    "sealedHashes": {
+     "rooms": "2d5515114097c5f8bf1b15a0213e3b6c86026e3306f4155aff95d1255c35a2e2",
+     "maze": "412d80fcd7244736f4b2f34b1578ca324647dfbc5162d7d440384f243a496fd2"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "heuristic",
+   "seed": 6,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.081,
+   "scores": {
+    "baseArm": "heuristic",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 1,
+     "deliveries": 192,
+     "episodes": 192,
+     "decisions": 1480,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.6875,
+     "deliveries": 132,
+     "episodes": 192,
+     "decisions": 1904,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0.6875,
+     "deliveries": 132,
+     "episodes": 192,
+     "decisions": 2088,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.6875,
+    "primary": {
+     "success": 0.6875
+    },
+    "sealedHashes": {
+     "rooms": "dabaf976935d5daf40ddc40ec91d8e6d92a1e7cc8ba9c02483d6d15e65787f66",
+     "maze": "66e0a8888007daba8244e910025171d1f6a87e8939c31515d39122355bf9c9e2"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "heuristic",
+   "seed": 7,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.069,
+   "scores": {
+    "baseArm": "heuristic",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 1,
+     "deliveries": 192,
+     "episodes": 192,
+     "decisions": 1584,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.7083333333333334,
+     "deliveries": 136,
+     "episodes": 192,
+     "decisions": 1880,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0.7083333333333334,
+     "deliveries": 136,
+     "episodes": 192,
+     "decisions": 1888,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.7083333333333334,
+    "primary": {
+     "success": 0.7083333333333334
+    },
+    "sealedHashes": {
+     "rooms": "f5ccd63d61ab83048bb0e9449c46a605bc377b443cbd94f2326e924c9e627f4b",
+     "maze": "177fe4bb91fc9072c67ea93678aa28e8b696267c799ebe3e182da569dafb1db8"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "heuristic",
+   "seed": 8,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.068,
+   "scores": {
+    "baseArm": "heuristic",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 1,
+     "deliveries": 192,
+     "episodes": 192,
+     "decisions": 1456,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.8333333333333334,
+     "deliveries": 160,
+     "episodes": 192,
+     "decisions": 1856,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0.8541666666666666,
+     "deliveries": 164,
+     "episodes": 192,
+     "decisions": 1864,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.84375,
+    "primary": {
+     "success": 0.84375
+    },
+    "sealedHashes": {
+     "rooms": "f9363b9a13455dd2121df8ea996b3effec38cc242cd349701284816b6acff60c",
+     "maze": "63183580c3e1729f8357cf78d55c5bc70449f3a4797fd07ce1143ffaaf976c8b"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "heuristic",
+   "seed": 9,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.072,
+   "scores": {
+    "baseArm": "heuristic",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 1,
+     "deliveries": 192,
+     "episodes": 192,
+     "decisions": 1536,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.8333333333333334,
+     "deliveries": 160,
+     "episodes": 192,
+     "decisions": 1816,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0.7083333333333334,
+     "deliveries": 136,
+     "episodes": 192,
+     "decisions": 1696,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.7708333333333334,
+    "primary": {
+     "success": 0.7708333333333334
+    },
+    "sealedHashes": {
+     "rooms": "9e8e5ad0338724db548197859cbf32e968f1f851ca063d370847526092700555",
+     "maze": "913ad731eb8caf41949865981e3d06fb0b19030d4305affbad9c2caddb5fae55"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "heuristic",
+   "seed": 10,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.08,
+   "scores": {
+    "baseArm": "heuristic",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 1,
+     "deliveries": 192,
+     "episodes": 192,
+     "decisions": 1504,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.7083333333333334,
+     "deliveries": 136,
+     "episodes": 192,
+     "decisions": 1744,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0.75,
+     "deliveries": 144,
+     "episodes": 192,
+     "decisions": 1824,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.7291666666666667,
+    "primary": {
+     "success": 0.7291666666666667
+    },
+    "sealedHashes": {
+     "rooms": "1c1ec8a42b640d4c20d7e4b5a2478cbf5dbc82f74f34ccbdbbeb765d5119f674",
+     "maze": "90b229c516f8230aef933fb204670cbe42833ef3a854e5968e5798844fe6149b"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "heuristic",
+   "seed": 11,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.08,
+   "scores": {
+    "baseArm": "heuristic",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 1,
+     "deliveries": 192,
+     "episodes": 192,
+     "decisions": 1456,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.7708333333333334,
+     "deliveries": 148,
+     "episodes": 192,
+     "decisions": 1752,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0.8125,
+     "deliveries": 156,
+     "episodes": 192,
+     "decisions": 1864,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.7916666666666667,
+    "primary": {
+     "success": 0.7916666666666667
+    },
+    "sealedHashes": {
+     "rooms": "e73267e1637e66afc84f133919d7ebee7695c8e4d2200092d8879f058502473b",
+     "maze": "f1fd1bd08fdb9663fd16de526db822008220c7a9a1db47c0b573e1efe9e1001e"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "heuristic",
+   "seed": 12,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.075,
+   "scores": {
+    "baseArm": "heuristic",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 1,
+     "deliveries": 192,
+     "episodes": 192,
+     "decisions": 1544,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.8958333333333334,
+     "deliveries": 172,
+     "episodes": 192,
+     "decisions": 1672,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0.7708333333333334,
+     "deliveries": 148,
+     "episodes": 192,
+     "decisions": 1976,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.8333333333333334,
+    "primary": {
+     "success": 0.8333333333333334
+    },
+    "sealedHashes": {
+     "rooms": "3aa76cd5dccf62f8daf12b4de5197b293813c8c8d5cbaec184ed934ce7978491",
+     "maze": "a957ca85aeb033f94a282efdf5dc42c7462ee269b0ec1e4e223d370dcb73c6c6"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "heuristic",
+   "seed": 13,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.072,
+   "scores": {
+    "baseArm": "heuristic",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 1,
+     "deliveries": 192,
+     "episodes": 192,
+     "decisions": 1472,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.875,
+     "deliveries": 168,
+     "episodes": 192,
+     "decisions": 1656,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0.5833333333333334,
+     "deliveries": 112,
+     "episodes": 192,
+     "decisions": 1976,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.7291666666666667,
+    "primary": {
+     "success": 0.7291666666666667
+    },
+    "sealedHashes": {
+     "rooms": "eede4367d2b012068643f8121974d557b435c31376be5047f30c68ef0ed4d907",
+     "maze": "9d05781af9c1ce704e2edd1263125ba52403606be53386a2e6cf8140d56dd282"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "heuristic",
+   "seed": 14,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.072,
+   "scores": {
+    "baseArm": "heuristic",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 1,
+     "deliveries": 192,
+     "episodes": 192,
+     "decisions": 1520,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.7083333333333334,
+     "deliveries": 136,
+     "episodes": 192,
+     "decisions": 1664,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0.6875,
+     "deliveries": 132,
+     "episodes": 192,
+     "decisions": 1792,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.6979166666666667,
+    "primary": {
+     "success": 0.6979166666666667
+    },
+    "sealedHashes": {
+     "rooms": "1a701a8114b99205229432f37ddda9e4d1e47e3865a02fc1a56d45d4fb51c1a7",
+     "maze": "8786026ece87d72306029f5569add837d6cc8c09c6f39e19e6c971ea8d0bfa32"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "heuristic",
+   "seed": 15,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.074,
+   "scores": {
+    "baseArm": "heuristic",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 1,
+     "deliveries": 192,
+     "episodes": 192,
+     "decisions": 1560,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.6875,
+     "deliveries": 132,
+     "episodes": 192,
+     "decisions": 1816,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0.625,
+     "deliveries": 120,
+     "episodes": 192,
+     "decisions": 1976,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.65625,
+    "primary": {
+     "success": 0.65625
+    },
+    "sealedHashes": {
+     "rooms": "f11aac33e9e6b796b1d1d8415280d2e2176f2307c50d4aa8dad045d1a23fb3ce",
+     "maze": "ce9b78b5f6d36cba3121a3bca1cff0569d46a6e397441343203e0422dced1842"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "heuristic",
+   "seed": 16,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.076,
+   "scores": {
+    "baseArm": "heuristic",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 1,
+     "deliveries": 192,
+     "episodes": 192,
+     "decisions": 1416,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.7916666666666666,
+     "deliveries": 152,
+     "episodes": 192,
+     "decisions": 1720,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0.7708333333333334,
+     "deliveries": 148,
+     "episodes": 192,
+     "decisions": 2016,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.78125,
+    "primary": {
+     "success": 0.78125
+    },
+    "sealedHashes": {
+     "rooms": "bec003d61dbec47fdd74c29407c1f3b284650a926d9c8c7179cfe525f3fd059c",
+     "maze": "b2f59f3cf7cfca3e360faec3e53643ae1ee8e987a84c2c71e5c1b4c8f20027f7"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "heuristic",
+   "seed": 17,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.083,
+   "scores": {
+    "baseArm": "heuristic",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 1,
+     "deliveries": 192,
+     "episodes": 192,
+     "decisions": 1464,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.7708333333333334,
+     "deliveries": 148,
+     "episodes": 192,
+     "decisions": 1888,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0.625,
+     "deliveries": 120,
+     "episodes": 192,
+     "decisions": 1824,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.6979166666666667,
+    "primary": {
+     "success": 0.6979166666666667
+    },
+    "sealedHashes": {
+     "rooms": "435f7b7b45076acb0e672ad60d97b8b4cb144590f55ff6cdb6e7015e2a22f6f3",
+     "maze": "4c8a446f5f7c467f1c416c4836c8dd2c25f013876ec8c6eb12c2f48abb638974"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "heuristic",
+   "seed": 18,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.073,
+   "scores": {
+    "baseArm": "heuristic",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 1,
+     "deliveries": 192,
+     "episodes": 192,
+     "decisions": 1480,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.9166666666666666,
+     "deliveries": 176,
+     "episodes": 192,
+     "decisions": 1648,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0.875,
+     "deliveries": 168,
+     "episodes": 192,
+     "decisions": 1928,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.8958333333333333,
+    "primary": {
+     "success": 0.8958333333333333
+    },
+    "sealedHashes": {
+     "rooms": "220f97c0d228d997bf121fb91827daa52577865238d580362fd55f8b186c29e5",
+     "maze": "9cdf960fdd1b81fe3439fd7e4bf22c5b3319eb7edbb36b8a2d6abdf7a4337c97"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "heuristic",
+   "seed": 19,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.072,
+   "scores": {
+    "baseArm": "heuristic",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 1,
+     "deliveries": 192,
+     "episodes": 192,
+     "decisions": 1576,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.8958333333333334,
+     "deliveries": 172,
+     "episodes": 192,
+     "decisions": 1664,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0.6458333333333334,
+     "deliveries": 124,
+     "episodes": 192,
+     "decisions": 1920,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.7708333333333334,
+    "primary": {
+     "success": 0.7708333333333334
+    },
+    "sealedHashes": {
+     "rooms": "b894048ba35e5d66586abc5c61281e37e12665f8cb4caacd01d1cbbaccc1a5a9",
+     "maze": "8da117a35b366b734ecdaf4aa1df6979f083266d7577e60f2596f9d9622a6e53"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  },
+  {
+   "arm": "heuristic",
+   "seed": 20,
+   "split": "sealed-confirmation",
+   "status": "ok",
+   "reason": null,
+   "seconds": 0.073,
+   "scores": {
+    "baseArm": "heuristic",
+    "param": null,
+    "training": {
+     "decisions": 0,
+     "episodes": 0,
+     "deliveries": 0
+    },
+    "train": {
+     "success": 1,
+     "deliveries": 192,
+     "episodes": 192,
+     "decisions": 1472,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "rooms": {
+     "success": 0.6458333333333334,
+     "deliveries": 124,
+     "episodes": 192,
+     "decisions": 1832,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "maze": {
+     "success": 0.7083333333333334,
+     "deliveries": 136,
+     "episodes": 192,
+     "decisions": 1856,
+     "maxGoalsPerRepeat": 2,
+     "goalBlindCeiling": 0.5
+    },
+    "heldout": 0.6770833333333334,
+    "primary": {
+     "success": 0.6770833333333334
+    },
+    "sealedHashes": {
+     "rooms": "24b00bea0ae8f8e443b3918931b52ba6306c078ad2e3c1f0632962f17e972061",
+     "maze": "02f2076033379b27eecc654eec560dbb04ec0aba6296c64e929d7cdb994c6dfa"
+    },
+    "policyOracleQueries": 0
+   },
+   "checkpoint": null
+  }
+ ]
+}

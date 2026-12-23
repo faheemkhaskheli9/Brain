@@ -1,0 +1,356 @@
+{
+  "schema": "m0c-sealed-families/1",
+  "families": [
+    "rooms",
+    "maze"
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "count": 24,
+  "generatorSha256": "3b88c7e116606e485cd0c95eef7b8f797ceeedd692d78dae42f9505c20073cd3",
+  "familyHashes": {
+    "1": {
+      "rooms": "3f53b1534f4ac791e4a27b657538c6352e539c4a52503b829ff49f6eec94e8b6",
+      "maze": "4cbaeb0453d11a6888decf8736bfdd9cb2814f9bf6d823cfbc7098be6bbcade2"
+    },
+    "2": {
+      "rooms": "1fcafa2d61f847dc46128dd5b6504be67f2acfeb78601e1470895d010af28965",
+      "maze": "e68636ae69bc8f1385cd03ea8ebead8132d0cf8c665293278f6d1e28a701509d"
+    },
+    "3": {
+      "rooms": "979a164d13853ff76006fedb5b021ed7bc7a2b0f221dbff8af10055f32813a9c",
+      "maze": "662ced0c80b2be6014321b3d05e3dca70fc5cbe3450943c9b9eef1ff7334d1f8"
+    },
+    "4": {
+      "rooms": "83bce8dbae33d50c01ba0550efc25226570e429ac219d98eb543e445cb4d5695",
+      "maze": "9da6d6ff812e393f88b962c1abe2b3fb21696131a7e4516b0fe91f57cc196d8a"
+    },
+    "5": {
+      "rooms": "2d5515114097c5f8bf1b15a0213e3b6c86026e3306f4155aff95d1255c35a2e2",
+      "maze": "412d80fcd7244736f4b2f34b1578ca324647dfbc5162d7d440384f243a496fd2"
+    },
+    "6": {
+      "rooms": "dabaf976935d5daf40ddc40ec91d8e6d92a1e7cc8ba9c02483d6d15e65787f66",
+      "maze": "66e0a8888007daba8244e910025171d1f6a87e8939c31515d39122355bf9c9e2"
+    },
+    "7": {
+      "rooms": "f5ccd63d61ab83048bb0e9449c46a605bc377b443cbd94f2326e924c9e627f4b",
+      "maze": "177fe4bb91fc9072c67ea93678aa28e8b696267c799ebe3e182da569dafb1db8"
+    },
+    "8": {
+      "rooms": "f9363b9a13455dd2121df8ea996b3effec38cc242cd349701284816b6acff60c",
+      "maze": "63183580c3e1729f8357cf78d55c5bc70449f3a4797fd07ce1143ffaaf976c8b"
+    },
+    "9": {
+      "rooms": "9e8e5ad0338724db548197859cbf32e968f1f851ca063d370847526092700555",
+      "maze": "913ad731eb8caf41949865981e3d06fb0b19030d4305affbad9c2caddb5fae55"
+    },
+    "10": {
+      "rooms": "1c1ec8a42b640d4c20d7e4b5a2478cbf5dbc82f74f34ccbdbbeb765d5119f674",
+      "maze": "90b229c516f8230aef933fb204670cbe42833ef3a854e5968e5798844fe6149b"
+    },
+    "11": {
+      "rooms": "e73267e1637e66afc84f133919d7ebee7695c8e4d2200092d8879f058502473b",
+      "maze": "f1fd1bd08fdb9663fd16de526db822008220c7a9a1db47c0b573e1efe9e1001e"
+    },
+    "12": {
+      "rooms": "3aa76cd5dccf62f8daf12b4de5197b293813c8c8d5cbaec184ed934ce7978491",
+      "maze": "a957ca85aeb033f94a282efdf5dc42c7462ee269b0ec1e4e223d370dcb73c6c6"
+    },
+    "13": {
+      "rooms": "eede4367d2b012068643f8121974d557b435c31376be5047f30c68ef0ed4d907",
+      "maze": "9d05781af9c1ce704e2edd1263125ba52403606be53386a2e6cf8140d56dd282"
+    },
+    "14": {
+      "rooms": "1a701a8114b99205229432f37ddda9e4d1e47e3865a02fc1a56d45d4fb51c1a7",
+      "maze": "8786026ece87d72306029f5569add837d6cc8c09c6f39e19e6c971ea8d0bfa32"
+    },
+    "15": {
+      "rooms": "f11aac33e9e6b796b1d1d8415280d2e2176f2307c50d4aa8dad045d1a23fb3ce",
+      "maze": "ce9b78b5f6d36cba3121a3bca1cff0569d46a6e397441343203e0422dced1842"
+    },
+    "16": {
+      "rooms": "bec003d61dbec47fdd74c29407c1f3b284650a926d9c8c7179cfe525f3fd059c",
+      "maze": "b2f59f3cf7cfca3e360faec3e53643ae1ee8e987a84c2c71e5c1b4c8f20027f7"
+    },
+    "17": {
+      "rooms": "435f7b7b45076acb0e672ad60d97b8b4cb144590f55ff6cdb6e7015e2a22f6f3",
+      "maze": "4c8a446f5f7c467f1c416c4836c8dd2c25f013876ec8c6eb12c2f48abb638974"
+    },
+    "18": {
+      "rooms": "220f97c0d228d997bf121fb91827daa52577865238d580362fd55f8b186c29e5",
+      "maze": "9cdf960fdd1b81fe3439fd7e4bf22c5b3319eb7edbb36b8a2d6abdf7a4337c97"
+    },
+    "19": {
+      "rooms": "b894048ba35e5d66586abc5c61281e37e12665f8cb4caacd01d1cbbaccc1a5a9",
+      "maze": "8da117a35b366b734ecdaf4aa1df6979f083266d7577e60f2596f9d9622a6e53"
+    },
+    "20": {
+      "rooms": "24b00bea0ae8f8e443b3918931b52ba6306c078ad2e3c1f0632962f17e972061",
+      "maze": "02f2076033379b27eecc654eec560dbb04ec0aba6296c64e929d7cdb994c6dfa"
+    }
+  },
+  "generation": {
+    "1": {
+      "rooms": {
+        "candidates": 41,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "maze": {
+        "candidates": 32,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "2": {
+      "rooms": {
+        "candidates": 51,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "maze": {
+        "candidates": 32,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "3": {
+      "rooms": {
+        "candidates": 53,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "maze": {
+        "candidates": 33,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "4": {
+      "rooms": {
+        "candidates": 39,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "maze": {
+        "candidates": 34,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "5": {
+      "rooms": {
+        "candidates": 48,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "maze": {
+        "candidates": 34,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "6": {
+      "rooms": {
+        "candidates": 38,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "maze": {
+        "candidates": 33,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "7": {
+      "rooms": {
+        "candidates": 40,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "maze": {
+        "candidates": 32,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "8": {
+      "rooms": {
+        "candidates": 39,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "maze": {
+        "candidates": 32,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "9": {
+      "rooms": {
+        "candidates": 47,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "maze": {
+        "candidates": 33,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "10": {
+      "rooms": {
+        "candidates": 38,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "maze": {
+        "candidates": 34,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "11": {
+      "rooms": {
+        "candidates": 47,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "maze": {
+        "candidates": 41,
+        "oracleQueries": 48,
+        "collisions": 2
+      }
+    },
+    "12": {
+      "rooms": {
+        "candidates": 41,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "maze": {
+        "candidates": 32,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "13": {
+      "rooms": {
+        "candidates": 43,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "maze": {
+        "candidates": 34,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "14": {
+      "rooms": {
+        "candidates": 48,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "maze": {
+        "candidates": 53,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "15": {
+      "rooms": {
+        "candidates": 31,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "maze": {
+        "candidates": 32,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "16": {
+      "rooms": {
+        "candidates": 50,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "maze": {
+        "candidates": 31,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "17": {
+      "rooms": {
+        "candidates": 41,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "maze": {
+        "candidates": 36,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "18": {
+      "rooms": {
+        "candidates": 49,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "maze": {
+        "candidates": 34,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "19": {
+      "rooms": {
+        "candidates": 37,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "maze": {
+        "candidates": 36,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    },
+    "20": {
+      "rooms": {
+        "candidates": 40,
+        "oracleQueries": 48,
+        "collisions": 0
+      },
+      "maze": {
+        "candidates": 30,
+        "oracleQueries": 48,
+        "collisions": 0
+      }
+    }
+  },
+  "note": "Sealed before WP3 training. Regenerating must reproduce these hashes."
+}

@@ -9,7 +9,7 @@ use_cases:
   - is the Thousand Brains theory established neuroscience
   - how do LLM agent designs compare with brain-inspired architectures
 status: stable
-last_verified: 2026-10-11
+last_verified: 2026-12-22
 sources:
   - https://doi.org/10.1037/0033-295X.111.4.1036
   - https://doi.org/10.1016/0004-3702(87)90050-6
@@ -135,6 +135,8 @@ How each architecture covers the components of [[build-a-brain-like-learner]]:
 - **The weak point everywhere is learning the architecture itself.** Symbolic and
   NEF models are mostly hand-built; LLM agents learn their core but not their loop.
 
+**2026 LLM-agent work borrowing brain terms:** BoRSI splits agent memory into episodic, long-term and working stores, motivated by complementary learning systems and sleep consolidation, and gates reuse with independent verification (Yang et al. 2026, preprint); CASCADE grows a library of agent skills over time (2026, *Nat Mach Intell*). Both report benchmark gains for LLM agents. The brain labels are analogies; neither tests a brain mechanism.
+
 ## Code
 An NEF population: LIF tuning curves with random preferred directions, least-squares
 decoders, and decoding of `x` and `x²` from the same noisy rates.
@@ -225,3 +227,5 @@ and 0.018 for `x²`.
 - Constantinescu, O'Reilly & Behrens (2016) "Organizing conceptual knowledge in humans with a gridlike code", *Science* 352:1464. doi:10.1126/science.aaf0941
 - Sumers, Yao, Narasimhan & Griffiths (2024) "Cognitive Architectures for Language Agents", *Transactions on Machine Learning Research*. arXiv:2309.02427
 - Park et al. (2023) "Generative Agents: Interactive Simulacra of Human Behavior", *UIST '23*. doi:10.1145/3586183.3606763
+- Yang et al. (2026) "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents", preprint. arXiv:2612.24958
+- (2026) "Cumulative agentic skill creation through autonomous development and evolution", *Nat Mach Intell*. doi:10.1038/s42256-026-01350-5
