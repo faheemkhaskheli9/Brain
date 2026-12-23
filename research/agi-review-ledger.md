@@ -445,3 +445,11 @@ Reviewed baseline: main at 49e2c6f1; checked AGENTS.md, INDEX.md, #120/#136, imp
 - **Attack:** D2 underdetermined, fixed-log off-policy actor updates, invalid temporal shuffle control, publicly reproducible seals and nonindependent rooms2, selection bias, unequal actual visitation, trace magnitude/config confounds, replay cost, terminal semantics and indefinite M0 loop. Canonical milestone map governs.
 - **Correction:** [v1.4 mandatory Round 44 amendment](agi-execution-blueprint-v1.4-2026-12-08.md): R0–R5, causal chain + alias/history diagnostics, critic-only fixed logs, online on-policy mechanism screen, independent validation, independent seal custody, explicit costs/failure classifications, bounded redesign. Original text retained.
 - **Status:** HOLD on original experiment; R0 and protocol/harness repairs only. No code, tests, simulations, independent replication or claim changes in this review. PR #219 unmerged; PR #221 draft. Proposed thresholds, gate equation and seeds need locked preregistration; M0 open, M1–M8 HOLD.
+
+## Round 45 — R0 baseline complete (2026-12-23)
+
+- **Baseline:** main c2dd5423 (#219 merged as e5d5388, #221 as c2dd542; both by owner admin bypass of review with CI green). Links the 2026-12-16 [R0 rerun audit](r0-rerun-audit-2026-12-16.md) into this ledger.
+- **Executed:** fresh local reruns of #208 identical replay (50 rows), v1.3 reward starvation (3360 rows) and v1.3 curriculum gate (440 rows); analyzers re-run on the reruns.
+- **Result:** replay and reward starvation identical row for row, analysis identical. Curriculum: Brain, Q, random and heuristic rows identical on Node v26.14.0; 64 actor-critic baseline rows differ on Node 26 and all 120 `ac` rows match exactly on the archive's Node v22.23.5. Gate verdict (FAIL), branch D2 and selections unchanged on both runtimes.
+- **Attack:** a runtime change can move baselines without any code change, so cross-runtime comparisons could fake a learner effect. Correction: R1+ records must pin and report the Node version; `audit_result_rerun.mjs --ignore-runtime` is opt-in and prints both runtimes.
+- **Status:** R0 complete with that limit; manifest frozen in the R0 note. No learner change, no claim change. M0 open; M1–M8 HOLD. Next: R1 causal delayed-credit diagnostic.
