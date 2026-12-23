@@ -22,7 +22,19 @@ function omit(object, keys) {
 
 // This is a comparison, not a replacement for result_schema.py or an analyzer.
 // Provenance must be checked independently; never infer ancestry from these hashes.
-export function fingerprint(document) {
+// Output path and script location are not evidence; every other argument is kept in order.
+function normalizeCommand(command) {
+  const words = command.replace(/ --out \S+/, ' --out <output>').split(' ');
+  if (words[0] === 'node' && words[1]) {
+    // An absolute script path becomes repo-relative: D:\x\Brain-r0\game\a.mjs -> game/a.mjs.
+    const script = words[1].replaceAll('\\', '/');
+    const at = Math.max(script.lastIndexOf('/game/'), script.lastIndexOf('/research/'));
+    words[1] = at >= 0 ? script.slice(at + 1) : script;
+  }
+  return words.join(' ');
+}
+
+export function fingerprint(document, { ignoreRuntime = false } = {}) {
   if (!document || typeof document !== 'object' || Array.isArray(document)) throw new Error('expected an object');
   let evidence;
   if (document.schema === 'brain-result/1') {
@@ -37,10 +49,11 @@ export function fingerprint(document) {
     });
     evidence = {
       ...omit(document, ['commit', 'created', 'command', 'runs']),
-      // The two protocols use a trailing --out argument. Keep all other flags.
-      command: document.command.replace(/ --out \S+$/, ' --out <output>'),
+      command: normalizeCommand(document.command),
       runs,
     };
+    // Opt-in only: a toolchain change is reported separately, never silently accepted.
+    if (ignoreRuntime && evidence.environment) evidence.environment = omit(evidence.environment, ['runtime']);
   } else if (ANALYSIS_SCHEMAS.has(document.schema)) {
     if (typeof document.sourceCommit !== 'string') throw new Error('missing analysis sourceCommit');
     evidence = omit(document, ['sourceCommit']);
@@ -50,18 +63,20 @@ export function fingerprint(document) {
   return createHash('sha256').update(canonical(evidence)).digest('hex');
 }
 
-function load(path) {
+function load(path, options) {
   const doc = JSON.parse(readFileSync(path, 'utf8'));
-  return { path, source: doc.commit ?? doc.sourceCommit, sha256: fingerprint(doc) };
+  return { path, source: doc.commit ?? doc.sourceCommit, runtime: doc.environment?.runtime, sha256: fingerprint(doc, options) };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   try {
-    const args = process.argv.slice(2);
-    if (args.length !== 2) throw new Error('usage: node research/audit_result_rerun.mjs REFERENCE.json RERUN.json');
-    const [reference, rerun] = args.map(load);
+    const flag = '--ignore-runtime';
+    const ignoreRuntime = process.argv.includes(flag);
+    const args = process.argv.slice(2).filter(a => a !== flag);
+    if (args.length !== 2) throw new Error(`usage: node research/audit_result_rerun.mjs [${flag}] REFERENCE.json RERUN.json`);
+    const [reference, rerun] = args.map(path => load(path, { ignoreRuntime }));
     const match = reference.sha256 === rerun.sha256;
-    console.log(JSON.stringify({ match, reference, rerun }, null, 2));
+    console.log(JSON.stringify({ match, ignoreRuntime, reference, rerun }, null, 2));
     if (!match) process.exitCode = 1;
   } catch (error) {
     console.error(error.message);

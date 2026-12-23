@@ -1,6 +1,6 @@
 # R0 evidence reproducibility audit — 2026-12-16
 
-Status: partial R0 evidence audit, not promotion. Main inspected at 0739f5fca1e73e97db425d893d000283bd8e07d7; pending PR #219 head d4947739f92831f432f8e28e6c719659e4d8679e and draft #221 head 628e528e46003122ed049573c206be0c399c471c. The v1.4 amendment holds experimental R1–R4 pending protocol repair and integration. No new learner training, sealed evaluation or scientific claim.
+Status: R0 complete on 2026-12-23 (see [R0 completion](#r0-completion--2026-12-23)); not promotion. The text below up to that section is the original 2026-12-16 partial audit. Main inspected at 0739f5fca1e73e97db425d893d000283bd8e07d7; pending PR #219 head d4947739f92831f432f8e28e6c719659e4d8679e and draft #221 head 628e528e46003122ed049573c206be0c399c471c. The v1.4 amendment holds experimental R1–R4 pending protocol repair and integration. No new learner training, sealed evaluation or scientific claim.
 
 ## Plan and adversarial review
 
@@ -23,3 +23,37 @@ Compare existing rerun evidence to committed records, without changing the learn
 ## Decision and next acceptance gate
 
 The two earlier protocols have exact numerical rerun parity (675 rows); this is not independent fresh training in this session, and not the v1.3 curriculum gate. Preserve negative findings and M0 HOLD. R0 remains incomplete: inspect/integrate #219 under normal checks, reproduce v1.3 gate and #208 legacy replay, pin exact code/toolchain/seed manifests. Then implement amended R1 critic-only diagnostic with explicit behavior probabilities and boundary resets under the v1.4 plan; no downstream M1–M8 or sealed access. Link this supplemental review into the append-only ledger when #219/#221 are integrated, avoiding simultaneous competing round numbers. Related #112/#131/#154, #120/#136.
+
+## R0 completion — 2026-12-23
+
+Fresh local reruns of the three remaining historical experiments, from main c2dd5423e50c4cdf9c661c637479ce2632d6d55f merged into this branch (907e9ace687b37c624fb9668a4bacbc6bb71fc36). Output went to a scratch folder; no archived file was overwritten. No learner, protocol, analyzer or claim changed.
+
+### Integration
+
+- PR #219 merged into main as e5d53882946edbca77a2a9e65763f291537eefb2 with all 9 CI checks green. It was merged by the owner with an admin bypass of the required review: CI passed, but no independent human review happened. PR #221 (v1.4 plan and Round 44 amendment) merged the same way as c2dd5423 with 7/7 checks green.
+
+### Reruns
+
+| Experiment | Archive (commit, runtime) | Rerun | Result |
+| --- | --- | --- | --- |
+| #208 identical replay, seeds 1–10 | [m0c-identical-replay-10seed-2026-11-18.json](results/m0c-identical-replay-10seed-2026-11-18.json) (e571cd2, node v22.23.4) | node v26.14.0, 82 s | 50/50 rows identical except `seconds`; digest 99b1643830232203a7346786d77c53c0c73b2c4a3f4121a931d85bb548b42caf matches with `--ignore-runtime` |
+| v1.3 reward starvation, seeds 101–110 | [m0c-reward-starvation-10seed-2026-11-30.json](results/m0c-reward-starvation-10seed-2026-11-30.json) (b04fd53, node v22.23.5) | node v26.14.0, `--jobs 8`, 17422 s | 3360/3360 rows, config, budgets and metrics identical; re-derived analysis identical apart from `commit`. Digest differs only because the command says `--jobs 8` (archive `--jobs 4`); the tool keeps flags strict on purpose |
+| v1.3 curriculum gate, seeds 101–110 | [m0c-curriculum-gate-10seed-2026-11-30.json](results/m0c-curriculum-gate-10seed-2026-11-30.json) (732e2d0, node v22.23.5) | node v26.14.0, `--jobs 4` | 376/440 rows identical. All 64 differing rows are actor-critic baseline rows (32 `ac-absolute`, 32 `ac-relative`); Brain, Q, random and heuristic rows identical |
+| Curriculum `ac` arms only | same | node v22.23.5 (`npx node@22.23.5`, `--arms ac-absolute,ac-relative`), 2202 s | 120/120 rows identical to the archive; selected `ac` parameters identical |
+
+The curriculum drift is a toolchain effect: the same code on the archive's Node version reproduces every row, and on Node 26 the actor-critic arms (softmax via `Math.exp` in [rl.mjs](../game/world/rl.mjs)) change. On Node 26 the gate still reads FAIL for `brain-relative` at 0.016, branch D2, and every selected parameter is unchanged; only `ac` baseline means move, by at most about 0.02. The complete 440-row record was not rerun end to end on Node 22; Brain/Q/random/heuristic rows were reproduced on Node 26 and `ac` rows on Node 22.
+
+### Manifest (frozen for R1)
+
+- Source: main c2dd5423e50c4cdf9c661c637479ce2632d6d55f. `game/world/curriculum_protocol.mjs`, `reward_starvation_protocol.mjs`, `rl.mjs` and `brain.js` are byte-identical to 732e2d0.
+- Toolchain: Node v22.23.5 is the reference runtime for these records (replay archive v22.23.4); Node v26.14.0 reproduces Brain-arm rows but not `ac` baseline rows. Python 3.12.8 for analyzers. World "brain.js save v5".
+- Seeds: replay 1–10; reward starvation and curriculum dev 101–110.
+- Archived Git blobs: replay 27a98c6e03594b14455ecfffee9843c4bd444f20; curriculum raw 5633680afa422cd123ccfbbcc9fbe08637114bf3, analysis 3ed60ef5c116b2344cbb9ece4c0a8b0f570df528; reward starvation raw eeb107173d7bac5d2df1066e6a887459e5fe6165, analysis 6c2fc22244f828c01fd5ec570ebb7c40f8b5d510.
+
+### Tool change
+
+`audit_result_rerun.mjs` now normalizes `--out PATH` anywhere in the command (not only at the end) and an absolute script path to its repo-relative form, and accepts an opt-in `--ignore-runtime` that drops only `environment.runtime` and prints both runtimes. 21 assertions pass on Node v26.14.0.
+
+### Decision
+
+R0 is complete with one stated limit: bit-exact reproduction needs Node v22.23.5 for the actor-critic baselines. R1 runs must pin a Node version and record it; comparisons across runtimes must not be read as learner effects. M0 stays open, M1–M8 HOLD, claims.tsv unchanged. Next: R1 causal delayed-credit diagnostic under the v1.4 amendment.
